@@ -7,9 +7,9 @@ async function postJSON(url, data) {
 }
 document.addEventListener('DOMContentLoaded', () => {
   // Kompot waitlist: reveal form
-  const reveal = document.getElementById('waitlist-reveal');
-  const wform = document.getElementById('waitlist-form');
-  if (reveal && wform) reveal.addEventListener('click', () => { wform.classList.remove('hidden'); reveal.classList.add('hidden'); const i = wform.querySelector('input'); if (i) i.focus(); });
+  const reveal = document.getElementById('wl-open');
+  const wform = document.getElementById('wl-form');
+  if (reveal && wform) reveal.addEventListener('click', () => { wform.style.display='flex'; reveal.style.display='none'; const i = wform.querySelector('input'); if (i) i.focus(); });
   if (wform) wform.addEventListener('submit', async (e) => {
     e.preventDefault();
     const msg = wform.querySelector('.form-msg'); const btn = wform.querySelector('button[type=submit]');
