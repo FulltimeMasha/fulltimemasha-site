@@ -34,8 +34,8 @@ h2{font-size:clamp(34px,5vw,56px)}
 header.site{position:sticky;top:0;background:rgba(238,236,233,.92);backdrop-filter:blur(8px);z-index:50;border-bottom:1px solid rgba(43,26,27,.08)}
 .header-in{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
 .logo{text-decoration:none;color:var(--choc);line-height:1}
-.logo b{font-family:Montserrat,sans-serif;font-weight:600;letter-spacing:-.05em;font-size:32px;display:block}
-.logo span{font-size:12px;letter-spacing:2px;text-transform:uppercase;opacity:.6}
+.logo b{font-family:Montserrat,sans-serif;font-weight:600;letter-spacing:-.05em;font-size:32px;display:block;text-transform:none}
+.logo span{font-size:12px;letter-spacing:2px;text-transform:none;opacity:.6}
 nav.main{display:flex;gap:26px;flex-wrap:wrap;align-items:center}
 nav.main a{color:var(--choc);text-decoration:none;font-weight:600;font-size:15px}
 nav.main a.btn-main{color:#fff}
@@ -45,7 +45,10 @@ nav.main a.btn-main{color:#fff}
 .hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin:8px 0 18px}
 .small{font-size:14px;opacity:.7}
 .hero-photo{position:relative}
-.hero-photo img{width:100%;height:auto;display:block;border-radius:28px;object-fit:cover}
+.collage{display:grid;grid-template-columns:1.15fr .85fr;grid-template-rows:1fr 1fr;gap:14px;height:560px}
+.collage img{width:100%;height:100%;display:block;border-radius:24px;object-fit:cover}
+.collage img:first-child{grid-row:1/3}
+@media (max-width:720px){.collage{height:420px}}
 .hero-cap{position:absolute;left:18px;bottom:52px;background:var(--pink);padding:10px 20px;border-radius:14px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;transform:rotate(-3deg)}
 .hero-loc{margin-top:14px;font-size:14px;letter-spacing:2px;text-transform:uppercase;opacity:.65;text-align:center}
 .marquee{background:var(--pink);overflow:hidden;padding:14px 0;border-top:2px solid var(--choc);border-bottom:2px solid var(--choc)}
@@ -126,10 +129,10 @@ footer.site a{color:var(--choc)}
 
 <header class="site">
   <div class="wrap header-in">
-    <a class="logo" href="/kompot"><b>компот</b><span>клуб подруг</span></a>
+    <a class="logo" href="/kompot"><b>компо́т</b><span>клуб подруг</span></a>
     <nav class="main">
-      <a href="#vstrechi">Встречи</a>
-      <a href="#osnovatelnica">Основательница</a>
+      <a href="#vstrechi">О клубе</a>
+      <a href="#formaty">Встречи</a>
       <a href="#podpiska">Подписка</a>
       <a href="#how">Как вступить</a>
       <a href="#voprosy">Вопросы</a>
@@ -141,6 +144,7 @@ footer.site a{color:var(--choc)}
 <main>
 <section class="wrap hero">
   <div class="reveal">
+    <span class="badge" style="background:var(--lemon);font-size:14px;padding:8px 18px;margin-bottom:16px">первый набор · мест ограничено</span><br>
     <span class="eyebrow">Клуб подруг · Raleigh–Durham</span>
     <h1 style="margin-top:18px">Не надо быть <span class="acc">хорошей девочкой,</span> чтобы найти подруг.</h1>
     <p class="lead">Компот — закрытый клуб по подписке для русскоязычных девушек 18+ в Raleigh–Durham. Бранчи, книжный клуб, кино и поездки по выходным. Через пару встреч появляются те, кому можно написать в пятницу вечером.</p>
@@ -151,8 +155,12 @@ footer.site a{color:var(--choc)}
     <p class="small">Предзапись открыта · ответим в течение 3 дней</p>
   </div>
   <div class="hero-photo reveal">
-    <img src="/assets/img/ftm-kompot-tall.jpg" alt="Компот — клуб подруг">
-    <span class="hero-cap">Двери открыты для своих.</span>
+    <div class="collage">
+      <img src="/assets/img/ftm-hero.jpg" alt="Маша на лодке">
+      <img src="/assets/img/miami-cafe.jpg" alt="Встреча в кафе">
+      <img src="/assets/img/ftm-kompot-tall.jpg" alt="Компот — клуб подруг">
+    </div>
+    <span class="hero-cap" style="bottom:64px">Двери открыты для своих.</span>
     <p class="hero-loc">Raleigh · Durham · Cary · Chapel Hill</p>
   </div>
 </section>
@@ -172,7 +180,7 @@ footer.site a{color:var(--choc)}
   </div>
 </section>
 
-<section class="wrap block reveal" style="padding-top:0">
+<section class="wrap block reveal" id="formaty" style="padding-top:0">
   <h2>Встречаемся <span class="acc">так</span></h2>
   <p class="eyebrow" style="margin-top:10px">Выбери своё</p>
   <div class="cards">
