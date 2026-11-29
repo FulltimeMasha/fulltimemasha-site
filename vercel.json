@@ -1,1 +1,35 @@
-{"cleanUrls":true,"redirects":[{"destination":"/","permanent":true,"source":"/miami"},{"destination":"/branddeal","permanent":true,"source":"/portfolio"},{"destination":"/mediakit","permanent":true,"source":"/media-kit"},{"destination":"/mediakit","permanent":true,"source":"/media_kit"}]}
+{
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "destination": "/",
+      "permanent": true,
+      "source": "/miami"
+    },
+    {
+      "destination": "/branddeal",
+      "permanent": true,
+      "source": "/portfolio"
+    },
+    {
+      "destination": "/mediakit",
+      "permanent": true,
+      "source": "/media-kit"
+    },
+    {
+      "destination": "/mediakit",
+      "permanent": true,
+      "source": "/media_kit"
+    },
+    {
+      "source": "/shagi",
+      "destination": "/ru/steps",
+      "permanent": true
+    },
+    {
+      "source": "/passi",
+      "destination": "/it/steps",
+      "permanent": true
+    }
+  ]
+}
