@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Компот — клуб подруг в Raleigh–Durham</title>
+<meta name="description" content="Закрытый клуб по подписке для русскоязычных девушек 18+ в Triangle: бранчи, книжный клуб, кино и поездки. Оставь предзапись.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Компот — клуб подруг в Raleigh–Durham">
+<meta property="og:description" content="Закрытый клуб по подписке для русскоязычных девушек 18+ в Triangle: бранчи, книжный клуб, кино и поездки. Оставь предзапись.">
+<meta property="og:url" content="https://fulltimemasha.com/kompot">
+<meta property="og:image" content="https://fulltimemasha.com/assets/img/ftm-kompot.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--milk:#EEECE9;--pink:#F7D6EA;--lemon:#FBF3C4;--choc:#2B1A1B;--olive:#8A9163;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{overflow-x:clip}
+body{margin:0;background:var(--milk);color:var(--choc);font-family:Manrope,sans-serif;font-size:17px;line-height:1.6}
+h1,h2,h3{font-family:Montserrat,sans-serif;font-weight:600;letter-spacing:-.05em;line-height:1.08;margin:0}
+h2{font-size:clamp(34px,5vw,56px)}
+.acc{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;letter-spacing:0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:3px;text-transform:uppercase;opacity:.65}
+.btn{display:inline-block;text-decoration:none;border-radius:999px;padding:16px 30px;font-weight:700;font-size:16px;border:2px solid var(--choc);cursor:pointer;font-family:Manrope,sans-serif;transition:transform .2s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-main{background:var(--choc);color:#fff}
+.btn-ghost{background:transparent;color:var(--choc)}
+.btn-pink{background:var(--pink);color:var(--choc);border-color:var(--pink)}
+header.site{position:sticky;top:0;background:rgba(238,236,233,.92);backdrop-filter:blur(8px);z-index:50;border-bottom:1px solid rgba(43,26,27,.08)}
+.header-in{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.logo{text-decoration:none;color:var(--choc);line-height:1}
+.logo b{font-family:Montserrat,sans-serif;font-weight:600;letter-spacing:-.05em;font-size:32px;display:block}
+.logo span{font-size:12px;letter-spacing:2px;text-transform:uppercase;opacity:.6}
+nav.main{display:flex;gap:26px;flex-wrap:wrap;align-items:center}
+nav.main a{color:var(--choc);text-decoration:none;font-weight:600;font-size:15px}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:48px;align-items:center;padding:72px 0 80px}
+.hero h1{font-size:clamp(40px,6vw,72px)}
+.hero p.lead{font-size:19px;max-width:520px;margin:24px 0}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin:8px 0 18px}
+.small{font-size:14px;opacity:.7}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;height:auto;display:block;border-radius:28px;object-fit:cover}
+.hero-cap{position:absolute;left:18px;bottom:52px;background:var(--pink);padding:10px 20px;border-radius:14px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;transform:rotate(-3deg)}
+.hero-loc{margin-top:14px;font-size:14px;letter-spacing:2px;text-transform:uppercase;opacity:.65;text-align:center}
+.marquee{background:var(--pink);overflow:hidden;padding:14px 0;border-top:2px solid var(--choc);border-bottom:2px solid var(--choc)}
+.marquee-track{display:flex;gap:0;white-space:nowrap;font-family:Montserrat,sans-serif;font-weight:600;letter-spacing:-.02em;font-size:20px;width:max-content;animation:mq 28s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+section.block{padding:84px 0}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px}
+.card{background:var(--white);border-radius:24px;padding:30px;border:1px solid rgba(43,26,27,.08)}
+.card h3{font-size:24px;margin-bottom:10px}
+.card p{margin:0;opacity:.85}
+.badge{display:inline-block;background:var(--lemon);border-radius:999px;padding:4px 14px;font-size:13px;font-weight:700;margin-bottom:14px}
+.founder{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:center}
+.founder img{width:100%;height:auto;display:block;border-radius:28px;object-fit:cover}
+.founder-cap{margin-top:12px;text-align:center}
+.founder-cap b{display:block;font-family:Montserrat,sans-serif}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
+.chip{background:var(--white);border:1.5px solid var(--choc);border-radius:999px;padding:8px 16px;font-weight:600;font-size:14px}
+blockquote{margin:22px 0;padding:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:26px;line-height:1.35}
+.sub-panel{background:var(--pink);border-radius:32px;padding:48px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.price{font-family:Montserrat,sans-serif;font-weight:600;letter-spacing:-.05em;font-size:clamp(52px,7vw,84px);line-height:1;margin:14px 0}
+.sub-panel ul{margin:10px 0 0;padding-left:20px}
+.sub-panel li{margin:8px 0}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:40px}
+.step{background:var(--white);border-radius:24px;padding:28px;border:1px solid rgba(43,26,27,.08)}
+.step .num{font-family:Montserrat,sans-serif;font-weight:600;font-size:40px;color:var(--olive)}
+.step h3{font-size:21px;margin:10px 0 8px}
+.step p{margin:0;opacity:.85}
+.form-card{background:var(--white);border-radius:32px;padding:44px;border:1px solid rgba(43,26,27,.08)}
+.fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:28px}
+.field{display:flex;flex-direction:column;gap:8px}
+.field.full{grid-column:1/-1}
+.field label{font-weight:700;font-size:15px}
+.field input,.field select,.field textarea{font-size:16px;font-family:Manrope,sans-serif;padding:14px 16px;border:1.5px solid rgba(43,26,27,.25);border-radius:14px;background:#fff;color:var(--choc);width:100%}
+.field textarea{min-height:110px;resize:vertical}
+.field.invalid input,.field.invalid select,.field.invalid textarea{border-color:#e75480;outline:2px solid var(--pink)}
+.hint{display:none;color:#c2185b;font-size:14px;font-weight:600}
+.field.invalid .hint{display:block}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pill{border:1.5px solid var(--choc);background:#fff;color:var(--choc);border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600;cursor:pointer;font-family:Manrope,sans-serif}
+.pill[aria-pressed="true"]{background:var(--pink);border-color:var(--pink)}
+.consent{display:flex;gap:12px;align-items:flex-start;background:var(--milk);border-radius:16px;padding:20px}
+.consent input{width:22px;height:22px;flex:0 0 auto;margin-top:3px;accent-color:var(--choc)}
+.consent label{font-size:15px;line-height:1.55;font-weight:500}
+.hp{position:absolute;left:-9999px;top:-9999px;height:1px;width:1px;overflow:hidden}
+button[type=submit]{width:100%;margin-top:8px}
+button[type=submit]:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.form-msg{font-size:15px;min-height:1.3em;margin:12px 0 0;text-align:center}
+.form-msg.err{color:#c2185b;font-weight:600}
+.success{text-align:center;padding:30px 10px}
+.success h3{font-size:34px;margin-bottom:12px}
+.faq-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:40px;align-items:start}
+.faq{background:var(--white);border-radius:20px;border:1px solid rgba(43,26,27,.08);overflow:hidden}
+.faq button{width:100%;text-align:left;background:none;border:0;padding:22px 24px;font-family:Manrope,sans-serif;font-weight:700;font-size:17px;color:var(--choc);cursor:pointer;display:flex;justify-content:space-between;gap:14px}
+.faq .ans{display:none;padding:0 24px 22px;opacity:.9}
+.faq.open .ans{display:block}
+.cta{background:var(--choc);color:#fff;text-align:center;padding:84px 24px;border-radius:32px}
+.cta h2{color:#fff}
+.cta p{opacity:.85}
+footer.site{padding:48px 0 60px}
+.footer-in{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-start}
+footer.site a{color:var(--choc)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.marquee-track{animation:none}}
+@media (max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:720px){
+ nav.main a:not(.btn){display:none}
+ .hero,.founder,.sub-panel{grid-template-columns:minmax(0,1fr)}
+ .hero{padding:44px 0 56px}
+ .cards,.steps,.fgrid,.faq-grid{grid-template-columns:minmax(0,1fr)}
+ .form-card{padding:26px 20px}
+ .sub-panel{padding:30px 22px}
+ section.block{padding:56px 0}
+}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap header-in">
+    <a class="logo" href="/kompot"><b>компот</b><span>клуб подруг</span></a>
+    <nav class="main">
+      <a href="#vstrechi">Встречи</a>
+      <a href="#osnovatelnica">Основательница</a>
+      <a href="#podpiska">Подписка</a>
+      <a href="#how">Как вступить</a>
+      <a href="#voprosy">Вопросы</a>
+      <a class="btn btn-main" href="#anketa" style="padding:12px 24px">Предзапись</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="wrap hero">
+  <div class="reveal">
+    <span class="eyebrow">Клуб подруг · Raleigh–Durham</span>
+    <h1 style="margin-top:18px">Не надо быть <span class="acc">хорошей девочкой,</span> чтобы найти подруг.</h1>
+    <p class="lead">Компот — закрытый клуб по подписке для русскоязычных девушек 18+ в Raleigh–Durham. Встречаемся вживую, пробуем новое и дружим по-настоящему.</p>
+    <div class="hero-btns">
+      <a class="btn btn-main" href="#anketa">Оставить заявку</a>
+      <a class="btn btn-ghost" href="#how">Как это работает ↓</a>
+    </div>
+    <p class="small">Предзапись открыта · ответим в течение 3 дней</p>
+  </div>
+  <div class="hero-photo reveal">
+    <img src="/assets/img/ftm-kompot-tall.jpg" alt="Компот — клуб подруг">
+    <span class="hero-cap">Двери открыты для своих.</span>
+    <p class="hero-loc">Raleigh · Durham · Cary · Chapel Hill</p>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>подруги · без кринжа · бранчи · книжный клуб · вино · трипы · честность · смех ·&nbsp;</span><span>подруги · без кринжа · бранчи · книжный клуб · вино · трипы · честность · смех ·&nbsp;</span></div></div>
+
+<section class="wrap block reveal" id="vstrechi">
+  <span class="eyebrow">01</span>
+  <h2 style="margin-top:12px">Что будет внутри</h2>
+  <div class="cards">
+    <div class="card"><h3>Встречи</h3><p>Раз в месяц — бранч, книжный клуб, кино или спонтанная прогулка. Встречаемся вживую, а не в комментариях.</p></div>
+    <div class="card"><h3>Чат подруг</h3><p>Закрытый чат, где можно спросить что угодно — от врача до платья на свадьбу.</p></div>
+    <div class="card"><h3>Новые хобби</h3><p>Каждое занятие — шанс попробовать то, что давно откладывала.</p></div>
+    <div class="card"><h3>События по сезонам</h3><p>Хэллоуин, пижамные вечера, летние пикники, декабрьский адвент.</p></div>
+    <div class="card"><h3>Без кринжа</h3><p>Никаких продаж и нетворкинга с визитками. Только живое общение и тёплая атмосфера.</p></div>
+    <div class="card"><h3>Путешествия и город</h3><p>Поездки по выходным и прогулки по любимым местам Triangle.</p></div>
+  </div>
+</section>
+
+<section class="wrap block reveal" style="padding-top:0">
+  <h2>Встречаемся <span class="acc">так</span></h2>
+  <p class="eyebrow" style="margin-top:10px">Выбери своё</p>
+  <div class="cards">
+    <div class="card"><span class="badge">Формат</span><h3>Бранч</h3><p>Еда, смех и лёгкий разговор в любимом кафе. Без дресс-кода — только ты.</p></div>
+    <div class="card"><span class="badge">Формат</span><h3>Вечерние посиделки</h3><p>Тёплые вечера с вином, настолками и историями из жизни.</p></div>
+    <div class="card"><span class="badge">Формат</span><h3>Книжный клуб</h3><p>Читаем, спорим и вместе выбираем следующую книгу.</p></div>
+    <div class="card"><span class="badge">Формат</span><h3>Прогулки</h3><p>Прогулки по городу, паркам и красивым местам вокруг.</p></div>
+    <div class="card"><span class="badge">Формат</span><h3>Культурные выезды</h3><p>Музеи, выставки, спектакли и ярмарки в Triangle.</p></div>
+    <div class="card"><span class="badge">Формат</span><h3>Путешествия</h3><p>Поездки на выходные, совместные приключения и новые впечатления.</p></div>
+  </div>
+</section>
+
+<section class="wrap block reveal" id="osnovatelnica" style="padding-top:0">
+  <div class="founder">
+    <div>
+      <img src="/assets/img/masha-portrait-original.jpg" alt="Маша — основательница клуба Компот">
+      <p class="founder-cap"><b>Маша</b><span>Основательница клуба</span></p>
+    </div>
+    <div>
+      <span class="eyebrow">Основательница</span>
+      <h2 style="margin:12px 0 18px">Привет, я <span class="acc">Маша</span></h2>
+      <p>Я переехала в Штаты и начала всё с нуля. Запустила 11 бизнесов, но найти подруг рядом оказалось сложнее всего. Компот — клуб, которого мне самой не хватало.</p>
+      <blockquote>«Мне всегда хотелось, чтобы рядом были девушки, которым можно позвонить, а не просто написать в комментариях».</blockquote>
+      <div class="chips">
+        <span class="chip">11 бизнесов — с нуля</span>
+        <span class="chip">Живу в Raleigh–Durham</span>
+        <span class="chip">Открыла клуб, который искала сама</span>
+      </div>
+      <a class="btn btn-ghost" href="https://www.instagram.com/fulltimemasha" target="_blank" rel="noopener">Познакомиться в Instagram</a>
+    </div>
+  </div>
+</section>
+
+<section class="wrap block reveal" id="podpiska" style="padding-top:0">
+  <div class="sub-panel">
+    <div>
+      <span class="eyebrow">Подписка</span>
+      <h2 style="margin-top:12px">Один тариф — <span class="acc">всё внутри</span></h2>
+      <p class="price">$120 <span style="font-size:28px;letter-spacing:0">/ месяц</span></p>
+      <p><strong>Насыщенное расписание каждый месяц.</strong> Каждый месяц — новая программа для участниц клуба: путешествуем вместе, ходим на выставки и в театры, устраиваем ужины, занимаемся спортом, смотрим кино, веселимся и учимся новому.</p>
+      <p class="small">Отменить можно в любой момент, без объяснений.</p>
+      <a class="btn btn-main" href="#anketa" style="margin-top:10px">Оставить заявку</a>
+    </div>
+    <div>
+      <h3 style="font-size:24px">Всё включено:</h3>
+      <ul>
+        <li>Закрытый чат подруг</li>
+        <li>Все встречи и события месяца</li>
+        <li>Бранчи, книжный клуб и вечерние посиделки</li>
+        <li>Возможность приглашать друзей на открытые встречи</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="wrap block reveal" id="how" style="padding-top:0">
+  <h2>Как вступить в <span class="acc">клуб</span></h2>
+  <div class="steps">
+    <div class="step"><span class="num">1</span><h3>Оставь заявку</h3><p>Заполни короткую анкету — это займёт 5 минут.</p></div>
+    <div class="step"><span class="num">2</span><h3>Мы познакомимся</h3><p>Маша лично читает каждую анкету и отвечает в течение 3 дней.</p></div>
+    <div class="step"><span class="num">3</span><h3>Получи приглашение</h3><p>После одобрения пришлём ссылку на оплату и приглашение в чат.</p></div>
+    <div class="step"><span class="num">4</span><h3>Приходи на встречу</h3><p>Всё, ты своя. Приходи на первую встречу и знакомься.</p></div>
+  </div>
+</section>
+
+<section class="wrap block reveal" id="anketa" style="padding-top:0">
+  <div class="form-card">
+    <div id="form-wrap">
+      <h2>Анкета</h2>
+      <p>Расскажи о себе — это займёт 5 минут.</p>
+      <form id="kompot-form" novalidate>
+        <div class="fgrid">
+          <div class="field"><label for="f-name">Имя *</label><input id="f-name" name="name" type="text" placeholder="Имя" autocomplete="name"><span class="hint">Заполни, пожалуйста</span></div>
+          <div class="field"><label for="f-age">Возраст *</label><select id="f-age" name="age"><option value="">Выбери</option><option>18–24</option><option>25–30</option><option>31–40</option><option>41+</option></select><span class="hint">Заполни, пожалуйста</span></div>
+          <div class="field"><label for="f-city">Где живёшь *</label><select id="f-city" name="city"><option value="">Выбери</option><option>Raleigh</option><option>Durham</option><option>Cary</option><option>Chapel Hill</option><option>Другое</option></select><span class="hint">Заполни, пожалуйста</span></div>
+          <div class="field"><label for="f-time">Как давно в США *</label><select id="f-time" name="time_in_us"><option value="">Выбери</option><option>Меньше года</option><option>1–3 года</option><option>3–5 лет</option><option>Больше 5 лет</option></select><span class="hint">Заполни, пожалуйста</span></div>
+          <div class="field"><label for="f-insta">Инстаграм *</label><input id="f-insta" name="instagram" type="text" placeholder="@ник — открой профиль на время отбора"><span class="hint">Заполни, пожалуйста</span></div>
+          <div class="field"><label for="f-contact">Как с тобой связаться *</label><input id="f-contact" name="contact" type="text" placeholder="Телефон, WhatsApp или Telegram"><span class="hint">Заполни, пожалуйста</span></div>
+          <div class="field full"><label for="f-occ">Чем занимаешься *</label><input id="f-occ" name="occupation" type="text" placeholder="Работа, бизнес, учёба, дети — всё считается"><span class="hint">Заполни, пожалуйста</span></div>
+          <div class="field full"><label for="f-about">Расскажи о себе *</label><textarea id="f-about" name="about" placeholder="3–5 предложений, как рассказала бы новой подруге"></textarea><span class="hint">Заполни, пожалуйста</span></div>
+          <div class="field full"><label>Что тебе ближе</label><div class="pills" data-group="closer">
+            <button type="button" class="pill" aria-pressed="false">Бранчи</button>
+            <button type="button" class="pill" aria-pressed="false">Книжный клуб</button>
+            <button type="button" class="pill" aria-pressed="false">Прогулки</button>
+            <button type="button" class="pill" aria-pressed="false">Вечера</button>
+            <button type="button" class="pill" aria-pressed="false">Путешествия</button>
+            <button type="button" class="pill" aria-pressed="false">Кино</button>
+          </div></div>
+          <div class="field full"><label for="f-proud">Чем ты гордишься</label><textarea id="f-proud" name="proud" placeholder="Можно хвалиться"></textarea></div>
+          <div class="field"><label for="f-freq">Как часто планируешь приходить *</label><select id="f-freq" name="frequency"><option value="">Выбери</option><option>Каждый месяц</option><option>Раз в 2–3 месяца</option><option>Пока не знаю</option></select><span class="hint">Заполни, пожалуйста</span></div>
+          <div class="field"><label for="f-source">Как узнала о клубе *</label><select id="f-source" name="source"><option value="">Выбери</option><option>Instagram</option><option>От подруги</option><option>Поиск</option><option>Другое</option></select><span class="hint">Заполни, пожалуйста</span></div>
+          <div class="field full"><label for="f-bring">Хочешь что-то принести в клуб?</label><textarea id="f-bring" name="bring_text" placeholder="Провести встречу, научить, позвать в своё место"></textarea></div>
+          <div class="field full"><label>Принести в клуб</label><div class="pills" data-group="bring_pills">
+            <button type="button" class="pill" aria-pressed="false">Провести встречу</button>
+            <button type="button" class="pill" aria-pressed="false">Научить чему-то</button>
+            <button type="button" class="pill" aria-pressed="false">Пригласить в своё место</button>
+            <button type="button" class="pill" aria-pressed="false">Принести угощение</button>
+            <button type="button" class="pill" aria-pressed="false">Помочь с организацией</button>
+          </div></div>
+          <div class="field full">
+            <div class="consent">
+              <input id="f-consent" name="consent" type="checkbox">
+              <label for="f-consent">Мне есть 18 лет, и я согласна с правилами клуба: подписка $120 в месяц, отменить можно в любой момент. Согласна на публикацию фото с мероприятий с моего согласия. Фотографии других участниц не публикуются без их согласия. Все, что происходит в клубе, остается в клубе.</label>
+            </div>
+            <span class="hint" id="consent-hint">Заполни, пожалуйста</span>
+          </div>
+        </div>
+        <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+        <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign">
+        <button type="submit" class="btn btn-main" id="submit-btn" disabled>Отправить заявку</button>
+        <p class="small" style="text-align:center;margin-top:12px">Отправляя заявку, ты соглашаешься на обработку персональных данных.</p>
+        <p class="form-msg" id="form-msg" role="status"></p>
+      </form>
+    </div>
+    <div id="success" class="success" hidden>
+      <h3>Заявка отправлена!</h3>
+      <p id="success-text">Спасибо! Маша свяжется с тобой в течение 3 дней.</p>
+      <button type="button" class="btn btn-ghost" id="again-btn">Отправить ещё одну заявку</button>
+    </div>
+  </div>
+</section>
+
+<section class="wrap block reveal" id="voprosy" style="padding-top:0">
+  <h2>Вопросы и <span class="acc">ответы</span></h2>
+  <div class="faq-grid">
+    <div class="faq open"><button type="button" aria-expanded="true">Почему «Компот»? <span>+</span></button><div class="ans">Потому что «пойду пить с подругами компот» звучит теплее, чем «иду на нетворкинг». Это что-то домашнее и немного дерзкое — как и мы.</div></div>
+    <div class="faq"><button type="button" aria-expanded="false">Кто может вступить? <span>+</span></button><div class="ans">Русскоязычные девушки от 18 лет, которые живут в Raleigh, Durham, Cary, Chapel Hill и рядом. Профессия и опыт в Штатах не важны — важно желание дружить и приходить.</div></div>
+    <div class="faq"><button type="button" aria-expanded="false">Я только переехала — мне подойдёт? <span>+</span></button><div class="ans">Да, клуб как раз для этого. За пару встреч у тебя появятся люди, которым можно написать в пятницу вечером.</div></div>
+    <div class="faq"><button type="button" aria-expanded="false">Как часто мы встречаемся? <span>+</span></button><div class="ans">Несколько раз в месяц, в разные дни и в разных форматах. Расписание на месяц — в закрытом чате.</div></div>
+    <div class="faq"><button type="button" aria-expanded="false">Можно ли привести подругу? <span>+</span></button><div class="ans">На открытые встречи — да. На клубные приходят только участницы, но подруга может оставить свою анкету.</div></div>
+    <div class="faq"><button type="button" aria-expanded="false">А если мне не понравится? <span>+</span></button><div class="ans">Подписку можно отменить в любой момент, без объяснений.</div></div>
+    <div class="faq"><button type="button" aria-expanded="false">Как проходит оплата? <span>+</span></button><div class="ans">После одобрения анкеты мы пришлём ссылку на оплату картой. Списание раз в месяц.</div></div>
+    <div class="faq"><button type="button" aria-expanded="false">Сколько ждать ответа? <span>+</span></button><div class="ans">Мы читаем анкеты сами и отвечаем в течение 3 дней.</div></div>
+  </div>
+</section>
+
+<section class="wrap reveal" style="padding-bottom:84px">
+  <div class="cta">
+    <h2>Готова найти <span class="acc">своих?</span></h2>
+    <p>Оставь заявку — и приходи на первую встречу.</p>
+    <a class="btn btn-pink" href="#anketa" style="margin-top:14px">Оставить заявку</a>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap footer-in">
+    <div>
+      <a class="logo" href="/kompot"><b>компот</b><span>клуб подруг · Raleigh–Durham</span></a>
+      <p class="small" style="margin-top:14px">Instagram клуба: <a href="https://www.instagram.com/kompot.raleigh" target="_blank" rel="noopener">@kompot.raleigh</a></p>
+    </div>
+    <nav class="main" style="display:flex;gap:22px;flex-wrap:wrap">
+      <a href="#vstrechi">Встречи</a>
+      <a href="#podpiska">Подписка</a>
+      <a href="#voprosy">Вопросы</a>
+      <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Наверх ↑</a>
+    </nav>
+  </div>
+  <div class="wrap"><p class="small" style="margin-top:28px">© 2026 Компот · Сделано с любовью в Raleigh–Durham</p></div>
+</footer>
+
+<script>
+(function(){
+  // FAQ accordion
+  document.querySelectorAll('.faq button').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.closest('.faq'), open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open?'true':'false');
+    });
+  });
+  // Reveal on scroll
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduce && 'IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.08});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  } else { document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');}); }
+  // Pills
+  document.querySelectorAll('.pills').forEach(function(group){
+    group.querySelectorAll('.pill').forEach(function(p){
+      p.addEventListener('click',function(){ p.setAttribute('aria-pressed', p.getAttribute('aria-pressed')==='true'?'false':'true'); });
+    });
+  });
+  function pills(name){ var g=document.querySelector('[data-group="'+name+'"]'); if(!g) return []; return Array.prototype.slice.call(g.querySelectorAll('.pill[aria-pressed="true"]')).map(function(p){return p.textContent.trim();}); }
+  // UTM
+  var qs=new URLSearchParams(location.search), form=document.getElementById('kompot-form');
+  ['utm_source','utm_medium','utm_campaign'].forEach(function(k){ var inp=form.querySelector('[name="'+k+'"]'); if(inp) inp.value=qs.get(k)||''; });
+  // Consent gates submit
+  var consent=document.getElementById('f-consent'), submitBtn=document.getElementById('submit-btn');
+  consent.addEventListener('change',function(){ submitBtn.disabled=!consent.checked; if(consent.checked) document.getElementById('consent-hint').style.display='none'; });
+  // Validation
+  var requiredIds=['f-name','f-age','f-city','f-time','f-insta','f-contact','f-occ','f-about','f-freq','f-source'];
+  function validate(){
+    var ok=true;
+    requiredIds.forEach(function(id){ var el=document.getElementById(id), field=el.closest('.field'), bad=!el.value.trim(); field.classList.toggle('invalid',bad); if(bad) ok=false; });
+    if(!consent.checked){ document.getElementById('consent-hint').style.display='block'; ok=false; }
+    return ok;
+  }
+  requiredIds.forEach(function(id){ var el=document.getElementById(id); el.addEventListener('input',function(){ el.closest('.field').classList.remove('invalid'); }); el.addEventListener('change',function(){ el.closest('.field').classList.remove('invalid'); }); });
+  var msg=document.getElementById('form-msg');
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault(); msg.textContent=''; msg.className='form-msg';
+    if(!validate()){ msg.textContent='Заполни, пожалуйста, все обязательные поля.'; msg.classList.add('err'); return; }
+    var fd=new FormData(form), data={};
+    fd.forEach(function(v,k){ data[k]=v; });
+    data.consent=consent.checked; data.closer=pills('closer'); data.bring_pills=pills('bring_pills');
+    submitBtn.disabled=true; submitBtn.textContent='Отправляем…';
+    fetch('/api/kompot',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
+      .then(function(r){ return r.json().then(function(j){ return {ok:r.ok, j:j}; }); })
+      .then(function(res){
+        if(res.ok && res.j.ok){
+          document.getElementById('success-text').textContent='Спасибо, '+data.name+'! Маша свяжется с тобой в течение 3 дней.';
+          document.getElementById('form-wrap').hidden=true;
+          document.getElementById('success').hidden=false;
+          document.getElementById('anketa').scrollIntoView({behavior:'smooth'});
+        } else { throw new Error((res.j && res.j.error) || 'Ошибка'); }
+      })
+      .catch(function(e){ msg.textContent=e.message && e.message!=='Ошибка' ? e.message : 'Не получилось отправить — попробуй ещё раз.'; msg.classList.add('err'); })
+      .finally(function(){ submitBtn.disabled=!consent.checked; submitBtn.textContent='Отправить заявку'; });
+  });
+  document.getElementById('again-btn').addEventListener('click',function(){
+    form.reset();
+    document.querySelectorAll('.pill[aria-pressed="true"]').forEach(function(p){p.setAttribute('aria-pressed','false');});
+    submitBtn.disabled=true;
+    document.getElementById('success').hidden=true;
+    document.getElementById('form-wrap').hidden=false;
+  });
+})();
+</script>
+</body>
+</html>
