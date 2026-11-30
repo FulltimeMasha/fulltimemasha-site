@@ -19,11 +19,13 @@
 :root{--milk:#EEECE9;--pink:#F7D6EA;--lemon:#FBF3C4;--choc:#2B1A1B;--olive:#8A9163;--white:#fff}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-html,body{overflow-x:clip}
+html,body{overflow-x:hidden;overflow-x:clip}
+.wrap.block,.wrap.hero{padding-left:24px;padding-right:24px}
 body{margin:0;background:var(--milk);color:var(--choc);font-family:Manrope,sans-serif;font-size:17px;line-height:1.6}
 h1,h2,h3{font-family:Montserrat,sans-serif;font-weight:600;letter-spacing:-.05em;line-height:1.08;margin:0}
-h2{font-size:clamp(34px,5vw,56px)}
-.acc{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;letter-spacing:0}
+h2{font-size:clamp(32px,4.2vw,44px);line-height:1.05}
+.acc-pink{background:var(--pink);padding:0 12px}
+.acc{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;letter-spacing:0}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
 .eyebrow{font-size:13px;font-weight:700;letter-spacing:3px;text-transform:uppercase;opacity:.65}
 .btn{display:inline-block;text-decoration:none;border-radius:999px;padding:16px 30px;font-weight:700;font-size:16px;border:2px solid var(--choc);cursor:pointer;font-family:Manrope,sans-serif;transition:transform .2s ease}
@@ -40,24 +42,31 @@ nav.main{display:flex;gap:26px;flex-wrap:wrap;align-items:center}
 nav.main a{color:var(--choc);text-decoration:none;font-weight:600;font-size:15px}
 nav.main a.btn-main{color:#fff}
 .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:48px;align-items:center;padding:72px 0 80px}
-.hero h1{font-size:clamp(40px,6vw,72px)}
+.hero h1{font-size:clamp(44px,6.4vw,76px);line-height:1}
+h1 .caps{text-transform:uppercase}
 .hero p.lead{font-size:19px;max-width:520px;margin:24px 0}
 .hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin:8px 0 18px}
 .small{font-size:14px;opacity:.7}
 .hero-photo{position:relative}
-.collage{display:grid;grid-template-columns:1.15fr .85fr;grid-template-rows:1fr 1fr;gap:14px;height:560px}
-.collage img{width:100%;height:100%;display:block;border-radius:24px;object-fit:cover}
-.collage img:first-child{grid-row:1/3}
-@media (max-width:720px){.collage{height:420px}}
+.collage{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:300px 215px;gap:14px}
+.collage img{width:100%;height:100%;display:block;border-radius:20px;object-fit:cover}
+.collage img:first-child{grid-column:1/3}
+@media (max-width:720px){.collage{grid-template-rows:190px 140px}}
 .hero-cap{position:absolute;left:18px;bottom:52px;background:var(--pink);padding:10px 20px;border-radius:14px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;transform:rotate(-3deg)}
-.hero-loc{margin-top:14px;font-size:14px;letter-spacing:2px;text-transform:uppercase;opacity:.65;text-align:center}
+.hero-loc{margin-top:16px;font-size:14px;font-weight:700;letter-spacing:0;text-transform:none;opacity:.85;text-align:center}
 .marquee{background:var(--pink);overflow:hidden;padding:14px 0;border-top:2px solid var(--choc);border-bottom:2px solid var(--choc)}
 .marquee-track{display:flex;gap:0;white-space:nowrap;font-family:Montserrat,sans-serif;font-weight:600;letter-spacing:-.02em;font-size:20px;width:max-content;animation:mq 28s linear infinite}
 @keyframes mq{to{transform:translateX(-50%)}}
 section.block{padding:84px 0}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px}
-.card{background:var(--white);border-radius:24px;padding:30px;border:1px solid rgba(43,26,27,.08)}
-.card h3{font-size:24px;margin-bottom:10px}
+.card{border-radius:24px;padding:28px}
+.card.c-pink{background:var(--pink)}
+.card.c-cream{background:#F4F0EB}
+.card.c-yellow{background:var(--lemon)}
+.card.c-white{background:var(--white)}
+.card h3{font-size:22px;letter-spacing:-.03em;margin-bottom:10px}
+#formaty .card h3{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:32px;letter-spacing:0;line-height:1}
+#formaty .badge{display:none}
 .card p{margin:0;opacity:.85}
 .badge{display:inline-block;background:var(--lemon);border-radius:999px;padding:4px 14px;font-size:13px;font-weight:700;margin-bottom:14px}
 .founder{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:center}
@@ -67,13 +76,14 @@ section.block{padding:84px 0}
 .chips{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
 .chip{background:var(--white);border:1.5px solid var(--choc);border-radius:999px;padding:8px 16px;font-weight:600;font-size:14px}
 blockquote{margin:22px 0;padding:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:26px;line-height:1.35}
-.sub-panel{background:var(--pink);border-radius:32px;padding:48px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
-.price{font-family:Montserrat,sans-serif;font-weight:600;letter-spacing:-.05em;font-size:clamp(52px,7vw,84px);line-height:1;margin:14px 0}
-.sub-panel ul{margin:10px 0 0;padding-left:20px}
+.sub-panel{background:var(--milk);border-radius:28px;padding:36px;max-width:560px;margin:0 auto;text-align:center}
+.price{font-family:Montserrat,sans-serif;font-weight:600;letter-spacing:-.05em;font-size:64px;line-height:1;margin:14px 0}
+.sub-panel ul{margin:10px 0 0;padding:0;list-style:none;display:inline-block;text-align:left}
+.sub-panel li::before{content:'\2726  '}
 .sub-panel li{margin:8px 0}
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:40px}
-.step{background:var(--white);border-radius:24px;padding:28px;border:1px solid rgba(43,26,27,.08)}
-.step .num{font-family:Montserrat,sans-serif;font-weight:600;font-size:40px;color:var(--olive)}
+.step{background:var(--white);border-radius:24px;padding:28px}
+.step .num{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:56px;color:var(--choc);line-height:.8;display:block}
 .step h3{font-size:21px;margin:10px 0 8px}
 .step p{margin:0;opacity:.85}
 .form-card{background:var(--white);border-radius:32px;padding:44px;border:1px solid rgba(43,26,27,.08)}
@@ -104,12 +114,12 @@ button[type=submit]:disabled{opacity:.45;cursor:not-allowed;transform:none}
 .faq button{width:100%;text-align:left;background:none;border:0;padding:22px 24px;font-family:Manrope,sans-serif;font-weight:700;font-size:17px;color:var(--choc);cursor:pointer;display:flex;justify-content:space-between;gap:14px}
 .faq .ans{display:none;padding:0 24px 22px;opacity:.9}
 .faq.open .ans{display:block}
-.cta{background:var(--choc);color:#fff;text-align:center;padding:84px 24px;border-radius:32px}
-.cta h2{color:#fff}
-.cta p{opacity:.85}
-footer.site{padding:48px 0 60px}
+.quote-band{background:var(--pink);color:var(--choc);font-family:Montserrat,sans-serif;font-weight:600;font-size:clamp(34px,5.6vw,64px);line-height:1.05;letter-spacing:-.05em;text-align:center;padding:96px 24px}
+footer.site{background:var(--choc);color:var(--pink);padding:48px 0 60px}
+footer.site .small{color:var(--pink)}
 .footer-in{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-start}
-footer.site a{color:var(--choc)}
+footer.site a{color:var(--pink)}
+footer.site nav.main a{color:var(--pink)}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
 .reveal.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.marquee-track{animation:none}}
@@ -146,7 +156,7 @@ footer.site a{color:var(--choc)}
   <div class="reveal">
     <span class="badge" style="background:var(--lemon);font-size:14px;padding:8px 18px;margin-bottom:16px">первый набор · мест ограничено</span><br>
     <span class="eyebrow">Клуб подруг · Raleigh–Durham</span>
-    <h1 style="margin-top:18px">Клуб, где появляются <span class="acc">подруги</span></h1>
+    <h1 style="margin-top:18px">Клуб, где<br><span class="caps">появляются</span><br><span class="acc acc-pink">подруги</span></h1>
     <p class="lead">Компот — закрытый клуб по подписке для русскоязычных девушек 18+ в Raleigh–Durham. Бранчи, книжный клуб, кино и поездки по выходным. Через пару встреч появляются те, кому можно написать в пятницу вечером.</p>
     <div class="hero-btns">
       <a class="btn btn-main" href="#anketa">Оставить заявку</a>
@@ -160,23 +170,21 @@ footer.site a{color:var(--choc)}
       <img src="/assets/img/miami-cafe.jpg" alt="Встреча в кафе">
       <img src="/assets/img/ftm-kompot-tall.jpg" alt="Компот — клуб подруг">
     </div>
-    <span class="hero-cap" style="bottom:64px">Двери открыты для своих.</span>
-    <p class="hero-loc">Raleigh · Durham · Cary · Chapel Hill</p>
+    <p class="hero-loc">{ Raleigh · Durham · Cary · Chapel Hill · Apex }</p>
   </div>
 </section>
 
-<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>подруги · без кринжа · бранчи · книжный клуб · вино · трипы · честность · смех ·&nbsp;</span><span>подруги · без кринжа · бранчи · книжный клуб · вино · трипы · честность · смех ·&nbsp;</span></div></div>
 
 <section class="wrap block reveal" id="vstrechi">
   <span class="eyebrow">01</span>
   <h2 style="margin-top:12px">Что будет внутри</h2>
   <div class="cards">
-    <div class="card"><h3>Встречи</h3><p>Раз в месяц — бранч, книжный клуб, кино или спонтанная прогулка. Встречаемся вживую, а не в комментариях.</p></div>
-    <div class="card"><h3>Чат подруг</h3><p>Закрытый чат, где можно спросить что угодно — от врача до платья на свадьбу.</p></div>
-    <div class="card"><h3>Новые хобби</h3><p>Каждое занятие — шанс попробовать то, что давно откладывала.</p></div>
-    <div class="card"><h3>События по сезонам</h3><p>Хэллоуин, пижамные вечера, летние пикники, декабрьский адвент.</p></div>
-    <div class="card"><h3>Без кринжа</h3><p>Никаких продаж и нетворкинга с визитками. Только живое общение и тёплая атмосфера.</p></div>
-    <div class="card"><h3>Путешествия и город</h3><p>Поездки по выходным и прогулки по любимым местам Triangle.</p></div>
+    <div class="card c-pink"><h3>Встречи</h3><p>Раз в месяц — бранч, книжный клуб, кино или спонтанная прогулка. Встречаемся вживую, а не в комментариях.</p></div>
+    <div class="card c-cream"><h3>Чат подруг</h3><p>Закрытый чат, где можно спросить что угодно — от врача до платья на свадьбу.</p></div>
+    <div class="card c-yellow"><h3>Новые хобби</h3><p>Каждое занятие — шанс попробовать то, что давно откладывала.</p></div>
+    <div class="card c-cream"><h3>События по сезонам</h3><p>Хэллоуин, пижамные вечера, летние пикники, декабрьский адвент.</p></div>
+    <div class="card c-pink"><h3>Без кринжа</h3><p>Никаких продаж и нетворкинга с визитками. Только живое общение и тёплая атмосфера.</p></div>
+    <div class="card c-yellow"><h3>Путешествия и город</h3><p>Поездки по выходным и прогулки по любимым местам Triangle.</p></div>
   </div>
 </section>
 
@@ -184,14 +192,16 @@ footer.site a{color:var(--choc)}
   <h2>Встречаемся <span class="acc">так</span></h2>
   <p class="eyebrow" style="margin-top:10px">Выбери своё</p>
   <div class="cards">
-    <div class="card"><span class="badge">Формат</span><h3>Бранч</h3><p>Еда, смех и лёгкий разговор в любимом кафе. Без дресс-кода — только ты.</p></div>
-    <div class="card"><span class="badge">Формат</span><h3>Вечерние посиделки</h3><p>Тёплые вечера с вином, настолками и историями из жизни.</p></div>
-    <div class="card"><span class="badge">Формат</span><h3>Книжный клуб</h3><p>Читаем, спорим и вместе выбираем следующую книгу.</p></div>
-    <div class="card"><span class="badge">Формат</span><h3>Прогулки</h3><p>Прогулки по городу, паркам и красивым местам вокруг.</p></div>
-    <div class="card"><span class="badge">Формат</span><h3>Культурные выезды</h3><p>Музеи, выставки, спектакли и ярмарки в Triangle.</p></div>
-    <div class="card"><span class="badge">Формат</span><h3>Путешествия</h3><p>Поездки на выходные, совместные приключения и новые впечатления.</p></div>
+    <div class="card c-white"><h3>Бранч</h3><p>Еда, смех и лёгкий разговор в любимом кафе. Без дресс-кода — только ты.</p></div>
+    <div class="card c-white"><h3>Вечерние посиделки</h3><p>Тёплые вечера с вином, настолками и историями из жизни.</p></div>
+    <div class="card c-white"><h3>Книжный клуб</h3><p>Читаем, спорим и вместе выбираем следующую книгу.</p></div>
+    <div class="card c-white"><h3>Прогулки</h3><p>Прогулки по городу, паркам и красивым местам вокруг.</p></div>
+    <div class="card c-white"><h3>Культурные выезды</h3><p>Музеи, выставки, спектакли и ярмарки в Triangle.</p></div>
+    <div class="card c-white"><h3>Путешествия</h3><p>Поездки на выходные, совместные приключения и новые впечатления.</p></div>
   </div>
 </section>
+
+<div class="quote-band reveal">пойду пить с подругами <span class="acc">компот</span></div>
 
 <section class="wrap block reveal" id="osnovatelnica" style="padding-top:0">
   <div class="founder">
@@ -216,23 +226,18 @@ footer.site a{color:var(--choc)}
 
 <section class="wrap block reveal" id="podpiska" style="padding-top:0">
   <div class="sub-panel">
-    <div>
       <span class="eyebrow">Подписка</span>
       <h2 style="margin-top:12px">Один тариф — <span class="acc">всё внутри</span></h2>
-      <p class="price">$120 <span style="font-size:28px;letter-spacing:0">/ месяц</span></p>
-      <p><strong>Насыщенное расписание каждый месяц.</strong> Каждый месяц — новая программа для участниц клуба: путешествуем вместе, ходим на выставки и в театры, устраиваем ужины, занимаемся спортом, смотрим кино, веселимся и учимся новому.</p>
-      <p class="small">Отменить можно в любой момент, без объяснений.</p>
-      <a class="btn btn-main" href="#anketa" style="margin-top:10px">Оставить заявку</a>
-    </div>
-    <div>
-      <h3 style="font-size:24px">Всё включено:</h3>
+      <p class="price">$120 <span style="font-size:17px;letter-spacing:0;font-family:Manrope,sans-serif;font-weight:400">в месяц</span></p>
       <ul>
         <li>Закрытый чат подруг</li>
         <li>Все встречи и события месяца</li>
         <li>Бранчи, книжный клуб и вечерние посиделки</li>
         <li>Возможность приглашать друзей на открытые встречи</li>
       </ul>
-    </div>
+      <p style="margin-top:20px"><strong>Насыщенное расписание каждый месяц.</strong> Каждый месяц — новая программа для участниц клуба: путешествуем вместе, ходим на выставки и в театры, устраиваем ужины, занимаемся спортом, смотрим кино, веселимся и учимся новому.</p>
+      <p class="small">Оплата — после одобрения анкеты. Отменить можно в любой момент, без объяснений.</p>
+      <a class="btn btn-main" href="#anketa" style="margin-top:10px">Оставить заявку</a>
   </div>
 </section>
 
@@ -317,19 +322,12 @@ footer.site a{color:var(--choc)}
   </div>
 </section>
 
-<section class="wrap reveal" style="padding-bottom:84px">
-  <div class="cta">
-    <h2>Готова найти <span class="acc">своих?</span></h2>
-    <p>Оставь заявку — и приходи на первую встречу.</p>
-    <a class="btn btn-pink" href="#anketa" style="margin-top:14px">Оставить заявку</a>
-  </div>
-</section>
 </main>
 
 <footer class="site">
   <div class="wrap footer-in">
     <div>
-      <a class="logo" href="/kompot"><b>компот</b><span>клуб подруг · Raleigh–Durham</span></a>
+      <a class="logo" href="/kompot" style="color:var(--pink)"><b>компо́т</b><span>клуб подруг · Raleigh–Durham</span></a>
       <p class="small" style="margin-top:14px">Instagram клуба: <a href="https://www.instagram.com/kompot.raleigh" target="_blank" rel="noopener">@kompot.raleigh</a></p>
     </div>
     <nav class="main" style="display:flex;gap:22px;flex-wrap:wrap">
@@ -357,6 +355,7 @@ footer.site a{color:var(--choc)}
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.08});
     document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
   } else { document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');}); }
+  setTimeout(function(){ document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');}); },1600);
   // Pills
   document.querySelectorAll('.pills').forEach(function(group){
     group.querySelectorAll('.pill').forEach(function(p){
