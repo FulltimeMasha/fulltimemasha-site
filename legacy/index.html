@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>The Legacy Project — your story on film and in a book | Fulltime Masha</title>
-<meta name="description" content="A film and a book about the two of you: your roots, childhood, how you met, your kids and dreams, told in your own voices for your grandchildren. By Masha Rudnik.">
+<title>The Legacy Project — who you really are, on film and in a book | Fulltime Masha</title>
+<meta name="description" content="A film and a book about the two of you: your character, values, dreams and what drives you, told in your own voices for your grandchildren. By Masha Rudnik.">
 <meta property="og:title" content="The Legacy Project by Fulltime Masha">
 <meta property="og:description" content="Your family’s story, filmed for the next hundred years.">
 <meta property="og:image" content="https://www.fulltimemasha.com/assets/img/legacy-masha.jpg">
@@ -152,12 +152,12 @@ footer b{font:800 22px Syne}
 <section class="band" id="top">
   <div class="wrap hero">
     <div>
-      <h1>Your great-grandchildren will want to know <span class="serif">how you two met</span></h1>
-      <p class="lead">A film and a book about the two of you. Where each of you comes from, your childhood, growing up, the day you met, your kids, the wild stories and your dreams. Told in your own voices, so the people after you know who you really were.</p>
+      <h1>Your great-grandchildren will want to know <span class="serif">who you really were</span></h1>
+      <p class="lead">A film and a book about the two of you. Your character, what you believe in, what drives you, what you dream about. Where you come from and the choices that made you who you are. Told in your own voices, so the people after you know you, not just your names.</p>
       <div class="cta"><a class="btn" href="#packages">Start your story</a><a class="btn alt" href="#story">Why I do this</a></div>
     </div>
     <div class="ourbox">
-      <div class="fig" id="ours" role="img" aria-label="Two life lines, his and hers, that meet and continue together through kids and dreams"></div>
+      <div class="fig" id="ours" role="img" aria-label="Two life lines, his and hers, that meet and continue together through values, drives and dreams"></div>
       <div class="chips" id="chips" role="tablist" aria-label="Chapters of your story"></div>
       <div class="q" id="q" aria-live="polite"></div>
     </div>
@@ -303,14 +303,14 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 /* our story */
 const CH=[
- ['Where you come from','What did your grandmother cook on Sundays?'],
- ['Childhood','Where did you hide as a kid, and from whom?'],
- ['Growing up','Who did you want to be at sixteen?'],
- ['The day you met','What did you think the first time you saw each other?'],
- ['Your kids','What was the first night home with your baby like?'],
- ['The wild stories','Which story does your family retell at every dinner?'],
- ['Big moves','What did you leave behind, and what did you build?'],
- ['Dreams','What do you want your great-grandchildren to know?']];
+ ['Where you come from','Who in your family are you most like?'],
+ ['Childhood','What were you most afraid of as a kid?'],
+ ['Who you became','What decision changed who you are?'],
+ ['Together','What do you admire most in each other?'],
+ ['What you believe in','What will you never compromise on?'],
+ ['What drives you','What gets you out of bed when it’s hard?'],
+ ['Your dreams','What dream haven’t you told anyone yet?'],
+ ['A letter to them','What do you want your great-grandchildren to know about you?']];
 let cur=3;const ours=$('#ours');
 const drawO=()=>{const W=ours.clientWidth,H=ours.clientHeight,m=26,x=i=>m+(W-2*m)*(i+.5)/9,cy=H*.5,sp=H*.26;
  const her=i=>i<3?cy-sp+Math.sin(i*1.7)*H*.06:cy-4, him=i=>i<3?cy+sp+Math.cos(i*1.5)*H*.06:cy+4;
