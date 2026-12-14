@@ -103,6 +103,9 @@ section{padding-top:clamp(64px,9vw,110px)}
 .mate p{margin:0;color:var(--muted)}
 .dog{grid-template-columns:110px minmax(0,1fr);background:var(--lemon)}
 .dog .frame{width:110px;height:130px;padding:6px;border-radius:18px;transform:rotate(-3deg);box-shadow:0 12px 30px rgba(60,40,20,.18)}
+.cimg{display:block;width:100%;height:100%;object-fit:cover;border-radius:14px}
+.dog .cimg{border-radius:12px}
+@media(max-width:600px){.crewpic .frame{inset:64px 4% 24px}}
 .dog .slot{border-radius:12px;font-size:11px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:20px;margin-top:36px}
 .proj{display:flex;flex-direction:column;gap:10px}
@@ -231,10 +234,10 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items
 <section id="crew">
 <span class="lab">L'equipaggio</span><h2 class="h2" style="margin-top:10px">Ecco l'<em>equipaggio</em></h2>
 <div class="crew">
-<div class="crewpic"><div class="frame"><div class="slot">FOTO DI FAMIGLIA</div></div><span class="glass" style="position:absolute;top:18px;left:18px">tutti a bordo</span></div>
+<div class="crewpic"><div class="frame"><img class="cimg" src="/assets/img/family.jpg" alt="La nostra famiglia con Mika" style="object-position:50% 40%"></div><span class="glass" style="position:absolute;top:18px;left:18px">tutti a bordo</span></div>
 <div class="crewlist">
 <div class="mate"><span class="n">5</span><div><h3>Figlie</h3><p>Istruite a casa, rumorosissime, il motivo per cui facciamo tutto questo.</p></div></div>
-<div class="mate dog"><div class="frame"><div class="slot">MIKA</div></div><div><h3>Mika “Tigra”</h3><p>Border collie, responsabile del buonumore, è già convinta che la barca sia sua.</p></div></div>
+<div class="mate dog"><div class="frame"><img class="cimg" src="/assets/img/mika.jpg" alt="Mika" style="object-position:50% 35%"></div><div><h3>Mika “Tigra”</h3><p>Border collie, responsabile del buonumore, è già convinta che la barca sia sua.</p></div></div>
 <div class="mate" style="background:var(--blush)"><span class="n">1</span><div><h3>Vecchia barca a vela</h3><p>Appena comprata. Il restauro inizia appena arrivano i prossimi progetti.</p></div></div>
 <div class="mate"><span class="n">45<small style="font-size:18px"> ft</small></span><div><h3>Il sogno</h3><p>Un catamarano con spazio per tutti noi e un porto in Florida.</p></div></div>
 </div>

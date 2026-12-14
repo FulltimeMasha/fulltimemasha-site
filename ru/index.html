@@ -103,6 +103,9 @@ section{padding-top:clamp(64px,9vw,110px)}
 .mate p{margin:0;color:var(--muted)}
 .dog{grid-template-columns:110px minmax(0,1fr);background:var(--lemon)}
 .dog .frame{width:110px;height:130px;padding:6px;border-radius:18px;transform:rotate(-3deg);box-shadow:0 12px 30px rgba(60,40,20,.18)}
+.cimg{display:block;width:100%;height:100%;object-fit:cover;border-radius:14px}
+.dog .cimg{border-radius:12px}
+@media(max-width:600px){.crewpic .frame{inset:64px 4% 24px}}
 .dog .slot{border-radius:12px;font-size:11px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:20px;margin-top:36px}
 .proj{display:flex;flex-direction:column;gap:10px}
@@ -236,10 +239,10 @@ em{font-weight:500}
 <section id="crew">
 <span class="lab">Экипаж</span><h2 class="h2" style="margin-top:10px">Знакомьтесь, <em>экипаж</em></h2>
 <div class="crew">
-<div class="crewpic"><div class="frame"><div class="slot">СЕМЕЙНОЕ ФОТО</div></div><span class="glass" style="position:absolute;top:18px;left:18px">все на борту</span></div>
+<div class="crewpic"><div class="frame"><img class="cimg" src="/assets/img/family.jpg" alt="Наша семья и Мика" style="object-position:50% 40%"></div><span class="glass" style="position:absolute;top:18px;left:18px">все на борту</span></div>
 <div class="crewlist">
 <div class="mate"><span class="n">5</span><div><h3>Дочек</h3><p>На домашнем обучении, очень громкие, и всё это мы делаем ради них.</p></div></div>
-<div class="mate dog"><div class="frame"><div class="slot">MIKA</div></div><div><h3>Мика «Тигра»</h3><p>Бордер-колли, главная по настроению, уже уверена, что лодка её.</p></div></div>
+<div class="mate dog"><div class="frame"><img class="cimg" src="/assets/img/mika.jpg" alt="Mika" style="object-position:50% 35%"></div><div><h3>Мика «Тигра»</h3><p>Бордер-колли, главная по настроению, уже уверена, что лодка её.</p></div></div>
 <div class="mate" style="background:var(--blush)"><span class="n">1</span><div><h3>Старая лодка</h3><p>Только купили. Ремонт начнётся, как только придут следующие проекты.</p></div></div>
 <div class="mate"><span class="n">45<small style="font-size:18px"> ft</small></span><div><h3>Мечта</h3><p>Катамаран, где хватит места всем нам, и марина во Флориде.</p></div></div>
 </div>
