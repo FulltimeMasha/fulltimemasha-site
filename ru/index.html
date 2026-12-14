@@ -168,6 +168,13 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items
 h1,h2,h3{letter-spacing:-.03em}
 em{font-weight:500}
 .build{font-size:clamp(16px,1.7vw,22px)}
+.cam{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:28px;align-items:center;border-radius:36px;padding:clamp(28px,5vw,56px);background:var(--fm-caus,none),linear-gradient(160deg,#fdf8de,#fbf3c4 50%,#f7dde2);background-size:cover}
+.cam p{margin:14px 0 22px;font-size:18px;color:var(--muted);max-width:520px}
+.cam .ph{position:relative;justify-self:center;width:min(200px,70%);aspect-ratio:9/16;border-radius:26px;background:#fff;padding:7px;box-shadow:0 20px 44px rgba(60,40,20,.2);transform:rotate(3deg)}
+.cam .ph img{width:100%;height:100%;object-fit:cover;border-radius:20px;display:block}
+.cam .rec{position:absolute;top:18px;left:18px;background:rgba(46,42,38,.55);color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600;display:flex;align-items:center;gap:6px}
+.cam .rec i{width:8px;height:8px;border-radius:50%;background:#ff5a6e}
+@media(max-width:760px){.cam{grid-template-columns:minmax(0,1fr)}}
 </style>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"></head>
 <body>
@@ -290,6 +297,10 @@ em{font-weight:500}
 <div class="bc" style="background:#c6e6ef"><div><span class="lab">Нанять меня</span><h3>Ваш контент-криэйтор</h3><p>Концепция, съёмка и монтаж для вашего бренда на английском, русском или итальянском.</p></div><a class="btn dark" href="https://byrudnik.com" target="_blank" rel="noopener" style="align-self:flex-start">Студия ByRudnik →</a></div>
 </div>
 <div class="kit"><div><span class="lab">Медиакит</span> <span class="soon">СКОРО</span></div><div class="kt"><b>Аудитория, цены, форматы</b><span>Все три языка в одном месте.</span></div><a class="btn" href="/ru/mediakit" style="background:var(--lemon)">Посмотреть →</a></div>
+</section>
+<section id="camera">
+<div class="cam"><div><span class="soon" style="background:var(--ink);color:var(--lemon)">Закрытый клуб · скоро старт</span><h2 class="h2" style="margin-top:14px">Жизнь на <em>камеру</em></h2><p>Клуб про блогинг, контент и монетизацию. Снимаем жизнь на телефон, растём и зарабатываем. Запишись в лист ожидания и узнай о старте первой.</p><a class="btn dark" href="/ru/life-on-camera">Хочу в клуб →</a></div>
+<a class="ph" href="/ru/life-on-camera" aria-label="Жизнь на камеру"><img src="/assets/img/ugc-card.jpg" alt="" loading="lazy"><span class="rec"><i></i>REC</span></a></div>
 </section>
 </div></div>
 
