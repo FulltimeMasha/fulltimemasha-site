@@ -109,6 +109,7 @@ section{padding-top:clamp(64px,9vw,110px)}
 .tile{position:relative;aspect-ratio:4/5;border-radius:28px;overflow:hidden}
 .tile .frame{position:absolute;inset:52px 26px 26px;padding:8px;border-radius:20px}
 .tile .slot{border-radius:14px}
+.pimg{display:block;width:100%;height:100%;object-fit:cover;border-radius:14px}
 .tile .tag{position:absolute;top:14px;left:14px;z-index:2}
 .proj b{font-size:19px;font-weight:600}
 .proj span.d{color:var(--muted);font-size:15px;margin-top:-6px}
@@ -302,15 +303,15 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 const P=[
-['Жизнь на лодке','Наш блог: старая лодка, пять девочек и мечта о катамаране','linear-gradient(170deg,#c6e6ef,#7cc0da)','EN · RU · IT',1,'#series'],
-['ByRudnik','Свадебное, событийное и бизнес-видео','url(/assets/img/shadow-rose.jpg) center/cover','',0,'https://byrudnik.com'],
-['Ezik','Городское медиа для Triangle','radial-gradient(circle at 30% 22%,#fff,transparent 45%),radial-gradient(circle at 75% 85%,#f2c4ce,transparent 50%),linear-gradient(160deg,#fdf8de,#fbf3c4 55%,#f6e3a0)','',0,'https://ezikmedia.com'],
-['Kompot Club','Закрытый клуб для женщин в Triangle','linear-gradient(112deg,#fbf3c4 0 20%,#f2c4ce 20% 45%,#cdb8e6 45% 60%,#fbf3c4 60%)','СКОРО',0,'/kompot'],
-['Domik.Studio','AI-фильмы и анимация, сейчас снимаем dark fantasy сериал','radial-gradient(circle at 70% 30%,#5b4a6e,transparent 55%),#2e2a26','',0,'https://www.instagram.com/domik.film'],
-['Wall33','Наша семейная малярная компания','url(/assets/img/shadow-sun.jpg) center/cover','',0,'https://wall33.com'],
-['Fulltime Masha','Моя музыка','linear-gradient(#f7dde2,#f2c4ce)','',0,'https://music.apple.com/us/album/fulltime-ep/6806238246'],
-['UGC и бренды','Живые видео для брендов, которые подходят нашей жизни','radial-gradient(circle at 30% 30%,#f3f0b0,transparent 55%),radial-gradient(circle at 70% 75%,#b8cf74,transparent 50%),#e8ecaa','',0,'/ru/ugc']];
-document.getElementById('grid').innerHTML=P.map(p=>`<a class="proj" href="${p[5]}"${p[5].startsWith('http')?' target="_blank" rel="noopener"':''}><div class="tile" style="background:${p[2]}">${p[4]?'<svg class="c" aria-hidden="true" style="opacity:.7"><rect width="100%" height="100%" filter="url(#caus)"/></svg>':''}${p[3]?`<span class="${p[3]==='СКОРО'?'soon':'glass'} tag">${esc(p[3])}</span>`:''}<div class="frame"><div class="slot">ФОТО</div></div></div><b>${esc(p[0])}</b><span class="d">${esc(p[1])}</span></a>`).join('');
+['Жизнь на лодке','Наш блог: старая лодка, пять девочек и мечта о катамаране','linear-gradient(170deg,#c6e6ef,#7cc0da)','EN · RU · IT',1,'#series','/assets/img/ftm-blog.jpg'],
+['ByRudnik','Свадебное, событийное и бизнес-видео','url(/assets/img/shadow-rose.jpg) center/cover','',0,'https://byrudnik.com','/assets/img/ftm-byrudnik.jpg'],
+['Ezik','Городское медиа для Triangle','radial-gradient(circle at 30% 22%,#fff,transparent 45%),radial-gradient(circle at 75% 85%,#f2c4ce,transparent 50%),linear-gradient(160deg,#fdf8de,#fbf3c4 55%,#f6e3a0)','',0,'https://ezikmedia.com','/assets/img/ftm-ezik.jpg'],
+['Kompot Club','Закрытый клуб для женщин в Triangle','linear-gradient(112deg,#fbf3c4 0 20%,#f2c4ce 20% 45%,#cdb8e6 45% 60%,#fbf3c4 60%)','СКОРО',0,'/kompot','/assets/img/ftm-kompot-tall.jpg'],
+['Domik.Studio','AI-фильмы и анимация, сейчас снимаем dark fantasy сериал','radial-gradient(circle at 70% 30%,#5b4a6e,transparent 55%),#2e2a26','',0,'https://www.instagram.com/domik.film','/assets/img/ftm-domik.jpg'],
+['Wall33','Наша семейная малярная компания','url(/assets/img/shadow-sun.jpg) center/cover','',0,'https://wall33.com','/assets/img/ftm-wall33.jpg'],
+['Fulltime Masha','Моя музыка','linear-gradient(#f7dde2,#f2c4ce)','',0,'https://music.apple.com/us/album/fulltime-ep/6806238246','/assets/img/ftm-music.jpg'],
+['UGC и бренды','Живые видео для брендов, которые подходят нашей жизни','radial-gradient(circle at 30% 30%,#f3f0b0,transparent 55%),radial-gradient(circle at 70% 75%,#b8cf74,transparent 50%),#e8ecaa','',0,'/ru/ugc','/assets/img/cover-phone.jpg']];
+document.getElementById('grid').innerHTML=P.map(p=>`<a class="proj" href="${p[5]}"${p[5].startsWith('http')?' target="_blank" rel="noopener"':''}><div class="tile" style="background:${p[2]}">${p[4]?'<svg class="c" aria-hidden="true" style="opacity:.7"><rect width="100%" height="100%" filter="url(#caus)"/></svg>':''}${p[3]?`<span class="${p[3]==='СКОРО'?'soon':'glass'} tag">${esc(p[3])}</span>`:''}<div class="frame"><img class="pimg" src="${p[6]}" alt="${esc(p[0])}" loading="lazy" style="object-position:${p[6].includes('ezik')?'left top':'center'}"></div></div><b>${esc(p[0])}</b><span class="d">${esc(p[1])}</span></a>`).join('');
 
 document.getElementById('wl').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,b=document.getElementById('wl-btn'),er=document.getElementById('wl-err');er.hidden=true;b.disabled=true;try{const r=await fetch('/api/waitlist',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:f.name.value,contact:f.contact.value,source:'kompot-ru'})});const j=await r.json().catch(()=>({}));if(r.ok&&j.ok){f.hidden=true;document.getElementById('ok').hidden=false}else{er.textContent=j.error||'Что-то пошло не так. Попробуй ещё раз.';er.hidden=false}}catch(x){er.textContent='Что-то пошло не так. Попробуй ещё раз.';er.hidden=false}b.disabled=false});
 
