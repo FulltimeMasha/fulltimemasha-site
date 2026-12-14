@@ -1,6 +1,6 @@
 // Best-effort Telegram notify — never throws.
-export async function notifyTelegram(text) {
-  const token = process.env.TELEGRAM_BOT_TOKEN, chatId = process.env.TELEGRAM_CHAT_ID;
+export async function notifyTelegram(text, opts = {}) {
+  const token = opts.token || process.env.TELEGRAM_BOT_TOKEN, chatId = opts.chatId || process.env.TELEGRAM_CHAT_ID;
   if (!token || !chatId) return;
   try {
     await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {

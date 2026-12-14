@@ -22,6 +22,8 @@ export default async function handler(req, res) {
     body: JSON.stringify({ name: isLoc ? `[Life on Camera ${source.slice(4).toUpperCase()}] ${name}` : name, contact }),
   });
   if (!r.ok) return res.status(502).json({ ok: false, error: 'Could not save — please try again.' });
-  await notifyTelegram(`Новая заявка ${club} (fulltimemasha.com)${source ? ' · ' + source : ''}\n\nИмя: ${name}\nКонтакт: ${contact}`);
+  const tg = isLoc && process.env.LOC_TELEGRAM_BOT_TOKEN && process.env.LOC_TELEGRAM_CHAT_ID
+    ? { token: process.env.LOC_TELEGRAM_BOT_TOKEN, chatId: process.env.LOC_TELEGRAM_CHAT_ID } : {};
+  await notifyTelegram(`Новая заявка ${club} (fulltimemasha.com)${source ? ' · ' + source : ''}\n\nИмя: ${name}\nКонтакт: ${contact}`, tg);
   return res.status(200).json({ ok: true });
 }
