@@ -77,6 +77,11 @@ header nav a{text-decoration:none}
 .bkp{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}.bkp div{background:var(--lemon);border-radius:20px;padding:12px 18px}
 .bkp b{display:block;font:800 28px Syne,sans-serif;letter-spacing:-.03em}.bkp span{font-size:14px;color:var(--mut)}
 @media(max-width:900px){.bk{grid-template-columns:minmax(0,1fr)}}
+.ab2{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(28px,5vw,72px);align-items:center}
+.ab2 h2{margin-bottom:14px}.ab2 p{color:color-mix(in srgb,var(--bg) 85%,transparent);max-width:40em}
+.mom{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.momart svg{width:100%;height:auto;display:block}
+@media(max-width:900px){.ab2,.mom{grid-template-columns:minmax(0,1fr)}}
 .fanbox{background:var(--lemon);border-radius:32px;padding:20px 20px 18px;position:relative;overflow:hidden}
 .fig{position:relative;height:clamp(260px,30vw,380px)}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%}
@@ -163,7 +168,7 @@ footer b{font:800 22px Syne}
 
 <header>
   <a class="logo" href="/"><b>The Legacy Project</b><span>by Fulltime Masha</span></a>
-  <nav><a href="#story">My story</a><a href="#gift">Gift</a><a href="#how">How it works</a><a href="#book">Book</a><a href="#packages">Packages</a><a href="#start">Start</a></nav>
+  <nav><a href="#story">My story</a><a href="#about">About</a><a href="#gift">Gift</a><a href="#how">How it works</a><a href="#book">Book</a><a href="#packages">Packages</a><a href="#start">Start</a></nav>
 </header>
 
 <section class="band" id="top">
@@ -302,6 +307,31 @@ footer b{font:800 22px Syne}
       <li>Tell me the family stories, even the ones nobody is sure about.</li>
       <li>I weave it all into your story. Family legends stay marked as legends.</li>
     </ol>
+  </div>
+</section>
+
+<section class="band" id="about" style="background:var(--ink);color:var(--bg)">
+  <div class="wrap ab2">
+    <figure class="frame" style="margin:0;transform:rotate(-2deg)"><img src="/assets/img/masha.jpg" alt="Masha Rudnik" style="aspect-ratio:4/5;object-fit:cover"><figcaption style="color:var(--ink)">Masha</figcaption></figure>
+    <div>
+      <h2>About the <span class="serif">filmmaker</span></h2>
+      <p>Masha Rudnik is a mobile filmmaker based in North Carolina. She trained for four years in acting school, including a directing class, and completed filmmaker Blake Ridder’s courses in screenwriting, cinematography, directing techniques and color grading. Through her studio, ByRudnik, she films weddings and events: the speeches, the laughter, the people who may never be in one room again.</p>
+      <p>Her work grew from filming her own family, five daughters and a house full of stories, and realizing how easily a voice, a laugh, a whole life story can be lost with time. She created this project to help people preserve their life history in a thoughtful, private conversation: one unhurried interview, filmed entirely on a mobile phone, and edited into a personal film your family can return to for generations.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="moments">
+  <div class="wrap mom">
+    <div>
+      <span class="vm">Moments worth keeping</span>
+      <h2>Not only life stories. <span class="serif">Big moments too.</span></h2>
+      <p class="lead" style="margin-top:14px">Someone you love is about to leave on a mission? I film the weeks before: their thoughts and feelings, what they hope for, how they get ready and pack, the goodbye at the airport. A film your family will watch again and again while they’re away, and long after they come home.</p>
+      <p class="lead">The same goes for any moment you want to remember just as it was.</p>
+      <div class="bkp"><div><b>from $500</b><span>moment films</span></div></div>
+      <a class="btn" href="#start" id="momentbtn" style="margin-top:22px">Tell me about your moment</a>
+    </div>
+    <div class="momart" aria-hidden="true"><svg viewBox="0 0 400 320"><rect width="400" height="320" rx="36" fill="#c6e6ef"/><circle cx="320" cy="70" r="34" fill="#fbf3c4"/><path d="M40 250h320" stroke="#2e2a26" stroke-width="3" opacity=".25"/><path d="M250 92l70-20-6 14 40 6-40 10 6 14z" fill="#fff" stroke="#2e2a26" stroke-width="2.5" stroke-linejoin="round"/><rect x="140" y="150" width="90" height="100" rx="12" fill="#f2c4ce" stroke="#2e2a26" stroke-width="2.5"/><path d="M165 150v-14a20 20 0 0 1 40 0v14" fill="none" stroke="#2e2a26" stroke-width="2.5"/><path d="M140 186h90" stroke="#2e2a26" stroke-width="2.5"/><rect x="176" y="198" width="18" height="10" rx="2" fill="#2e2a26"/><circle cx="96" cy="120" r="20" fill="#f1c7a4"/><path d="M76 116q2-26 22-24 18 2 18 22-10-10-20-8t-20 10z" fill="#a6795a"/><rect x="74" y="140" width="44" height="70" rx="16" fill="#2e2a26"/><path d="M88 150l8 14 8-14" fill="#fff"/><rect x="80" y="208" width="12" height="42" rx="5" fill="#2e2a26"/><rect x="100" y="208" width="12" height="42" rx="5" fill="#2e2a26"/><rect x="104" y="150" width="34" height="9" rx="4" fill="#2e2a26" transform="rotate(20 104 150)"/><path d="M300 180l7 16 16 7-16 7-7 16-7-16-16-7 16-7z" fill="#e6ad2e"/></svg></div>
   </div>
 </section>
 
@@ -446,6 +476,7 @@ $('#adds').addEventListener('click',e=>{const b=e.target.closest('button');if(!b
 calc();
 /* form */
 $('#bookbtn').addEventListener('click',()=>{const m=$('#fm');if(!m.value)m.value='I’m interested in the legacy memoir book. ';});
+$('#momentbtn').addEventListener('click',()=>{const m=$('#fm');if(!m.value)m.value='I’d like a moment film: ';});
 $('#giftbtn').addEventListener('click',()=>{const m=$('#fm');if(!m.value)m.value='I want to give this as a gift to ';});
 $('#f').addEventListener('submit',async e=>{e.preventDefault();const ok=$('#ok'),btn=$('#f button[type=submit]');btn.disabled=true;ok.hidden=true;
  try{const r=await fetch('/api/legacy',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:$('#fn').value,email:$('#fe').value,family:$('#ff').value,message:$('#fm').value,package:$('#fp').value,website:$('#fw').value})});
