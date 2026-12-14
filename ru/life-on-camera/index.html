@@ -68,8 +68,34 @@ footer{background:#2e2a26;color:#fff;padding-block:48px}
 footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px}
 footer .big{font-family:Syne,sans-serif;font-weight:700;font-size:clamp(36px,7vw,80px);line-height:.95}
 footer .big em{font-family:'Instrument Serif',serif;color:#f2c4ce}
-@media(max-width:860px){.hero,.two{grid-template-columns:minmax(0,1fr)}.me{grid-template-columns:minmax(0,1fr)}.me img{max-width:260px}nav{display:none}}
+@media(max-width:860px){.hero,.two{grid-template-columns:minmax(0,1fr)}.me{grid-template-columns:minmax(0,1fr)}.me img{max-width:200px;justify-self:center}nav{display:none}}
 @media(prefers-reduced-motion:reduce){.rec i{animation:none}}
+.story{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:28px;align-items:center}
+.player{position:relative;height:420px;border-radius:30px;overflow:hidden;box-shadow:0 20px 50px rgba(60,40,20,.15);user-select:none}
+.bars{position:absolute;top:14px;left:16px;right:16px;display:flex;gap:5px;z-index:3}
+.bars i{flex:1;height:4px;border-radius:4px;background:rgba(46,42,38,.18);overflow:hidden}
+.bars b{display:block;height:100%;width:0;background:#2e2a26}
+.sty{position:absolute;inset:0;padding:48px 28px 28px;display:flex;flex-direction:column;justify-content:flex-end;opacity:0;transform:scale(.97);transition:opacity .35s,transform .35s}
+.sty.on{opacity:1;transform:none}
+.sty .n{position:absolute;top:30px;right:24px;font:italic 400 64px/1 var(--acc);color:rgba(46,42,38,.25)}
+.sty svg{width:84px;height:84px;margin-bottom:auto;margin-top:20px;fill:#fff;stroke:#2e2a26;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.sty h3{font-size:28px}.sty p{margin:8px 0 0;font-size:17px}
+.tz{position:absolute;top:0;bottom:0;width:40%;background:none;border:0;cursor:pointer;z-index:2}.tz.l{left:0}.tz.r{right:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip,.wc{font:500 16px Jost,sans-serif;border:0;border-radius:999px;padding:12px 18px;background:#fff;color:#2e2a26;cursor:pointer;transition:transform .2s,background .2s;box-shadow:inset 0 0 0 1.5px rgba(46,42,38,.12)}
+.chip:hover,.wc:hover{transform:translateY(-2px)}
+.chip.on{background:#2e2a26;color:#fbf3c4}
+.tap{color:#5f574f;font-size:14px;margin-top:14px}
+.pick{font-weight:600;margin:0 0 12px}
+.who{display:flex;flex-wrap:wrap;gap:10px}
+.wc{text-align:left;border-radius:20px}
+.wc::before{content:"";display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:10px;vertical-align:-2px;box-shadow:inset 0 0 0 2px #2e2a26;transition:background .2s}
+.wc.on{background:#fbf3c4}.wc.on::before{background:#2e2a26}
+.verdict{font:400 italic 26px/1.2 var(--acc);margin:18px 0 12px}
+.pop{animation:pop .35s ease}
+@keyframes pop{0%{transform:scale(.9);opacity:.3}100%{transform:none;opacity:1}}
+@media(max-width:860px){.story{grid-template-columns:minmax(0,1fr);gap:16px}.player{height:360px}.side{order:-1}.chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.chip{flex:none;padding:9px 14px;font-size:14px}}
+@media(prefers-reduced-motion:reduce){.pop{animation:none}.sty{transition:none}}
 </style>
 </head>
 <body>
@@ -82,15 +108,15 @@ footer .big em{font-family:'Instrument Serif',serif;color:#f2c4ce}
 <p class="sub">Клуб для девушек, которые хотят снимать свою жизнь, вести блог и зарабатывать на этом. Без кринжа и идеальной картинки. Только ты, телефон и твоя история.</p>
 <a class="btn dark" href="#join">Хочу в клуб →</a>
 </div>
-<div class="hv"><div class="phone"><img src="/assets/img/ugc-card.jpg" alt=""><span class="rec"><i></i>REC 00:01</span><span class="cap">день 1 твоего блога</span></div><span class="hand">снимай, детка</span></div>
+<div class="hv"><div class="phone"><img src="/assets/img/ugc-card.jpg" alt=""><span class="rec"><i></i>REC <span id="tm">00:00</span></span><span class="cap" id="cap">день 1: страшно</span></div><span class="hand">снимай, детка</span></div>
 </section>
 </div></div>
 <section class="band"><div class="in">
 <h2>Что <em>внутри</em></h2>
-<div class="grid"><div class="ic"><span class="n">01</span><h3>Блогинг</h3><p>С чего начать, что снимать и как не бросить, когда в жизни хаос.</p></div><div class="ic"><span class="n">02</span><h3>Сторителлинг</h3><p>Хуки, сценарии и как сделать из обычного дня серию, которую досматривают.</p></div><div class="ic"><span class="n">03</span><h3>Съёмка и монтаж на телефон</h3><p>Снимаем и монтируем всё на телефоне: от света до субтитров.</p></div><div class="ic"><span class="n">04</span><h3>Монетизация</h3><p>UGC, реклама, бренды и свои продукты. Как блогеры на самом деле зарабатывают.</p></div><div class="ic"><span class="n">05</span><h3>AI для контента</h3><p>Как я пишу, планирую и монтирую быстрее с AI, по шагам.</p></div><div class="ic"><span class="n">06</span><h3>Закрытый чат</h3><p>Небольшая группа девушек, которые делают то же самое, и разборы твоего контента.</p></div></div>
+<div class="story"><div class="player" id="pl"><div class="bars"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div><div class="sty" style="background:#fbf3c4"><span class="n">01</span><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="14"/><path d="M32 10v6M32 48v6M10 32h6M48 32h6"/></svg><h3>Блогинг</h3><p>С чего начать, что снимать и как не бросить, когда в жизни хаос.</p></div><div class="sty" style="background:#f2c4ce"><span class="n">02</span><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M14 18h36v24H28l-10 8v-8h-4z"/></svg><h3>Сторителлинг</h3><p>Хуки, сценарии и как сделать из обычного дня серию, которую досматривают.</p></div><div class="sty" style="background:#c6e6ef"><span class="n">03</span><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="20" y="8" width="24" height="48" rx="6"/><circle cx="32" cy="48" r="2"/></svg><h3>Съёмка и монтаж на телефон</h3><p>Снимаем и монтируем всё на телефоне: от света до субтитров.</p></div><div class="sty" style="background:#f7dde2"><span class="n">04</span><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="20"/><path d="M32 20v24M26 26c0-3 3-4 6-4s6 1 6 4-3 4-6 5-6 2-6 5 3 4 6 4 6-1 6-4"/></svg><h3>Монетизация</h3><p>UGC, реклама, бренды и свои продукты. Как блогеры на самом деле зарабатывают.</p></div><div class="sty" style="background:#fbf3c4"><span class="n">05</span><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8l5 14 14 5-14 5-5 14-5-14-14-5 14-5z"/></svg><h3>AI для контента</h3><p>Как я пишу, планирую и монтирую быстрее с AI, по шагам.</p></div><div class="sty" style="background:#f2c4ce"><span class="n">06</span><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M12 20h28v18H24l-8 6v-6h-4zM44 26h8v16h-4v5l-6-5h-6"/></svg><h3>Закрытый чат</h3><p>Небольшая группа девушек, которые делают то же самое, и разборы твоего контента.</p></div><button type="button" class="tz l" aria-label="prev"></button><button type="button" class="tz r" aria-label="next"></button></div><div class="side"><div class="chips"><button type="button" class="chip" data-i="0">Блогинг</button><button type="button" class="chip" data-i="1">Сторителлинг</button><button type="button" class="chip" data-i="2">Съёмка и монтаж на телефон</button><button type="button" class="chip" data-i="3">Монетизация</button><button type="button" class="chip" data-i="4">AI для контента</button><button type="button" class="chip" data-i="5">Закрытый чат</button></div><p class="tap">Тапай по краям, чтобы листать</p></div></div>
 </div></section>
 <section class="band soft"><div class="in two">
-<div><h2>Это для тебя, если</h2><ul class="who"><li>хочешь начать блог, но зажимаешься перед камерой</li><li>выкладываешь, но ничего не растёт</li><li>хочешь, чтобы контент начал приносить деньги</li><li>у тебя есть история, и ты не знаешь, как её рассказать</li></ul></div>
+<div><h2>Это для тебя, если</h2><p class="pick">Отметь, что про тебя</p><div class="who"><button type="button" class="wc">хочешь начать блог, но зажимаешься перед камерой</button><button type="button" class="wc">выкладываешь, но ничего не растёт</button><button type="button" class="wc">хочешь, чтобы контент начал приносить деньги</button><button type="button" class="wc">у тебя есть история, и ты не знаешь, как её рассказать</button></div><p class="verdict" id="vd">Отметь хотя бы одно</p><a class="btn dark" id="vbtn" href="#join" hidden>Хочу в клуб →</a></div>
 <div class="me"><img src="/assets/img/ftm-hero.jpg" alt=""><div><h2>Привет, я <em>Маша</em></h2><p>Мама пятерых дочек, мобильный режиссёр и рассказчица. Мы купили старую парусную лодку, и я снимаю нашу жизнь на пути к катамарану.</p><p>У моих видео 14,8 млн просмотров на YouTube и 20 млн в TikTok. Я снимаю только на телефон и покажу, как именно.</p><div class="stats"><div class="st"><b>14,8 млн</b><span>просмотров на YouTube</span></div><div class="st"><b>20 млн</b><span>просмотров в TikTok</span></div><div class="st"><b>EN · RU · IT</b><span>три канала</span></div></div></div></div>
 </div></section>
 <section class="band" id="join"><div class="in"><div class="formcard">
@@ -104,6 +130,17 @@ footer .big em{font-family:'Instrument Serif',serif;color:#f2c4ce}
 <section class="band"><div class="in faq"><h2>Вопросы</h2><details><summary>Когда старт?</summary><p>Скоро. Все из листа ожидания узнают первыми.</p></details><details><summary>Сколько стоит?</summary><p>Ежемесячная подписка. Цену первым объявлю списку.</p></details><details><summary>Нужно ли уже вести блог?</summary><p>Нет. Начать с нуля — совершенно нормально.</p></details></div></section>
 <footer class="band"><div class="in"><span class="big">live a little <em>braver</em></span><span>fulltimemasha@gmail.com</span></div></footer>
 <script>
+{const caps=["день 1: страшно", "день 7: уже не так страшно", "день 30: втянулась", "день 90: бренды пишут сами"],res=["Отметь хотя бы одно", "Значит, ты наша", "Так, тебе точно в клуб", "Ты уже практически участница"];
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let t=0;const tm=document.getElementById('tm'),cap=document.getElementById('cap');setInterval(()=>{t++;tm.textContent=String(Math.floor(t/60)).padStart(2,'0')+':'+String(t%60).padStart(2,'0');if(t%3===0){cap.textContent=caps[(t/3)%caps.length];cap.classList.remove('pop');void cap.offsetWidth;cap.classList.add('pop')}},1000);
+const pl=document.getElementById('pl'),S=[...pl.querySelectorAll('.sty')],B=[...pl.querySelectorAll('.bars b')],C=[...document.querySelectorAll('.chip')];let cur=0,st=Date.now(),D=4500,paused=false;
+const show=i=>{cur=(i+S.length)%S.length;st=Date.now();S.forEach((e,k)=>e.classList.toggle('on',k===cur));C.forEach((e,k)=>e.classList.toggle('on',k===cur));B.forEach((b,k)=>b.style.width=k<cur?'100%':'0%');const ch=C[cur];if(ch)ch.parentNode.scrollTo({left:ch.offsetLeft-20,behavior:'smooth'})};
+show(0);const tick=()=>{if(!paused&&!rm){const p=Math.min(1,(Date.now()-st)/D);B[cur].style.width=p*100+'%';if(p>=1)show(cur+1)}requestAnimationFrame(tick)};tick();
+pl.querySelector('.l').onclick=()=>show(cur-1);pl.querySelector('.r').onclick=()=>show(cur+1);C.forEach((c,k)=>c.onclick=()=>show(k));
+pl.addEventListener('pointerdown',()=>paused=true);pl.addEventListener('pointerup',()=>paused=false);pl.addEventListener('pointerleave',()=>paused=false);
+const W=[...document.querySelectorAll('.wc')],vd=document.getElementById('vd'),vb=document.getElementById('vbtn');
+W.forEach(w=>w.onclick=()=>{w.classList.toggle('on');const n=W.filter(x=>x.classList.contains('on')).length;vd.textContent=res[Math.min(n,res.length-1)];vb.hidden=n===0;vd.classList.remove('pop');void vd.offsetWidth;vd.classList.add('pop')});
+}
 {const f=document.getElementById('wl');f.addEventListener('submit',async e=>{e.preventDefault();if(f.website.value)return;const b=document.getElementById('wl-btn'),er=document.getElementById('wl-err');er.hidden=true;b.disabled=true;try{const r=await fetch('/api/waitlist',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:f.name.value,contact:f.contact.value,source:'loc-ru'})});const j=await r.json().catch(()=>({}));if(r.ok&&j.ok){f.hidden=true;document.getElementById('ok').hidden=false}else{er.textContent=j.error||"Что-то пошло не так. Попробуй ещё раз.";er.hidden=false}}catch(x){er.textContent="Что-то пошло не так. Попробуй ещё раз.";er.hidden=false}b.disabled=false})}
 </script>
 </body>
