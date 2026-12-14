@@ -56,6 +56,14 @@ header nav a{text-decoration:none}
 .q span{font-size:15px;color:var(--mut)}
 .mk{cursor:pointer}
 .vm{display:inline-block;background:var(--pink);border-radius:999px;padding:6px 16px;font:600 14px Jost,sans-serif;letter-spacing:.04em;margin-bottom:16px}
+.giftw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);align-items:center}
+.gcard{background:linear-gradient(160deg,#f7dde2,#f2c4ce);border-radius:26px;padding:28px;aspect-ratio:1.6;display:grid;grid-template-columns:1fr auto;grid-template-rows:auto 1fr;gap:10px 18px;box-shadow:0 30px 60px -24px rgba(60,40,20,.45);transform:rotate(-3deg);max-width:520px;width:100%;justify-self:center;color:#2e2a26}
+.gc-top{grid-column:1/3;display:grid;gap:4px}
+.gc-top b{font:800 20px Syne,sans-serif;letter-spacing:-.03em;margin-right:auto}
+.gc-top span{font-size:13px;opacity:.7}.gc-top i{font:italic 26px "Instrument Serif",serif}
+.gc-mid{align-self:end}.gc-mid p{margin:0;font:800 clamp(22px,2.4vw,30px)/1.05 Syne,sans-serif;letter-spacing:-.03em}.gc-mid small{display:block;margin-top:8px;font-size:13px;opacity:.7}
+.gc-qr{align-self:end;text-align:center;font-size:11px;line-height:1.2}.gc-qr svg{width:clamp(78px,9vw,104px);height:auto;display:block;border-radius:10px;margin-bottom:6px}
+@media(max-width:900px){.giftw{grid-template-columns:minmax(0,1fr)}}
 .fanbox{background:var(--lemon);border-radius:32px;padding:20px 20px 18px;position:relative;overflow:hidden}
 .fig{position:relative;height:clamp(260px,30vw,380px)}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%}
@@ -94,7 +102,13 @@ input[type=range]{flex:1 1 180px;accent-color:#c9861c;height:44px}
 .route h3 span{font:500 14px Jost;color:var(--mut);margin-left:8px;white-space:nowrap}
 .route p{margin:6px 0 0}
 /* packages */
-.pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
+.pk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:20px}
+@media(max-width:1100px){.pk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.mode{display:inline-flex;background:var(--card);border-radius:999px;padding:5px;margin-top:22px;box-shadow:inset 0 0 0 1.5px var(--line)}
+.mode label{cursor:pointer}.mode input{position:absolute;opacity:0}
+.mode span{display:block;padding:10px 18px;border-radius:999px;font-weight:600;font-size:15px}
+.mode input:checked+span{background:var(--ink);color:var(--bg)}
+.mode input:focus-visible+span{outline:3px solid var(--gold)}
 .pk label{display:block;cursor:pointer;border-radius:28px;padding:22px;background:var(--card);box-shadow:inset 0 0 0 1.5px var(--line);position:relative}
 .pk input{position:absolute;opacity:0}
 .pk label:has(input:checked){box-shadow:inset 0 0 0 3px var(--ink);background:var(--lemon)}
@@ -146,7 +160,7 @@ footer b{font:800 22px Syne}
 
 <header>
   <a class="logo" href="/"><b>The Legacy Project</b><span>by Fulltime Masha</span></a>
-  <nav><a href="#story">My story</a><a href="#how">How it works</a><a href="#packages">Packages</a><a href="#start">Start</a></nav>
+  <nav><a href="#story">My story</a><a href="#gift">Gift</a><a href="#how">How it works</a><a href="#packages">Packages</a><a href="#start">Start</a></nav>
 </header>
 
 <section class="band" id="top">
@@ -169,7 +183,7 @@ footer b{font:800 22px Syne}
   <div class="wrap hero">
     <div>
       <h2>And your story doesn’t start <span class="serif">with you</span></h2>
-      <p class="lead" style="margin-top:16px">Behind the two of you are parents, grandparents and people you never met, whose choices made your life possible. I find them in records and on FamilySearch and bring it all together: their places, their work, their stories. One clear picture of your roots, not just a pile of names on paper.</p>
+      <p class="lead" style="margin-top:16px">Behind the two of you are parents, grandparents and people you never met, whose choices made your life possible. You bring what you know: names, stories, old photos, your FamilySearch profile. I bring it all together into one clear picture of your roots, not just a pile of names on paper.</p>
     </div>
     <div class="fanbox">
       <div class="fig" id="fan" role="img" aria-label="Fan chart of a family tree growing by generations"></div>
@@ -218,8 +232,8 @@ footer b{font:800 22px Syne}
       </article>
       <article>
         <svg viewBox="0 0 300 130" aria-hidden="true"><rect x="70" y="6" width="160" height="118" rx="6" fill="var(--gold)"/><rect x="80" y="16" width="140" height="98" fill="var(--lemon)"/><path d="M150 104V70M150 70l-30-22M150 70l30-22M120 48l-16-14M120 48l10-18M180 48l-10-18M180 48l16-14" stroke="var(--ink)" stroke-width="3" fill="none" stroke-linecap="round"/><g fill="var(--pink)" stroke="var(--ink)" stroke-width="2"><circle cx="104" cy="32" r="8"/><circle cx="130" cy="28" r="8"/><circle cx="170" cy="28" r="8"/><circle cx="196" cy="32" r="8"/></g><g fill="var(--sky)" stroke="var(--ink)" stroke-width="2"><circle cx="120" cy="50" r="9"/><circle cx="180" cy="50" r="9"/></g><circle cx="150" cy="96" r="11" fill="var(--lemon2)" stroke="var(--ink)" stroke-width="2"/></svg>
-        <h3>The tree &amp; archive</h3>
-        <p>An illustrated family tree for your wall, plus restored photos, documents and transcripts in a private family page.</p>
+        <h3>The archive</h3>
+        <p>Restored photos, documents and the full interviews on a private page, plus heirloom flash drives in gift boxes, one for each of your kids.</p>
       </article>
     </div>
   </div>
@@ -229,7 +243,7 @@ footer b{font:800 22px Syne}
   <div class="wrap steps">
     <div class="side">
       <h2>How it works</h2>
-      <p class="lead">About 6–8 weeks for a Family Film. You tell stories and share photos. I do the rest, and you get to enjoy it.</p>
+      <p class="lead">About 6–8 weeks for a video memoir. You tell stories and share photos. I do the rest, and you get to enjoy it.</p>
     </div>
     <ol class="route" id="route"></ol>
   </div>
@@ -238,7 +252,8 @@ footer b{font:800 22px Syne}
 <section class="band" id="packages">
   <div class="wrap">
     <h2>Choose your package</h2>
-    <p class="lead">Pick a package, add what you love, and see your total right away. 50% to book, 50% on delivery.</p>
+    <p class="lead">Every package starts with an interview. Pick one, add what you love, and see your total right away. 50% to book, 50% on delivery.</p>
+    <div class="mode" id="mode" role="radiogroup" aria-label="Interview format"><label><input type="radio" name="mode" value="p" checked><span>In person</span></label><label><input type="radio" name="mode" value="z"><span>By video call</span></label></div>
     <div class="pk" id="pk"></div>
     <div class="calc">
       <div>
@@ -259,15 +274,31 @@ footer b{font:800 22px Syne}
 <section class="band" style="padding-top:0">
   <div class="wrap fs">
     <div>
-      <h2>On FamilySearch already? <span class="serif">Perfect.</span></h2>
-      <p class="lead" style="margin-top:14px">Many families already have relatives traced back to the 1800s. We start from your tree, not from zero, and I turn names and dates into faces, places and stories.</p>
+      <h2>Bring what <span class="serif">you know</span></h2>
+      <p class="lead" style="margin-top:14px">Names on FamilySearch, a box of old photos, the stories grandma used to tell. That’s all I need. I turn what you already have into faces, places and stories.</p>
     </div>
     <ol>
-      <li>Export your tree as a GEDCOM file, or show it to me on our call.</li>
-      <li>Save the documents you’ve found: census pages, church records, ship lists.</li>
-      <li>I check every fact against its source and fill the gaps where records exist.</li>
-      <li>Nothing gets made up. If we can’t prove it, the film says it’s family legend.</li>
+      <li>Show me your FamilySearch tree on our call, or send what you have.</li>
+      <li>Share the photos, letters and documents you keep at home.</li>
+      <li>Tell me the family stories, even the ones nobody is sure about.</li>
+      <li>I weave it all into your story. Family legends stay marked as legends.</li>
     </ol>
+  </div>
+</section>
+
+<section class="band" id="gift" style="background:var(--lemon)">
+  <div class="wrap giftw">
+    <div>
+      <span class="vm">The gift of a lifetime</span>
+      <h2>Give your parents <span class="serif">their story</span></h2>
+      <p class="lead" style="margin-top:14px">For a big birthday, an anniversary or Christmas. They get a gift card with a QR code. One scan, and a little page opens up and tells them what’s waiting for them.</p>
+      <div class="cta" style="margin-top:22px"><a class="btn" href="#start" id="giftbtn">Give it as a gift</a><a class="btn alt" href="/legacy/gift" target="_blank" rel="noopener">See the gift page</a></div>
+    </div>
+    <div class="gcard" aria-label="Gift card with a QR code">
+      <div class="gc-top"><b>The Legacy Project</b><div><span>a gift for</span> <i>Mom &amp; Dad</i></div></div>
+      <div class="gc-mid"><p>Your story deserves to be told.</p><small>Video memoir · book</small></div>
+      <div class="gc-qr"><svg viewBox="0 0 31 31" aria-hidden="true"><rect width="31" height="31" fill="#fff"/><path d="M1,1H2V2H1zM2,1H3V2H2zM3,1H4V2H3zM4,1H5V2H4zM5,1H6V2H5zM6,1H7V2H6zM7,1H8V2H7zM11,1H12V2H11zM13,1H14V2H13zM14,1H15V2H14zM15,1H16V2H15zM16,1H17V2H16zM17,1H18V2H17zM20,1H21V2H20zM23,1H24V2H23zM24,1H25V2H24zM25,1H26V2H25zM26,1H27V2H26zM27,1H28V2H27zM28,1H29V2H28zM29,1H30V2H29zM1,2H2V3H1zM7,2H8V3H7zM9,2H10V3H9zM10,2H11V3H10zM11,2H12V3H11zM13,2H14V3H13zM15,2H16V3H15zM16,2H17V3H16zM17,2H18V3H17zM20,2H21V3H20zM21,2H22V3H21zM23,2H24V3H23zM29,2H30V3H29zM1,3H2V4H1zM3,3H4V4H3zM4,3H5V4H4zM5,3H6V4H5zM7,3H8V4H7zM10,3H11V4H10zM13,3H14V4H13zM17,3H18V4H17zM21,3H22V4H21zM23,3H24V4H23zM25,3H26V4H25zM26,3H27V4H26zM27,3H28V4H27zM29,3H30V4H29zM1,4H2V5H1zM3,4H4V5H3zM4,4H5V5H4zM5,4H6V5H5zM7,4H8V5H7zM11,4H12V5H11zM12,4H13V5H12zM13,4H14V5H13zM15,4H16V5H15zM17,4H18V5H17zM19,4H20V5H19zM20,4H21V5H20zM23,4H24V5H23zM25,4H26V5H25zM26,4H27V5H26zM27,4H28V5H27zM29,4H30V5H29zM1,5H2V6H1zM3,5H4V6H3zM4,5H5V6H4zM5,5H6V6H5zM7,5H8V6H7zM9,5H10V6H9zM10,5H11V6H10zM11,5H12V6H11zM12,5H13V6H12zM13,5H14V6H13zM15,5H16V6H15zM16,5H17V6H16zM18,5H19V6H18zM19,5H20V6H19zM20,5H21V6H20zM23,5H24V6H23zM25,5H26V6H25zM26,5H27V6H26zM27,5H28V6H27zM29,5H30V6H29zM1,6H2V7H1zM7,6H8V7H7zM11,6H12V7H11zM12,6H13V7H12zM13,6H14V7H13zM15,6H16V7H15zM16,6H17V7H16zM17,6H18V7H17zM18,6H19V7H18zM20,6H21V7H20zM21,6H22V7H21zM23,6H24V7H23zM29,6H30V7H29zM1,7H2V8H1zM2,7H3V8H2zM3,7H4V8H3zM4,7H5V8H4zM5,7H6V8H5zM6,7H7V8H6zM7,7H8V8H7zM9,7H10V8H9zM11,7H12V8H11zM13,7H14V8H13zM15,7H16V8H15zM17,7H18V8H17zM19,7H20V8H19zM21,7H22V8H21zM23,7H24V8H23zM24,7H25V8H24zM25,7H26V8H25zM26,7H27V8H26zM27,7H28V8H27zM28,7H29V8H28zM29,7H30V8H29zM10,8H11V9H10zM12,8H13V9H12zM13,8H14V9H13zM14,8H15V9H14zM15,8H16V9H15zM18,8H19V9H18zM20,8H21V9H20zM21,8H22V9H21zM1,9H2V10H1zM3,9H4V10H3zM5,9H6V10H5zM7,9H8V10H7zM11,9H12V10H11zM13,9H14V10H13zM14,9H15V10H14zM17,9H18V10H17zM18,9H19V10H18zM20,9H21V10H20zM21,9H22V10H21zM25,9H26V10H25zM28,9H29V10H28zM1,10H2V11H1zM3,10H4V11H3zM6,10H7V11H6zM10,10H11V11H10zM13,10H14V11H13zM17,10H18V11H17zM18,10H19V11H18zM21,10H22V11H21zM22,10H23V11H22zM23,10H24V11H23zM26,10H27V11H26zM29,10H30V11H29zM2,11H3V12H2zM5,11H6V12H5zM6,11H7V12H6zM7,11H8V12H7zM9,11H10V12H9zM10,11H11V12H10zM11,11H12V12H11zM15,11H16V12H15zM19,11H20V12H19zM22,11H23V12H22zM23,11H24V12H23zM27,11H28V12H27zM28,11H29V12H28zM29,11H30V12H29zM4,12H5V13H4zM5,12H6V13H5zM9,12H10V13H9zM10,12H11V13H10zM11,12H12V13H11zM13,12H14V13H13zM14,12H15V13H14zM15,12H16V13H15zM16,12H17V13H16zM18,12H19V13H18zM19,12H20V13H19zM20,12H21V13H20zM21,12H22V13H21zM22,12H23V13H22zM23,12H24V13H23zM25,12H26V13H25zM28,12H29V13H28zM1,13H2V14H1zM3,13H4V14H3zM7,13H8V14H7zM8,13H9V14H8zM9,13H10V14H9zM11,13H12V14H11zM12,13H13V14H12zM13,13H14V14H13zM14,13H15V14H14zM17,13H18V14H17zM18,13H19V14H18zM19,13H20V14H19zM21,13H22V14H21zM22,13H23V14H22zM23,13H24V14H23zM26,13H27V14H26zM28,13H29V14H28zM29,13H30V14H29zM8,14H9V15H8zM10,14H11V15H10zM13,14H14V15H13zM14,14H15V15H14zM17,14H18V15H17zM21,14H22V15H21zM23,14H24V15H23zM24,14H25V15H24zM26,14H27V15H26zM29,14H30V15H29zM1,15H2V16H1zM6,15H7V16H6zM7,15H8V16H7zM8,15H9V16H8zM9,15H10V16H9zM11,15H12V16H11zM14,15H15V16H14zM18,15H19V16H18zM22,15H23V16H22zM23,15H24V16H23zM24,15H25V16H24zM26,15H27V16H26zM28,15H29V16H28zM29,15H30V16H29zM2,16H3V17H2zM3,16H4V17H3zM4,16H5V17H4zM5,16H6V17H5zM10,16H11V17H10zM11,16H12V17H11zM13,16H14V17H13zM14,16H15V17H14zM17,16H18V17H17zM18,16H19V17H18zM20,16H21V17H20zM21,16H22V17H21zM26,16H27V17H26zM28,16H29V17H28zM1,17H2V18H1zM2,17H3V18H2zM6,17H7V18H6zM7,17H8V18H7zM10,17H11V18H10zM11,17H12V18H11zM12,17H13V18H12zM14,17H15V18H14zM17,17H18V18H17zM18,17H19V18H18zM20,17H21V18H20zM21,17H22V18H21zM22,17H23V18H22zM23,17H24V18H23zM24,17H25V18H24zM26,17H27V18H26zM28,17H29V18H28zM29,17H30V18H29zM3,18H4V19H3zM4,18H5V19H4zM5,18H6V19H5zM6,18H7V19H6zM8,18H9V19H8zM12,18H13V19H12zM13,18H14V19H13zM14,18H15V19H14zM15,18H16V19H15zM17,18H18V19H17zM18,18H19V19H18zM21,18H22V19H21zM22,18H23V19H22zM23,18H24V19H23zM26,18H27V19H26zM27,18H28V19H27zM29,18H30V19H29zM1,19H2V20H1zM3,19H4V20H3zM5,19H6V20H5zM7,19H8V20H7zM8,19H9V20H8zM9,19H10V20H9zM10,19H11V20H10zM13,19H14V20H13zM18,19H19V20H18zM19,19H20V20H19zM22,19H23V20H22zM24,19H25V20H24zM28,19H29V20H28zM29,19H30V20H29zM2,20H3V21H2zM6,20H7V21H6zM9,20H10V21H9zM10,20H11V21H10zM12,20H13V21H12zM14,20H15V21H14zM16,20H17V21H16zM17,20H18V21H17zM18,20H19V21H18zM19,20H20V21H19zM20,20H21V21H20zM22,20H23V21H22zM26,20H27V21H26zM28,20H29V21H28zM1,21H2V22H1zM7,21H8V22H7zM8,21H9V22H8zM10,21H11V22H10zM11,21H12V22H11zM13,21H14V22H13zM15,21H16V22H15zM17,21H18V22H17zM18,21H19V22H18zM20,21H21V22H20zM21,21H22V22H21zM22,21H23V22H22zM23,21H24V22H23zM24,21H25V22H24zM25,21H26V22H25zM9,22H10V23H9zM11,22H12V23H11zM13,22H14V23H13zM17,22H18V23H17zM20,22H21V23H20zM21,22H22V23H21zM25,22H26V23H25zM27,22H28V23H27zM28,22H29V23H28zM29,22H30V23H29zM1,23H2V24H1zM2,23H3V24H2zM3,23H4V24H3zM4,23H5V24H4zM5,23H6V24H5zM6,23H7V24H6zM7,23H8V24H7zM13,23H14V24H13zM14,23H15V24H14zM17,23H18V24H17zM18,23H19V24H18zM20,23H21V24H20zM21,23H22V24H21zM23,23H24V24H23zM25,23H26V24H25zM26,23H27V24H26zM28,23H29V24H28zM29,23H30V24H29zM1,24H2V25H1zM7,24H8V25H7zM10,24H11V25H10zM11,24H12V25H11zM13,24H14V25H13zM16,24H17V25H16zM17,24H18V25H17zM18,24H19V25H18zM19,24H20V25H19zM21,24H22V25H21zM25,24H26V25H25zM26,24H27V25H26zM1,25H2V26H1zM3,25H4V26H3zM4,25H5V26H4zM5,25H6V26H5zM7,25H8V26H7zM9,25H10V26H9zM10,25H11V26H10zM13,25H14V26H13zM16,25H17V26H16zM17,25H18V26H17zM18,25H19V26H18zM21,25H22V26H21zM22,25H23V26H22zM23,25H24V26H23zM24,25H25V26H24zM25,25H26V26H25zM1,26H2V27H1zM3,26H4V27H3zM4,26H5V27H4zM5,26H6V27H5zM7,26H8V27H7zM10,26H11V27H10zM17,26H18V27H17zM20,26H21V27H20zM25,26H26V27H25zM27,26H28V27H27zM28,26H29V27H28zM29,26H30V27H29zM1,27H2V28H1zM3,27H4V28H3zM4,27H5V28H4zM5,27H6V28H5zM7,27H8V28H7zM9,27H10V28H9zM10,27H11V28H10zM11,27H12V28H11zM12,27H13V28H12zM13,27H14V28H13zM15,27H16V28H15zM20,27H21V28H20zM21,27H22V28H21zM24,27H25V28H24zM25,27H26V28H25zM26,27H27V28H26zM29,27H30V28H29zM1,28H2V29H1zM7,28H8V29H7zM10,28H11V29H10zM13,28H14V29H13zM14,28H15V29H14zM17,28H18V29H17zM18,28H19V29H18zM19,28H20V29H19zM21,28H22V29H21zM23,28H24V29H23zM25,28H26V29H25zM28,28H29V29H28zM1,29H2V30H1zM2,29H3V30H2zM3,29H4V30H3zM4,29H5V30H4zM5,29H6V30H5zM6,29H7V30H6zM7,29H8V30H7zM9,29H10V30H9zM11,29H12V30H11zM12,29H13V30H12zM13,29H14V30H13zM14,29H15V30H14zM16,29H17V30H16zM17,29H18V30H17zM18,29H19V30H18zM19,29H20V30H19zM20,29H21V30H20zM21,29H22V30H21zM23,29H24V30H23zM24,29H25V30H24zM25,29H26V30H25zM26,29H27V30H26zM28,29H29V30H28zM29,29H30V30H29z" fill="#2e2a26"/></svg><span>scan to open<br>your gift</span></div>
+    </div>
   </div>
 </section>
 
@@ -275,11 +306,11 @@ footer b{font:800 22px Syne}
   <div class="wrap two">
     <div>
       <h2>Questions</h2>
-      <details open><summary>My grandparents are far away. Can you still film them?</summary><p>Yes. Remote interviews by video call are an add-on, and they look great in the film.</p></details>
+      <details open><summary>My grandparents are far away. Can you still film them?</summary><p>Yes. Every package can be done by video call, and it costs a little less.</p></details>
       <details><summary>We don’t have many photos.</summary><p>That’s common, especially for families who moved. Interviews, places, records and objects carry the film just as well.</p></details>
       <details><summary>What languages do you work in?</summary><p>Any language. I make the film in the language your family speaks, and subtitles let every branch of the family watch it.</p></details>
       <details><summary>Is our story kept private?</summary><p>Yes. Your archive page is password protected, and I only share clips in my portfolio if you say yes.</p></details>
-      <details><summary>Can I give it as a gift?</summary><p>Yes, gift cards come in any amount. A favourite for big birthdays, anniversaries and Christmas.</p></details>
+      <details><summary>Can I give it as a gift?</summary><p>Yes. You get a gift card with a QR code that opens a little gift page. A favourite for big birthdays, anniversaries and Christmas.</p></details>
     </div>
     <form id="f">
       <h2 style="font-size:clamp(28px,3vw,38px)">Let’s start your story</h2>
@@ -369,39 +400,44 @@ const S=[
  ['Free call','week 0','We talk about your family, who to film and your dates.'],
  ['Booking','week 0–1','A simple contract and a 50% deposit online.'],
  ['Stories & photos','week 1–2','You fill a short form for each relative and drop photos into a shared folder.'],
- ['Roots research','week 1–3','I go through your FamilySearch tree and records and look for what’s missing.'],
+ ['Your roots','week 1–3','You share what you know about your family: FamilySearch, documents, stories. I bring it into one picture.'],
  ['Filming day','week 3–4','Relaxed interviews at home, plus the places and objects that matter.'],
- ['Edit & tree','week 4–6','I build the story. Your tree gets designed.'],
+ ['Edit','week 4–6','I build your story into chapters, with your photos and music.'],
  ['Preview','week 6','You watch the draft and tell me what to change.'],
- ['Premiere','week 7–8','We watch it together. You get the film, tree and archive.']];
+ ['Premiere','week 7–8','We watch it together. You get your video memoir and your archive.']];
 $('#route').innerHTML=S.map((x,i)=>`<li><span class="dot">${i+1}</span><h3>${x[0]}<span>${x[1]}</span></h3><p>${x[2]}</p></li>`).join('');
 /* packages */
 const P=[
- {id:'s',n:'Story Session',p:1200,f:['1 filming day, up to 2 relatives','10–15 min film','About 30 photos scanned','4-generation digital tree','3–4 weeks']},
- {id:'f',n:'Family Film',p:3500,top:1,f:['Up to 5 relatives','30–45 min film with chapters','Up to 150 photos, restored','About 10 hours of roots research','Framed illustrated tree','Private family page','6–8 weeks']},
- {id:'l',n:'Legacy Archive',p:7900,f:['Up to 10 relatives','60–90 min film + trailer','Unlimited photos (within reason)','About 30 hours of research, back to the 1800s where records exist','Large tree canvas','Family website + heirloom book','8–12 weeks']}];
+ {id:'r',n:'Raw interview',p:950,z:650,f:['Up to a 3-hour interview, one person','Your life story, from childhood to today','Unedited footage on an heirloom flash drive in a gift box','Upgrade to an edited memoir anytime','1–2 weeks']},
+ {id:'o',n:'One life',p:3900,z:3500,f:['A 3-hour interview, one person','60–90 min video memoir with chapters, titles and music','Up to 65 photos, documents and maps','You review the edit and tell me what to change','A 5-minute short version to share','6 heirloom flash drives in gift boxes','Private viewing page + raw footage','4–6 weeks']},
+ {id:'t',n:'The two of you',p:6900,z:6400,top:1,f:['Two interviews + a conversation together','90–120 min video memoir','Up to 100 photos, documents and maps','Your roots in one picture','Heirloom book','A 5–8 minute short version to share','8 heirloom flash drives in gift boxes','Private viewing page + raw footage','6–8 weeks']},
+ {id:'f',n:'Your family',p:9400,z:8900,f:['The two of you + up to 3 family members','2-hour video memoir + trailer','Up to 150 photos, documents and maps','Your roots in one picture','Heirloom book','A short version to share','12 heirloom flash drives in gift boxes','Family website + raw footage','8–12 weeks']}];
 const A=[
  ['Heirloom book',1200,1,'60–100 pages of story and photos'],
+ ['Family tree artwork',350,1,'illustrated from the names you share, framed'],
+ ['Family song',650,1,'an original song about your family'],
  ['Family coat of arms',450,1,'designed from your family’s story'],
- ['Family song',650,1,'written and sung by me'],
- ['Extra relative',250,10,'per interview'],
- ['Remote interview',150,10,'by video call'],
+ ['Extra family member',250,10,'a short interview each'],
+ ['Extra flash drive',45,20,'in a gift box'],
  ['Subtitles',200,3,'per extra language'],
  ['Premiere & memory day',900,1,'family screening, filmed'],
  ['Extra tree print',95,10,'one for each branch'],
  ['100 more photos',150,10,'scanned and restored']];
-let pick='f';const q=A.map(()=>0);
-$('#pk').innerHTML=P.map(x=>`<label>${x.top?'<span class="tag">Most loved</span>':''}<input type="radio" name="pk" value="${x.id}" ${x.id===pick?'checked':''}><h3>${x.n}</h3><div class="price">$${x.p.toLocaleString('en-US')}</div><ul>${x.f.map(f=>`<li>${f}</li>`).join('')}</ul></label>`).join('');
-$('#adds').innerHTML=A.map((a,i)=>`<div class="add" id="a${i}"><div><b>${a[0]}</b><small>$${a[1].toLocaleString('en-US')} · ${a[3]}</small></div><div class="stp"><button type="button" data-i="${i}" data-d="-1" aria-label="Less ${a[0]}">−</button><output id="q${i}">0</output><button type="button" data-i="${i}" data-d="1" aria-label="More ${a[0]}">+</button></div></div>`).join('');
+let pick='t',mode='p';const q=A.map(()=>0);
 const money=n=>'$'+n.toLocaleString('en-US');
-const calc=()=>{const p=P.find(x=>x.id===pick);let t=p.p,l=[[p.n,p.p]];
+const drawP=()=>{$('#pk').innerHTML=P.map(x=>`<label>${x.top?'<span class="tag">Most loved</span>':''}<input type="radio" name="pk" value="${x.id}" ${x.id===pick?'checked':''}><h3>${x.n}</h3><div class="price">${money(x[mode])}</div><ul>${x.f.map(f=>`<li>${f}</li>`).join('')}</ul></label>`).join('')};
+drawP();
+$('#adds').innerHTML=A.map((a,i)=>`<div class="add" id="a${i}"><div><b>${a[0]}</b><small>$${a[1].toLocaleString('en-US')} · ${a[3]}</small></div><div class="stp"><button type="button" data-i="${i}" data-d="-1" aria-label="Less ${a[0]}">−</button><output id="q${i}">0</output><button type="button" data-i="${i}" data-d="1" aria-label="More ${a[0]}">+</button></div></div>`).join('');
+const calc=()=>{const p=P.find(x=>x.id===pick),nm=p.n+(mode==='z'?' (by video call)':' (in person)');let t=p[mode],l=[[nm,p[mode]]];
  A.forEach((a,i)=>{$('#q'+i).textContent=q[i];$('#a'+i).classList.toggle('on',q[i]>0);if(q[i]){t+=a[1]*q[i];l.push([a[0]+(q[i]>1?' ×'+q[i]:''),a[1]*q[i]])}});
  $('#sum').textContent=money(t);$('#lines').innerHTML=l.map(x=>`<li><span>${esc(x[0])}</span><span>${money(x[1])}</span></li>`).join('');
  $('#fp').value=l.map(x=>x[0]).join(', ')+' = '+money(t)};
 $('#pk').addEventListener('change',e=>{pick=e.target.value;calc()});
+$('#mode').addEventListener('change',e=>{mode=e.target.value;drawP();calc()});
 $('#adds').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;q[i]=Math.max(0,Math.min(A[i][2],q[i]+ +b.dataset.d));calc()});
 calc();
 /* form */
+$('#giftbtn').addEventListener('click',()=>{const m=$('#fm');if(!m.value)m.value='I want to give this as a gift to ';});
 $('#f').addEventListener('submit',async e=>{e.preventDefault();const ok=$('#ok'),btn=$('#f button[type=submit]');btn.disabled=true;ok.hidden=true;
  try{const r=await fetch('/api/legacy',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:$('#fn').value,email:$('#fe').value,family:$('#ff').value,message:$('#fm').value,package:$('#fp').value,website:$('#fw').value})});
   const j=await r.json().catch(()=>({}));ok.hidden=false;

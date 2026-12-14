@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>You’ve been given a gift — The Legacy Project</title>
+<meta name="description" content="Someone who loves you has given you The Legacy Project: a video memoir and a book about your story.">
+<meta property="og:title" content="You’ve been given a gift">
+<meta property="og:description" content="Your story deserves to be told.">
+<meta property="og:image" content="https://www.fulltimemasha.com/assets/img/legacy-masha.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Jost:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbf8f1;--ink:#2e2a26;--mut:#6b6159;--pink:#f2c4ce;--blush:#f7dde2;--lemon:#fbf3c4;--gold:#e6ad2e}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:Syne,sans-serif;font-weight:800;letter-spacing:-.035em;line-height:1.05;margin:0}
+.serif{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter-spacing:0}
+.stage{min-height:100svh;display:grid;place-items:center;padding:24px max(5vw,16px);background:radial-gradient(circle at 50% 30%,#fff7e6,transparent 60%),linear-gradient(170deg,var(--lemon),var(--blush) 70%,var(--pink));position:relative;overflow:hidden}
+.hint{position:absolute;top:calc(env(safe-area-inset-top,0px) + 22px);left:0;right:0;text-align:center;font-weight:600;letter-spacing:.2em;text-transform:uppercase;font-size:12px;opacity:.65}
+.env{position:relative;width:min(88vw,460px);aspect-ratio:1.45;cursor:pointer;perspective:1200px;margin-top:120px;transition:transform .6s}
+.env:focus-visible{outline:3px solid var(--gold);outline-offset:8px;border-radius:16px}
+.back{position:absolute;inset:0;background:#e9a9b7;border-radius:14px;box-shadow:0 30px 60px -20px rgba(90,40,50,.45)}
+.letter{position:absolute;left:6%;right:6%;top:8%;height:88%;background:#fff;border-radius:10px;padding:24px 22px;text-align:center;transition:transform 1s cubic-bezier(.2,.8,.2,1) .55s;z-index:2;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.letter small{font-size:12px;letter-spacing:.2em;text-transform:uppercase;opacity:.6}
+.letter b{font:800 clamp(22px,5vw,30px)/1.05 Syne,sans-serif;letter-spacing:-.035em}
+.letter i{font:italic clamp(22px,5vw,30px)/1.1 "Instrument Serif",serif}
+.front{position:absolute;inset:0;z-index:3;border-radius:14px;overflow:hidden;pointer-events:none}
+.front svg{width:100%;height:100%;display:block}
+.flap{position:absolute;left:0;right:0;top:0;height:62%;transform-origin:top;transition:transform .7s cubic-bezier(.4,0,.2,1);z-index:4}
+.flap svg{width:100%;height:100%;display:block;overflow:visible}
+.seal{position:absolute;left:50%;top:52%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f0c14d,#c98a12);box-shadow:0 6px 14px rgba(120,70,0,.35),inset 0 -3px 6px rgba(0,0,0,.15);display:grid;place-items:center;color:#fff8e6;font:italic 28px "Instrument Serif",serif;z-index:5;transition:transform .5s,opacity .4s}
+.open .seal{transform:scale(.4);opacity:0}
+.open .flap{transform:rotateX(180deg);z-index:1}
+.open .letter{transform:translateY(-62%)}
+.open.env{transform:translateY(60px)}
+.tap{margin-top:34px;font-weight:600;text-align:center;animation:pulse 1.6s ease-in-out infinite}
+.open~.tap{opacity:0;animation:none}
+@keyframes pulse{50%{transform:scale(1.06)}}
+.after{max-width:880px;margin:0 auto;padding:56px max(5vw,16px) 72px}
+.after[hidden]{display:none}
+.after h2{font-size:clamp(32px,5vw,52px)}
+.after .lead{font-size:19px;color:var(--mut);max-width:34em;margin:16px 0 0}
+.gets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:34px 0}
+.gets div{background:#fff;border-radius:24px;padding:20px;box-shadow:0 14px 34px rgba(60,40,20,.08)}
+.gets b{display:block;font:800 19px Syne,sans-serif;letter-spacing:-.02em;margin-bottom:6px}
+.gets span{color:var(--mut);font-size:15px}
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.steps li{display:flex;gap:16px;align-items:flex-start;background:var(--lemon);border-radius:22px;padding:16px 18px}
+.steps em{flex:0 0 auto;width:38px;height:38px;border-radius:50%;background:var(--pink);display:grid;place-items:center;font:800 16px Syne;font-style:normal}
+.steps p{margin:4px 0 0}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border-radius:999px;background:var(--ink);color:var(--lemon);font:600 17px Jost,sans-serif;text-decoration:none;margin-top:30px}
+.qs{margin-top:44px;font-family:"Instrument Serif",serif;font-style:italic;font-size:clamp(22px,3vw,30px);line-height:1.25}
+.qs span{display:block;opacity:0;transform:translateY(10px);transition:.6s}
+.qs.on span{opacity:1;transform:none}
+.foot{text-align:center;font-size:14px;color:var(--mut);padding-bottom:40px}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50}
+@media(max-width:700px){.gets{grid-template-columns:minmax(0,1fr)}.env{margin-top:90px}}
+@media(prefers-reduced-motion:reduce){.env,.letter,.flap,.seal{transition:none}.tap{animation:none}}
+</style>
+</head>
+<body>
+<section class="stage">
+  <p class="hint">The Legacy Project</p>
+  <div>
+    <div class="env" id="env" role="button" tabindex="0" aria-label="Open your gift">
+      <div class="back"></div>
+      <div class="letter"><small>A gift for you</small><b>Your story deserves</b><i>to be told</i></div>
+      <div class="front"><svg viewBox="0 0 100 69" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0L50 40L100 0V69H0Z" fill="#f2c4ce"/><path d="M0 69L50 36L100 69Z" fill="#f7d3db"/><path d="M0 0L50 40L100 0" fill="none" stroke="rgba(255,255,255,.5)" stroke-width=".5"/></svg></div>
+      <div class="flap"><svg viewBox="0 0 100 43" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H100L50 43Z" fill="#eeb5c2"/></svg></div>
+      <div class="seal" aria-hidden="true">L</div>
+    </div>
+    <p class="tap" id="tap">Tap to open your gift</p>
+  </div>
+</section>
+
+<section class="after" id="after" hidden>
+  <h2>Someone who loves you wants <span class="serif">your story to be kept</span></h2>
+  <p class="lead">You’ve been given The Legacy Project: a video memoir and a book about you. Who you are, where you come from, what drives you and what you dream about, told in your own voice, for your children and grandchildren.</p>
+  <div class="qs" id="qs">
+    <span>“Who in your family are you most like?”</span>
+    <span>“What decision changed who you are?”</span>
+    <span>“What do you want your great-grandchildren to know about you?”</span>
+  </div>
+  <div class="gets">
+    <div><b>Your video memoir</b><span>You on camera, telling your story, with your photos, places and music.</span></div>
+    <div><b>Your book</b><span>Your story in print, with quotes and photos. Made to be kept for generations.</span></div>
+    <div><b>Your archive</b><span>Restored photos and the full interviews on a private family page.</span></div>
+  </div>
+  <h3 style="font-size:26px;margin-bottom:14px">What happens next</h3>
+  <ol class="steps">
+    <li><em>1</em><div><b>Book a free call</b><p>We get to know each other and pick a day that suits you.</p></div></li>
+    <li><em>2</em><div><b>Gather what you have</b><p>Old photos, letters, the family stories. Whatever you know is enough.</p></div></li>
+    <li><em>3</em><div><b>Tell your story</b><p>A relaxed conversation at home, in any language you like.</p></div></li>
+    <li><em>4</em><div><b>The premiere</b><p>We watch it together with the people you love.</p></div></li>
+  </ol>
+  <a class="btn" href="/legacy#start">Book my free call</a>
+</section>
+<p class="foot" id="foot" hidden>The Legacy Project by <a href="/legacy">Fulltime Masha</a> · <a href="mailto:fulltimemasha@gmail.com">fulltimemasha@gmail.com</a></p>
+
+<canvas id="fx" aria-hidden="true"></canvas>
+<script>
+{
+const env=document.getElementById('env'),after=document.getElementById('after'),foot=document.getElementById('foot'),tap=document.getElementById('tap');
+let opened=false;
+const burst=(x,y)=>{if(window.__burst)window.__burst(x,y)};
+const open=()=>{if(opened)return;opened=true;env.classList.add('open');tap.style.opacity=0;
+ const r=env.getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height*.4);
+ setTimeout(()=>{after.hidden=false;foot.hidden=false;after.scrollIntoView({behavior:'smooth',block:'start'});setTimeout(()=>{const q=document.getElementById('qs');q.classList.add('on');q.querySelectorAll('span').forEach((s,i)=>s.style.transitionDelay=(i*.5)+'s')},500)},1900)};
+env.addEventListener('click',open);
+env.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
+/* golden glitter */
+const cv=document.getElementById('fx'),ctx=cv.getContext('2d');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ const COL=['#f2b632','#ffd76a','#fff3b8','#ffffff','#f6a8bc','#e9a23b'];let sd=7;const rnd=()=>(sd=sd*16807%2147483647)/2147483647;
+ const parts=[];let last=null;
+ const size=()=>{const d=Math.min(devicePixelRatio||1,2);cv.width=innerWidth*d;cv.height=innerHeight*d;ctx.setTransform(d,0,0,d,0,0)};size();addEventListener('resize',size);
+ const add=(x,y,vx,vy)=>parts.push({x,y,vx,vy,r:rnd()*5+2.2,life:0,max:60+rnd()*60,c:COL[Math.floor(rnd()*6)],a:rnd()*6.28,ph:rnd()*6.28,st:rnd()<.55});
+ window.__burst=(x,y)=>{for(let i=0;i<90;i++){const a=rnd()*6.28,v=2+rnd()*5;add(x,y,Math.cos(a)*v,Math.sin(a)*v-2)}};
+ addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;if(last){const n=Math.min(5,Math.floor(Math.hypot(e.clientX-last.x,e.clientY-last.y)/8));for(let i=0;i<n;i++)add(e.clientX+(rnd()-.5)*10,e.clientY+(rnd()-.5)*10,(rnd()-.5)*.9,rnd()*.6+.2)}last={x:e.clientX,y:e.clientY};if(parts.length>300)parts.splice(0,parts.length-300)});
+ const star=(x,y,r,a)=>{ctx.save();ctx.translate(x,y);ctx.rotate(a);ctx.beginPath();for(let k=0;k<4;k++){ctx.rotate(Math.PI/2);ctx.moveTo(0,0);ctx.quadraticCurveTo(r*.18,-r*.18,0,-r);ctx.quadraticCurveTo(-r*.18,-r*.18,0,0)}ctx.fill();ctx.restore()};
+ const tick=()=>{ctx.clearRect(0,0,innerWidth,innerHeight);
+  for(let i=parts.length-1;i>=0;i--){const p=parts[i];p.life++;if(p.life>p.max){parts.splice(i,1);continue}
+   p.x+=p.vx;p.y+=p.vy;p.vx*=.98;p.vy+=.04;p.a+=.04;const k=1-p.life/p.max,tw=.55+.45*Math.sin(p.life*.35+p.ph);
+   ctx.globalAlpha=Math.max(0,k*tw);ctx.fillStyle=p.c;if(p.st)star(p.x,p.y,p.r*1.7*(.6+.4*k),p.a);else{ctx.beginPath();ctx.arc(p.x,p.y,p.r*.45*k+.6,0,6.28);ctx.fill()}}
+  ctx.globalAlpha=1;requestAnimationFrame(tick)};tick();
+ /* ambient sparkles around the envelope before opening */
+ setInterval(()=>{if(opened)return;const r=env.getBoundingClientRect();add(r.left+rnd()*r.width,r.top+rnd()*r.height,(rnd()-.5)*.6,-rnd()*.8)},180);
+}
+}
+</script>
+</body>
+</html>
