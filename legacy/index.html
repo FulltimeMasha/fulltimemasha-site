@@ -11,20 +11,20 @@
 <meta property="og:url" content="https://www.fulltimemasha.com/legacy">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Jost:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Jost:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
 /* VOICE occasion: tender, warm, a little magic
    IDEA a family heirloom album: framed photos, a fan-shaped pedigree chart, film
    PICTURE a large fan chart of ancestors that grows generation by generation
    COLOUR warm paper ground, ink, lemon + pink fields, gold accent
-   TYPE Syne display + Jost text, Instrument Serif for quotes
+   TYPE Inter Tight display + Jost text, Instrument Serif for quotes
    LAYOUT laptop: title left, fan right; phone: title, fan, slider */
 :root{color-scheme:light dark;--bg:light-dark(#fbf8f1,#1c1916);--ink:light-dark(#2e2a26,#f5eee2);--mut:light-dark(#655c53,#bdb2a4);--lemon:light-dark(#fbf3c4,#3a3420);--lemon2:light-dark(#f6e489,#6b5c22);--pink:light-dark(#f2c4ce,#5a3540);--blush:light-dark(#f7dde2,#3a2a2e);--sky:light-dark(#c6e6ef,#24414a);--lilac:light-dark(#e6dcf5,#3a3150);--gold:#e6ad2e;--card:light-dark(#ffffff,#26221e);--line:light-dark(#e7dfd2,#3a342d)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
-h1,h2,h3{font-family:Syne,sans-serif;font-weight:700;letter-spacing:-.03em;line-height:1.05;margin:0}
+h1,h2,h3{font-family:'Inter Tight',sans-serif;font-weight:700;letter-spacing:-.015em;line-height:1.05;margin:0}
 h1{font-size:clamp(38px,5.4vw,68px)}
 h2{font-size:clamp(30px,3.8vw,48px)}
 h3{font-size:21px;letter-spacing:-.01em}
@@ -38,7 +38,7 @@ h3{font-size:21px;letter-spacing:-.01em}
 .btn:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;max-width:1200px;margin:0 auto;padding:20px max(5vw,16px) 0}
 .logo{display:flex;flex-direction:column;line-height:1;text-decoration:none}
-.logo b{font:800 24px Syne,sans-serif;letter-spacing:-.04em}
+.logo b{font:800 24px 'Inter Tight',sans-serif;letter-spacing:-.015em}
 .logo span{font-size:10px;letter-spacing:.5em;margin-top:5px;text-transform:uppercase}
 header nav{display:flex;gap:20px;flex-wrap:wrap;font-size:15px}
 header nav a{text-decoration:none}
@@ -59,9 +59,9 @@ header nav a{text-decoration:none}
 .giftw{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);align-items:center}
 .gcard{background:linear-gradient(160deg,#f7dde2,#f2c4ce);border-radius:26px;padding:28px;aspect-ratio:1.6;display:grid;grid-template-columns:1fr auto;grid-template-rows:auto 1fr;gap:10px 18px;box-shadow:0 30px 60px -24px rgba(60,40,20,.45);transform:rotate(-3deg);max-width:520px;width:100%;justify-self:center;color:#2e2a26}
 .gc-top{grid-column:1/3;display:grid;gap:4px}
-.gc-top b{font:800 20px Syne,sans-serif;letter-spacing:-.03em;margin-right:auto}
+.gc-top b{font:800 20px 'Inter Tight',sans-serif;letter-spacing:-.015em;margin-right:auto}
 .gc-top span{font-size:13px;opacity:.7}.gc-top i{font:italic 26px "Instrument Serif",serif}
-.gc-mid{align-self:end}.gc-mid p{margin:0;font:800 clamp(22px,2.4vw,30px)/1.05 Syne,sans-serif;letter-spacing:-.03em}.gc-mid small{display:block;margin-top:8px;font-size:13px;opacity:.7}
+.gc-mid{align-self:end}.gc-mid p{margin:0;font:800 clamp(22px,2.4vw,30px)/1.05 'Inter Tight',sans-serif;letter-spacing:-.015em}.gc-mid small{display:block;margin-top:8px;font-size:13px;opacity:.7}
 .gc-qr{align-self:end;text-align:center;font-size:11px;line-height:1.2}.gc-qr svg{width:clamp(78px,9vw,104px);height:auto;display:block;border-radius:10px;margin-bottom:6px}
 @media(max-width:900px){.giftw{grid-template-columns:minmax(0,1fr)}}
 .hws{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.5vw,32px);margin-top:40px;text-align:center}
@@ -75,7 +75,7 @@ header nav a{text-decoration:none}
 .bkart svg{width:100%;height:auto;display:block}
 .bkl{margin:18px 0 0;padding-left:20px}.bkl li{margin:6px 0}
 .bkp{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}.bkp div{background:var(--lemon);border-radius:20px;padding:12px 18px}
-.bkp b{display:block;font:800 28px Syne,sans-serif;letter-spacing:-.03em}.bkp span{font-size:14px;color:var(--mut)}
+.bkp b{display:block;font:800 28px 'Inter Tight',sans-serif;letter-spacing:-.015em}.bkp span{font-size:14px;color:var(--mut)}
 @media(max-width:900px){.bk{grid-template-columns:minmax(0,1fr)}}
 .ab2{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(28px,5vw,72px);align-items:center}
 .ab2 h2{margin-bottom:14px}.ab2 p{color:color-mix(in srgb,var(--bg) 85%,transparent);max-width:40em}
@@ -102,7 +102,7 @@ input[type=range]{flex:1 1 180px;accent-color:#c9861c;height:44px}
 .story p{margin:0 0 14px;max-width:36em}
 .marks{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:10px;margin-top:22px}
 .marks div{background:var(--blush);border-radius:18px;padding:12px 14px}
-.marks b{display:block;font:700 24px Syne;letter-spacing:-.03em}
+.marks b{display:block;font:700 24px 'Inter Tight',sans-serif;letter-spacing:-.015em}
 .marks span{font-size:14px;color:var(--mut)}
 /* get */
 .get{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
@@ -121,7 +121,7 @@ input[type=range]{flex:1 1 180px;accent-color:#c9861c;height:44px}
 .pk input{position:absolute;opacity:0}
 .pk label:has(input:checked){box-shadow:inset 0 0 0 3px var(--ink);background:var(--lemon)}
 .pk label:has(input:focus-visible){outline:3px solid var(--gold);outline-offset:2px}
-.pk .price{font:800 40px Syne;letter-spacing:-.04em;margin:6px 0}
+.pk .price{font:800 40px 'Inter Tight',sans-serif;letter-spacing:-.015em;margin:6px 0}
 .pk ul{margin:10px 0 0;padding-left:18px;font-size:15px}
 .pk li{margin:4px 0}
 .tag{position:absolute;top:-12px;right:18px;background:var(--pink);border-radius:999px;padding:3px 12px;font-size:13px;font-weight:600}
@@ -137,7 +137,7 @@ input[type=range]{flex:1 1 180px;accent-color:#c9861c;height:44px}
 .stp button{width:36px;height:36px;border-radius:50%;border:0;background:var(--bg);color:var(--ink);font:600 18px Jost;cursor:pointer}
 .stp output{width:22px;text-align:center;font-weight:600}
 .total{position:sticky;top:20px;background:var(--ink);color:var(--bg);border-radius:28px;padding:24px}
-.total .sum{font:800 clamp(40px,4vw,54px) Syne;letter-spacing:-.04em;line-height:1;margin:6px 0 12px;white-space:nowrap}
+.total .sum{font:800 clamp(40px,4vw,54px) 'Inter Tight',sans-serif;letter-spacing:-.015em;line-height:1;margin:6px 0 12px;white-space:nowrap}
 .total ul{list-style:none;padding:0;margin:0 0 16px;font-size:14px;opacity:.85}
 .total li{display:flex;justify-content:space-between;gap:10px;padding:3px 0}
 .total .btn{background:var(--lemon2);color:#2e2a26;width:100%;justify-content:center}
@@ -157,7 +157,7 @@ input[type=text],input[type=email],textarea{font:16px Jost;padding:12px 14px;bor
 textarea{min-height:96px;resize:vertical}
 .ok{background:var(--card);border-radius:18px;padding:14px;font-size:15px}
 footer{background:var(--pink);text-align:center;font-size:15px}
-footer b{font:800 22px Syne}
+footer b{font:800 22px 'Inter Tight',sans-serif}
 #fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50}
 @media(max-width:900px){.hero,.story,.steps,.calc,.two,.fs{grid-template-columns:minmax(0,1fr)}.steps .side{position:static}.pk,.get{grid-template-columns:minmax(0,1fr)}.total{position:sticky;bottom:10px;top:auto}.frame{margin:0 auto;max-width:300px}}
 @media(max-width:600px){.adds{grid-template-columns:minmax(0,1fr)}header nav{display:none}.fig{height:250px}}
@@ -207,7 +207,7 @@ footer b{font:800 22px Syne}
 
 <section class="band" id="story" style="background:var(--blush)">
   <div class="wrap story">
-    <figure class="frame" style="margin:0"><span class="tape"></span><img src="/assets/img/legacy-masha.jpg" alt="Masha"><figcaption>Masha</figcaption></figure>
+    <figure class="frame" style="margin:0"><span class="tape"></span><img src="/assets/img/legacy-masha-little.jpg" alt="Little Masha with her family" style="aspect-ratio:788/690"><figcaption>Little me &amp; my family</figcaption></figure>
     <div>
       <h2>I know what it’s like to <span class="serif">look for your roots</span></h2>
       <blockquote>“My dad died when I was 4. I never knew anyone from his side of the family.”</blockquote>
@@ -257,7 +257,7 @@ footer b{font:800 22px Syne}
 
 <section class="band" id="book">
   <div class="wrap bk">
-    <div class="bkart" aria-hidden="true"><svg viewBox="0 0 400 340"><ellipse cx="200" cy="318" rx="150" ry="14" fill="#2e2a26" opacity=".12"/><g transform="rotate(-6 200 170)"><rect x="112" y="40" width="176" height="264" rx="6" fill="#d9c4b0"/><rect x="104" y="34" width="176" height="264" rx="6" fill="#f2c4ce"/><rect x="104" y="34" width="22" height="264" rx="4" fill="#e9b0bd"/><rect x="140" y="70" width="112" height="84" rx="4" fill="#fbf3c4"/><circle cx="182" cy="104" r="12" fill="#c9a98a"/><circle cx="210" cy="106" r="11" fill="#b89474"/><path d="M164 154q18-26 36 0zM194 154q16-24 32 0z" fill="#c9a98a"/><text x="196" y="196" text-anchor="middle" font-family="Syne" font-weight="800" font-size="19" fill="#2e2a26">Our Story</text><text x="196" y="222" text-anchor="middle" font-family="Instrument Serif" font-style="italic" font-size="17" fill="#2e2a26">a legacy memoir</text><path d="M160 250h72" stroke="#2e2a26" stroke-width="2" opacity=".4"/></g><path d="M300 60l7 16 16 7-16 7-7 16-7-16-16-7 16-7z" fill="#e6ad2e"/></svg></div>
+    <div class="bkart" aria-hidden="true"><svg viewBox="0 0 400 340"><ellipse cx="200" cy="318" rx="150" ry="14" fill="#2e2a26" opacity=".12"/><g transform="rotate(-6 200 170)"><rect x="112" y="40" width="176" height="264" rx="6" fill="#d9c4b0"/><rect x="104" y="34" width="176" height="264" rx="6" fill="#f2c4ce"/><rect x="104" y="34" width="22" height="264" rx="4" fill="#e9b0bd"/><rect x="140" y="70" width="112" height="84" rx="4" fill="#fbf3c4"/><circle cx="182" cy="104" r="12" fill="#c9a98a"/><circle cx="210" cy="106" r="11" fill="#b89474"/><path d="M164 154q18-26 36 0zM194 154q16-24 32 0z" fill="#c9a98a"/><text x="196" y="196" text-anchor="middle" font-family="Inter Tight" font-weight="800" font-size="19" fill="#2e2a26">Our Story</text><text x="196" y="222" text-anchor="middle" font-family="Instrument Serif" font-style="italic" font-size="17" fill="#2e2a26">a legacy memoir</text><path d="M160 250h72" stroke="#2e2a26" stroke-width="2" opacity=".4"/></g><path d="M300 60l7 16 16 7-16 7-7 16-7-16-16-7 16-7z" fill="#e6ad2e"/></svg></div>
     <div>
       <span class="vm">Legacy memoir</span>
       <h2>Your story deserves to be <span class="serif">held in your hands</span></h2>
@@ -400,7 +400,7 @@ const drawO=()=>{const W=ours.clientWidth,H=ours.clientHeight,m=26,x=i=>m+(W-2*m
  o+=`<path d="${pts(her)}" fill="none" stroke="#e9a3b4" stroke-width="7" stroke-linecap="round"/><path d="${pts(him)}" fill="none" stroke="#e6c24a" stroke-width="7" stroke-linecap="round"/>`;
  o+=`<text x="6" y="${Math.max(14,her(0)-30)}" font-size="14" font-family="Jost" fill="var(--ink)">her</text><text x="6" y="${Math.min(H-6,him(0)+36)}" font-size="14" font-family="Jost" fill="var(--ink)">his</text>`;
  for(let i=0;i<8;i++){const on=i===cur,ys=i<3?[her(i),him(i)]:[cy];
-  ys.forEach(y=>{o+=`<g class="mk" data-i="${i}"><circle cx="${x(i)}" cy="${y}" r="${on?17:13}" fill="${on?'var(--ink)':'#fff'}" stroke="var(--ink)" stroke-width="2"/><text x="${x(i)}" y="${y+5}" text-anchor="middle" font-size="${on?15:13}" font-family="Syne" font-weight="700" fill="${on?'#fff':'var(--ink)'}">${i===3?'♥':i+1}</text></g>`})}
+  ys.forEach(y=>{o+=`<g class="mk" data-i="${i}"><circle cx="${x(i)}" cy="${y}" r="${on?17:13}" fill="${on?'var(--ink)':'#fff'}" stroke="var(--ink)" stroke-width="2"/><text x="${x(i)}" y="${y+5}" text-anchor="middle" font-size="${on?15:13}" font-family="Inter Tight" font-weight="700" fill="${on?'#fff':'var(--ink)'}">${i===3?'♥':i+1}</text></g>`})}
  for(let k=0;k<3;k++)o+=`<circle cx="${W*.9+k*14}" cy="${cy+30}" r="${4-k}" fill="var(--ink)" opacity="${.5-k*.15}"/>`;
  o+=`<text x="${W-m}" y="${cy+54}" text-anchor="end" font-size="13" font-family="Jost" fill="var(--mut)">grandkids, great-grandkids…</text></svg>`;
  ours.innerHTML=o};
@@ -435,7 +435,7 @@ const draw=()=>{
   }
  }
  s+=`<path d="M${cx-c0+3} ${cy}A${c0-3} ${c0-3} 0 0 1 ${cx+c0-3} ${cy}Z" fill="var(--gold)" stroke="var(--ink)" stroke-width="1.4"/>`;
- s+=`<text x="${cx}" y="${cy-c0*.32}" text-anchor="middle" font-family="Syne" font-weight="700" font-size="${Math.max(14,c0*.32)}" fill="#2e2a26">You</text></svg>`;
+ s+=`<text x="${cx}" y="${cy-c0*.32}" text-anchor="middle" font-family="Inter Tight" font-weight="700" font-size="${Math.max(14,c0*.32)}" fill="#2e2a26">You</text></svg>`;
  fan.innerHTML=s;
  const total=2**(k+1)-2;
  $('#cnt').textContent=`${total} ancestors · back to ${G[k-1].y.slice(1)}`;
