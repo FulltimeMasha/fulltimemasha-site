@@ -64,6 +64,19 @@ header nav a{text-decoration:none}
 .gc-mid{align-self:end}.gc-mid p{margin:0;font:800 clamp(22px,2.4vw,30px)/1.05 Syne,sans-serif;letter-spacing:-.03em}.gc-mid small{display:block;margin-top:8px;font-size:13px;opacity:.7}
 .gc-qr{align-self:end;text-align:center;font-size:11px;line-height:1.2}.gc-qr svg{width:clamp(78px,9vw,104px);height:auto;display:block;border-radius:10px;margin-bottom:6px}
 @media(max-width:900px){.giftw{grid-template-columns:minmax(0,1fr)}}
+.hws{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2.5vw,32px);margin-top:40px;text-align:center}
+.hw .sq{width:min(100%,240px);aspect-ratio:1;margin:0 auto 18px;border-radius:34%/30%;overflow:hidden;box-shadow:0 18px 40px -22px rgba(60,40,20,.45)}
+.hw .sq svg{width:100%;height:100%;display:block}
+.hw h3{font-size:21px}.hw p{margin:8px auto 0;color:var(--mut);max-width:24em}
+@media(max-width:900px){.hws{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.hws{grid-template-columns:minmax(0,1fr)}.hw .sq{width:200px}}
+.bk{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.bkart{background:linear-gradient(160deg,var(--blush),var(--pink));border-radius:36px;padding:20px}
+.bkart svg{width:100%;height:auto;display:block}
+.bkl{margin:18px 0 0;padding-left:20px}.bkl li{margin:6px 0}
+.bkp{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}.bkp div{background:var(--lemon);border-radius:20px;padding:12px 18px}
+.bkp b{display:block;font:800 28px Syne,sans-serif;letter-spacing:-.03em}.bkp span{font-size:14px;color:var(--mut)}
+@media(max-width:900px){.bk{grid-template-columns:minmax(0,1fr)}}
 .fanbox{background:var(--lemon);border-radius:32px;padding:20px 20px 18px;position:relative;overflow:hidden}
 .fig{position:relative;height:clamp(260px,30vw,380px)}
 .fig>svg{position:absolute;inset:0;width:100%;height:100%}
@@ -91,16 +104,6 @@ input[type=range]{flex:1 1 180px;accent-color:#c9861c;height:44px}
 .get article{border-radius:28px;padding:22px;background:var(--card);box-shadow:0 1px 0 var(--line)}
 .get svg{width:100%;height:130px;display:block;margin-bottom:14px}
 .get p{margin:8px 0 0;color:var(--mut)}
-/* steps */
-.steps{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(28px,5vw,72px);align-items:start}
-.steps .side{position:sticky;top:24px}
-.route{list-style:none;margin:0;padding:0;position:relative}
-.route::before{content:"";position:absolute;left:21px;top:10px;bottom:10px;width:2px;background:repeating-linear-gradient(var(--gold) 0 8px,transparent 8px 14px)}
-.route li{position:relative;padding:0 0 26px 64px}
-.route .dot{position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--pink);font:700 17px Syne}
-.route li:nth-child(even) .dot{background:var(--lemon2)}
-.route h3 span{font:500 14px Jost;color:var(--mut);margin-left:8px;white-space:nowrap}
-.route p{margin:6px 0 0}
 /* packages */
 .pk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:20px}
 @media(max-width:1100px){.pk{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -160,7 +163,7 @@ footer b{font:800 22px Syne}
 
 <header>
   <a class="logo" href="/"><b>The Legacy Project</b><span>by Fulltime Masha</span></a>
-  <nav><a href="#story">My story</a><a href="#gift">Gift</a><a href="#how">How it works</a><a href="#packages">Packages</a><a href="#start">Start</a></nav>
+  <nav><a href="#story">My story</a><a href="#gift">Gift</a><a href="#how">How it works</a><a href="#book">Book</a><a href="#packages">Packages</a><a href="#start">Start</a></nav>
 </header>
 
 <section class="band" id="top">
@@ -240,12 +243,28 @@ footer b{font:800 22px Syne}
 </section>
 
 <section class="band" id="how" style="background:var(--lemon)">
-  <div class="wrap steps">
-    <div class="side">
-      <h2>How it works</h2>
-      <p class="lead">About 6–8 weeks for a video memoir. You tell stories and share photos. I do the rest, and you get to enjoy it.</p>
+  <div class="wrap">
+    <h2 style="text-align:center">How it <span class="serif">works</span></h2>
+    <p class="lead" style="margin:14px auto 0;text-align:center">About 6–8 weeks for a video memoir. You tell your story and share your photos. I do the rest.</p>
+    <div class="hws"><article class="hw"><div class="sq"><svg viewBox="0 0 300 300" aria-hidden="true"><rect width="300" height="300" fill="#fbf3c4"/><circle cx="235" cy="70" r="46" fill="#f6e489"/><rect x="40" y="190" width="220" height="70" rx="30" fill="#f2c4ce"/><rect x="58" y="160" width="184" height="60" rx="26" fill="#f7dde2"/><circle cx="118" cy="125" r="26" fill="#e9b99a"/><path d="M92 170q26-34 52 0z" fill="#c6e6ef"/><path d="M92 122q2-30 28-30t26 26q-14-12-30-8t-24 12z" fill="#d9d3cb"/><circle cx="182" cy="128" r="25" fill="#f1c7a4"/><path d="M157 172q25-34 50 0z" fill="#f6e489"/><path d="M158 126q2-30 26-30 22 0 23 28-12-10-26-10t-23 12z" fill="#a6795a"/><rect x="132" y="186" width="34" height="20" rx="5" fill="#2e2a26"/><g fill="#fff" stroke="#2e2a26" stroke-width="2.5"><path d="M196 42h58a12 12 0 0 1 12 12v22a12 12 0 0 1-12 12h-34l-14 12v-12h-10a12 12 0 0 1-12-12V54a12 12 0 0 1 12-12z"/></g><g fill="#e9a3b4"><circle cx="210" cy="65" r="4"/><circle cx="225" cy="65" r="4"/><circle cx="240" cy="65" r="4"/></g></svg></div><h3>Free call</h3><p>We start with a relaxed call to get to know you and plan the interview around your story.</p></article><article class="hw"><div class="sq"><svg viewBox="0 0 300 300" aria-hidden="true"><rect width="300" height="300" fill="#f7dde2"/><rect x="30" y="196" width="140" height="56" rx="22" fill="#f2c4ce"/><circle cx="70" cy="160" r="18" fill="#e9b99a"/><path d="M50 198q20-30 40 0z" fill="#c6e6ef"/><circle cx="124" cy="162" r="17" fill="#f1c7a4"/><path d="M105 198q19-28 38 0z" fill="#f6e489"/><path d="M200 300l26-112M262 300l-26-112M231 300v-112" stroke="#2e2a26" stroke-width="6" stroke-linecap="round"/><rect x="178" y="118" width="104" height="72" rx="12" fill="#2e2a26"/><circle cx="196" cy="154" r="22" fill="#4a443e"/><circle cx="196" cy="154" r="13" fill="#7cc0da"/><circle cx="191" cy="149" r="4" fill="#fff"/><rect x="226" y="132" width="44" height="34" rx="5" fill="#fbf3c4"/><circle cx="240" cy="148" r="5" fill="#e9b99a"/><circle cx="256" cy="149" r="5" fill="#f1c7a4"/><rect x="232" y="104" width="22" height="14" rx="4" fill="#2e2a26"/><circle cx="270" cy="126" r="4" fill="#e9503f"/></svg></div><h3>Filming at home</h3><p>An easy conversation in the comfort of your home, at your own pace. Or by video call, wherever you are.</p></article><article class="hw"><div class="sq"><svg viewBox="0 0 300 300" aria-hidden="true"><rect width="300" height="300" fill="#c6e6ef"/><g transform="rotate(-8 95 105)"><rect x="40" y="50" width="110" height="110" fill="#fff"/><rect x="48" y="58" width="94" height="80" fill="#b9a48a"/><circle cx="95" cy="92" r="16" fill="#8a7560"/><path d="M68 138q27-36 54 0z" fill="#8a7560"/></g><g transform="rotate(7 205 100)"><rect x="150" y="40" width="110" height="120" fill="#fff"/><rect x="158" y="48" width="94" height="90" fill="#9a9a9a"/><circle cx="190" cy="85" r="12" fill="#5f5f5f"/><circle cx="222" cy="85" r="12" fill="#5f5f5f"/><path d="M170 138q20-30 40 0zM202 138q20-30 40 0z" fill="#5f5f5f"/></g><g transform="rotate(4 110 210)"><rect x="50" y="150" width="120" height="100" fill="#fff"/><rect x="58" y="158" width="104" height="70" fill="#c9b49a"/><path d="M58 228l30-34 22 20 18-14 34 28z" fill="#9c8468"/></g><g transform="rotate(-6 215 220)"><rect x="165" y="165" width="100" height="105" fill="#fbf3c4"/><path d="M178 188h74M178 202h74M178 216h60M178 230h70M178 244h46" stroke="#a08f7a" stroke-width="3" stroke-linecap="round"/></g><path d="M246 46l8 18 18 8-18 8-8 18-8-18-18-8 18-8z" fill="#e6ad2e"/></svg></div><h3>Careful editing</h3><p>I choose the best moments and weave them together with your photos into one warm, honest story.</p></article><article class="hw"><div class="sq"><svg viewBox="0 0 300 300" aria-hidden="true"><rect width="300" height="300" fill="#fbf8f1"/><rect x="34" y="150" width="140" height="104" rx="8" fill="#f2c4ce"/><rect x="34" y="150" width="140" height="104" rx="8" fill="none" stroke="#2e2a26" stroke-width="2.5"/><path d="M34 150l18-40h104l18 40z" fill="#f7dde2" stroke="#2e2a26" stroke-width="2.5"/><rect x="78" y="178" width="52" height="22" rx="6" fill="#d8b48a" stroke="#2e2a26" stroke-width="2.5"/><rect x="130" y="183" width="12" height="12" rx="2" fill="#c9cdd2" stroke="#2e2a26" stroke-width="2"/><path d="M104 178c-14-22 14-22 0 0c14-22 28-4 0 0" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/><g transform="rotate(8 220 175)"><rect x="168" y="96" width="104" height="150" rx="6" fill="#cfe3ec" stroke="#2e2a26" stroke-width="2.5"/><rect x="168" y="96" width="14" height="150" fill="#b4d2de" stroke="#2e2a26" stroke-width="2.5"/><rect x="196" y="124" width="62" height="40" rx="4" fill="#fbf3c4"/><path d="M200 182h52M200 194h40" stroke="#2e2a26" stroke-width="3" stroke-linecap="round" opacity=".5"/></g><path d="M60 70l6 14 14 6-14 6-6 14-6-14-14-6 14-6z" fill="#e6ad2e"/></svg></div><h3>Delivery</h3><p>Your video memoir on heirloom flash drives in gift boxes, ready to share with your family for generations.</p></article></div>
+  </div>
+</section>
+
+<section class="band" id="book">
+  <div class="wrap bk">
+    <div class="bkart" aria-hidden="true"><svg viewBox="0 0 400 340"><ellipse cx="200" cy="318" rx="150" ry="14" fill="#2e2a26" opacity=".12"/><g transform="rotate(-6 200 170)"><rect x="112" y="40" width="176" height="264" rx="6" fill="#d9c4b0"/><rect x="104" y="34" width="176" height="264" rx="6" fill="#f2c4ce"/><rect x="104" y="34" width="22" height="264" rx="4" fill="#e9b0bd"/><rect x="140" y="70" width="112" height="84" rx="4" fill="#fbf3c4"/><circle cx="182" cy="104" r="12" fill="#c9a98a"/><circle cx="210" cy="106" r="11" fill="#b89474"/><path d="M164 154q18-26 36 0zM194 154q16-24 32 0z" fill="#c9a98a"/><text x="196" y="196" text-anchor="middle" font-family="Syne" font-weight="800" font-size="19" fill="#2e2a26">Our Story</text><text x="196" y="222" text-anchor="middle" font-family="Instrument Serif" font-style="italic" font-size="17" fill="#2e2a26">a legacy memoir</text><path d="M160 250h72" stroke="#2e2a26" stroke-width="2" opacity=".4"/></g><path d="M300 60l7 16 16 7-16 7-7 16-7-16-16-7 16-7z" fill="#e6ad2e"/></svg></div>
+    <div>
+      <span class="vm">Legacy memoir</span>
+      <h2>Your story deserves to be <span class="serif">held in your hands</span></h2>
+      <p class="lead" style="margin-top:14px">A recording is wonderful. A book is something your grandchildren can hold, read and pass on. I turn your interviews into one flowing story, chapter by chapter, with your family tree and up to 25 of your photos woven through it.</p>
+      <ul class="bkl">
+        <li>6 × 9 hardcover in linen, full-color pages, a custom dust jacket</li>
+        <li>Written from your own words, edited into a story that reads like a novel</li>
+        <li>With your video memoir, or on its own through a guided interview by phone or video call</li>
+      </ul>
+      <div class="bkp"><div><b>$1,200</b><span>with your video memoir</span></div><div><b>$1,500</b><span>the book on its own</span></div></div>
+      <a class="btn" href="#start" id="bookbtn" style="margin-top:22px">Ask about the book</a>
     </div>
-    <ol class="route" id="route"></ol>
   </div>
 </section>
 
@@ -395,17 +414,6 @@ fan.addEventListener('pointerover',e=>{const t=e.target.closest('.seg');if(!t)re
  cap.textContent=i>+gen.value?`Generation ${i} is still hidden. Slide to grow the tree.`:`${g.n} · ${t.dataset.s}’s side · born ${g.y} · ${2**i} people in this ring`});
 gen.addEventListener('input',draw);
 const ro=new ResizeObserver(draw);ro.observe(fan);
-/* steps */
-const S=[
- ['Free call','week 0','We talk about your family, who to film and your dates.'],
- ['Booking','week 0–1','A simple contract and a 50% deposit online.'],
- ['Stories & photos','week 1–2','You fill a short form for each relative and drop photos into a shared folder.'],
- ['Your roots','week 1–3','You share what you know about your family: FamilySearch, documents, stories. I bring it into one picture.'],
- ['Filming day','week 3–4','Relaxed interviews at home, plus the places and objects that matter.'],
- ['Edit','week 4–6','I build your story into chapters, with your photos and music.'],
- ['Preview','week 6','You watch the draft and tell me what to change.'],
- ['Premiere','week 7–8','We watch it together. You get your video memoir and your archive.']];
-$('#route').innerHTML=S.map((x,i)=>`<li><span class="dot">${i+1}</span><h3>${x[0]}<span>${x[1]}</span></h3><p>${x[2]}</p></li>`).join('');
 /* packages */
 const P=[
  {id:'r',n:'Raw interview',p:950,z:650,f:['Up to a 3-hour interview, one person','Your life story, from childhood to today','Unedited footage on an heirloom flash drive in a gift box','Upgrade to an edited memoir anytime','1–2 weeks']},
@@ -413,7 +421,7 @@ const P=[
  {id:'t',n:'The two of you',p:6900,z:6400,top:1,f:['Two interviews + a conversation together','90–120 min video memoir','Up to 100 photos, documents and maps','Your roots in one picture','Heirloom book','A 5–8 minute short version to share','8 heirloom flash drives in gift boxes','Private viewing page + raw footage','6–8 weeks']},
  {id:'f',n:'Your family',p:9400,z:8900,f:['The two of you + up to 3 family members','2-hour video memoir + trailer','Up to 150 photos, documents and maps','Your roots in one picture','Heirloom book','A short version to share','12 heirloom flash drives in gift boxes','Family website + raw footage','8–12 weeks']}];
 const A=[
- ['Heirloom book',1200,1,'60–100 pages of story and photos'],
+ ['Legacy memoir book',1200,1,'6 × 9 linen hardcover, up to 25 photos'],
  ['Family tree artwork',350,1,'illustrated from the names you share, framed'],
  ['Family song',650,1,'an original song about your family'],
  ['Family coat of arms',450,1,'designed from your family’s story'],
@@ -437,6 +445,7 @@ $('#mode').addEventListener('change',e=>{mode=e.target.value;drawP();calc()});
 $('#adds').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;q[i]=Math.max(0,Math.min(A[i][2],q[i]+ +b.dataset.d));calc()});
 calc();
 /* form */
+$('#bookbtn').addEventListener('click',()=>{const m=$('#fm');if(!m.value)m.value='I’m interested in the legacy memoir book. ';});
 $('#giftbtn').addEventListener('click',()=>{const m=$('#fm');if(!m.value)m.value='I want to give this as a gift to ';});
 $('#f').addEventListener('submit',async e=>{e.preventDefault();const ok=$('#ok'),btn=$('#f button[type=submit]');btn.disabled=true;ok.hidden=true;
  try{const r=await fetch('/api/legacy',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:$('#fn').value,email:$('#fe').value,family:$('#ff').value,message:$('#fm').value,package:$('#fp').value,website:$('#fw').value})});
