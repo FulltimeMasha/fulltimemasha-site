@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Legacy Project — your family’s story on film | Fulltime Masha</title>
+<meta name="description" content="Family history films by Masha Rudnik: interviews with your relatives, roots research from FamilySearch, an illustrated family tree and a family archive for the next generations.">
+<meta property="og:title" content="The Legacy Project by Fulltime Masha">
+<meta property="og:description" content="Your family’s story, filmed for the next hundred years.">
+<meta property="og:image" content="https://www.fulltimemasha.com/assets/img/legacy-masha.jpg">
+<meta property="og:url" content="https://www.fulltimemasha.com/legacy">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Jost:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: tender, warm, a little magic
+   IDEA a family heirloom album: framed photos, a fan-shaped pedigree chart, film
+   PICTURE a large fan chart of ancestors that grows generation by generation
+   COLOUR warm paper ground, ink, lemon + pink fields, gold accent
+   TYPE Syne display + Jost text, Instrument Serif for quotes
+   LAYOUT laptop: title left, fan right; phone: title, fan, slider */
+:root{color-scheme:light dark;--bg:light-dark(#fbf8f1,#1c1916);--ink:light-dark(#2e2a26,#f5eee2);--mut:light-dark(#655c53,#bdb2a4);--lemon:light-dark(#fbf3c4,#3a3420);--lemon2:light-dark(#f6e489,#6b5c22);--pink:light-dark(#f2c4ce,#5a3540);--blush:light-dark(#f7dde2,#3a2a2e);--sky:light-dark(#c6e6ef,#24414a);--lilac:light-dark(#e6dcf5,#3a3150);--gold:#e6ad2e;--card:light-dark(#ffffff,#26221e);--line:light-dark(#e7dfd2,#3a342d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:Syne,sans-serif;font-weight:700;letter-spacing:-.03em;line-height:1.05;margin:0}
+h1{font-size:clamp(38px,5.4vw,68px)}
+h2{font-size:clamp(30px,3.8vw,48px)}
+h3{font-size:21px;letter-spacing:-.01em}
+.serif{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter-spacing:0}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+.lead{font-size:19px;color:var(--mut);max-width:34em}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;background:var(--ink);color:var(--bg);font:600 16px Jost,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;max-width:1200px;margin:0 auto;padding:20px max(5vw,16px) 0}
+.logo{display:flex;flex-direction:column;line-height:1;text-decoration:none}
+.logo b{font:800 24px Syne,sans-serif;letter-spacing:-.04em}
+.logo span{font-size:10px;letter-spacing:.5em;margin-top:5px;text-transform:uppercase}
+header nav{display:flex;gap:20px;flex-wrap:wrap;font-size:15px}
+header nav a{text-decoration:none}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero p{margin:22px 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.fanbox{background:var(--lemon);border-radius:32px;padding:20px 20px 18px;position:relative;overflow:hidden}
+.fig{position:relative;height:clamp(260px,30vw,380px)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.ctrl{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:8px}
+.ctrl label{font-weight:600;font-size:15px}
+input[type=range]{flex:1 1 180px;accent-color:#c9861c;height:44px}
+.count{font:700 15px Jost;white-space:nowrap}
+.cap{font-size:15px;color:var(--mut);min-height:1.6em;margin:4px 0 0}
+.seg{transition:opacity .5s,transform .5s;transform-origin:center}
+.seg:hover{filter:brightness(1.06)}
+/* story */
+.story{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:center}
+.frame{background:var(--card);padding:14px 14px 48px;border-radius:6px;box-shadow:0 18px 40px -22px rgba(60,40,20,.45);transform:rotate(-2.5deg);position:relative;max-width:420px}
+.frame img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:3px}
+.frame figcaption{position:absolute;bottom:12px;left:0;right:0;text-align:center;font:italic 22px "Instrument Serif",serif}
+.tape{position:absolute;top:-12px;left:50%;width:110px;height:28px;margin-left:-55px;background:color-mix(in srgb,var(--pink) 80%,transparent);transform:rotate(3deg)}
+.story blockquote{margin:22px 0;font:400 clamp(22px,2.2vw,28px)/1.35 "Instrument Serif",serif}
+.story p{margin:0 0 14px;max-width:36em}
+.marks{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:10px;margin-top:22px}
+.marks div{background:var(--blush);border-radius:18px;padding:12px 14px}
+.marks b{display:block;font:700 24px Syne;letter-spacing:-.03em}
+.marks span{font-size:14px;color:var(--mut)}
+/* get */
+.get{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}
+.get article{border-radius:28px;padding:22px;background:var(--card);box-shadow:0 1px 0 var(--line)}
+.get svg{width:100%;height:130px;display:block;margin-bottom:14px}
+.get p{margin:8px 0 0;color:var(--mut)}
+/* steps */
+.steps{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(28px,5vw,72px);align-items:start}
+.steps .side{position:sticky;top:24px}
+.route{list-style:none;margin:0;padding:0;position:relative}
+.route::before{content:"";position:absolute;left:21px;top:10px;bottom:10px;width:2px;background:repeating-linear-gradient(var(--gold) 0 8px,transparent 8px 14px)}
+.route li{position:relative;padding:0 0 26px 64px}
+.route .dot{position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--pink);font:700 17px Syne}
+.route li:nth-child(even) .dot{background:var(--lemon2)}
+.route h3 span{font:500 14px Jost;color:var(--mut);margin-left:8px;white-space:nowrap}
+.route p{margin:6px 0 0}
+.ai{display:inline-block;margin-top:8px;font-size:14px;background:var(--sky);border-radius:999px;padding:3px 12px}
+/* packages */
+.pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
+.pk label{display:block;cursor:pointer;border-radius:28px;padding:22px;background:var(--card);box-shadow:inset 0 0 0 1.5px var(--line);position:relative}
+.pk input{position:absolute;opacity:0}
+.pk label:has(input:checked){box-shadow:inset 0 0 0 3px var(--ink);background:var(--lemon)}
+.pk label:has(input:focus-visible){outline:3px solid var(--gold);outline-offset:2px}
+.pk .price{font:800 40px Syne;letter-spacing:-.04em;margin:6px 0}
+.pk ul{margin:10px 0 0;padding-left:18px;font-size:15px}
+.pk li{margin:4px 0}
+.tag{position:absolute;top:-12px;right:18px;background:var(--pink);border-radius:999px;padding:3px 12px;font-size:13px;font-weight:600}
+.calc{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:22px;margin-top:22px;align-items:start}
+.adds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.add{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:18px;padding:12px 14px;box-shadow:inset 0 0 0 1.5px var(--line)}
+.add.on{background:var(--blush);box-shadow:inset 0 0 0 1.5px transparent}
+.add>div:first-child{flex:1}
+.add b{display:block;font-weight:600;font-size:15px;line-height:1.3}
+.add small{color:var(--mut);font-size:13px}
+.stp{flex-shrink:0}
+.stp{display:flex;align-items:center;gap:4px}
+.stp button{width:36px;height:36px;border-radius:50%;border:0;background:var(--bg);color:var(--ink);font:600 18px Jost;cursor:pointer}
+.stp output{width:22px;text-align:center;font-weight:600}
+.total{position:sticky;top:20px;background:var(--ink);color:var(--bg);border-radius:28px;padding:24px}
+.total .sum{font:800 clamp(40px,4vw,54px) Syne;letter-spacing:-.04em;line-height:1;margin:6px 0 12px;white-space:nowrap}
+.total ul{list-style:none;padding:0;margin:0 0 16px;font-size:14px;opacity:.85}
+.total li{display:flex;justify-content:space-between;gap:10px;padding:3px 0}
+.total .btn{background:var(--lemon2);color:#2e2a26;width:100%;justify-content:center}
+.total small{display:block;margin-top:10px;font-size:13px;opacity:.75}
+/* familysearch */
+.fs{background:var(--sky);border-radius:32px;padding:clamp(22px,4vw,44px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}
+.fs ol{margin:0;padding-left:20px}
+.fs li{margin:0 0 10px}
+/* faq + form */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:600;font-size:18px}
+details p{margin:8px 0 0;color:var(--mut)}
+form{background:var(--pink);border-radius:32px;padding:clamp(20px,3vw,32px);display:grid;gap:12px}
+form label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input[type=text],input[type=email],textarea{font:16px Jost;padding:12px 14px;border-radius:14px;border:1.5px solid color-mix(in srgb,var(--ink) 25%,transparent);background:var(--card);color:var(--ink);width:100%}
+textarea{min-height:96px;resize:vertical}
+.ok{background:var(--card);border-radius:18px;padding:14px;font-size:15px}
+footer{background:var(--pink);text-align:center;font-size:15px}
+footer b{font:800 22px Syne}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50}
+@media(max-width:900px){.hero,.story,.steps,.calc,.two,.fs{grid-template-columns:minmax(0,1fr)}.steps .side{position:static}.pk,.get{grid-template-columns:minmax(0,1fr)}.total{position:sticky;bottom:10px;top:auto}.frame{margin:0 auto;max-width:300px}}
+@media(max-width:600px){.adds{grid-template-columns:minmax(0,1fr)}header nav{display:none}.fig{height:250px}}
+@media(prefers-reduced-motion:reduce){.seg{transition:none}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="/"><b>The Legacy Project</b><span>by Fulltime Masha</span></a>
+  <nav><a href="#story">My story</a><a href="#how">How it works</a><a href="#packages">Packages</a><a href="#start">Start</a></nav>
+</header>
+
+<section class="band" id="top">
+  <div class="wrap hero">
+    <div>
+      <h1>Your family’s story, filmed for the <span class="serif">next hundred years</span></h1>
+      <p class="lead">I interview your relatives, find your roots, restore your photos and edit it all into one film. Plus a hand-designed family tree for your wall and an archive your grandchildren can open.</p>
+      <div class="cta"><a class="btn" href="#packages">Build your package</a><a class="btn alt" href="#story">Why I do this</a></div>
+    </div>
+    <div class="fanbox">
+      <div class="fig" id="fan" role="img" aria-label="Fan chart of a family tree growing by generations"></div>
+      <div class="ctrl">
+        <label for="gen">Generations</label>
+        <input type="range" id="gen" min="1" max="6" value="4">
+        <span class="count" id="cnt"></span>
+      </div>
+      <p class="cap" id="cap">Hover a frame to see who it is.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="story" style="background:var(--blush)">
+  <div class="wrap story">
+    <figure class="frame" style="margin:0"><span class="tape"></span><img src="/assets/img/legacy-masha.jpg" alt="Masha"><figcaption>Masha</figcaption></figure>
+    <div>
+      <h2>I know what it’s like to <span class="serif">look for your roots</span></h2>
+      <blockquote>“My dad died when I was 4. I never knew anyone from his side of the family.”</blockquote>
+      <p>All my life I wanted to find the people I look like, so I could understand myself better. But past my dad there was almost nothing.</p>
+      <p>In 2018 I found my cousin on social media. We were so moved to find each other that he ordered a search for our family tree. It took 4 years, and we found so much. It changed my life.</p>
+      <p>Four years ago my family moved to the USA and started from zero. That life deserves to be known by the ones who come after us, so I’ve been filming it ever since. Now I do it for other families.</p>
+      <div class="marks">
+        <div><b>4</b><span>my age when I lost my dad</span></div>
+        <div><b>2018</b><span>found my cousin</span></div>
+        <div><b>4 years</b><span>of searching our tree</span></div>
+        <div><b>0 → USA</b><span>our new start</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>What your family gets</h2>
+    <div class="get">
+      <article>
+        <svg viewBox="0 0 300 130" aria-hidden="true"><rect x="10" y="20" width="280" height="90" rx="10" fill="var(--ink)"/><rect x="20" y="26" width="14" height="8" rx="2" fill="var(--bg)"/><rect x="20" y="96" width="14" height="8" rx="2" fill="var(--bg)"/><rect x="47" y="26" width="14" height="8" rx="2" fill="var(--bg)"/><rect x="47" y="96" width="14" height="8" rx="2" fill="var(--bg)"/><rect x="74" y="26" width="14" height="8" rx="2" fill="var(--bg)"/><rect x="74" y="96" width="14" height="8" rx="2" fill="var(--bg)"/><rect x="101" y="26" width="14" height="8" rx="2" fill="var(--bg)"/><rect x="101" y="96" width="14" height="8" rx="2" fill="var(--bg)"/><rect x="128" y="26" width="14" height="8" rx="2" fill="var(--bg)"/><rect x="128" y="96" width="14" height="8" rx="2" fill="var(--bg)"/><rect x="155" y="26" width="14" height="8" rx="2" fill="var(--bg)"/><rect x="155" y="96" width="14" height="8" rx="2" fill="var(--bg)"/><rect x="182" y="26" width="14" height="8" rx="2" fill="var(--bg)"/><rect x="182" y="96" width="14" height="8" rx="2" fill="var(--bg)"/><rect x="209" y="26" width="14" height="8" rx="2" fill="var(--bg)"/><rect x="209" y="96" width="14" height="8" rx="2" fill="var(--bg)"/><rect x="236" y="26" width="14" height="8" rx="2" fill="var(--bg)"/><rect x="236" y="96" width="14" height="8" rx="2" fill="var(--bg)"/><rect x="263" y="26" width="14" height="8" rx="2" fill="var(--bg)"/><rect x="263" y="96" width="14" height="8" rx="2" fill="var(--bg)"/><rect x="40" y="38" width="66" height="54" rx="4" fill="var(--pink)"/><rect x="117" y="38" width="66" height="54" rx="4" fill="var(--lemon2)"/><rect x="194" y="38" width="66" height="54" rx="4" fill="var(--sky)"/><circle cx="73" cy="58" r="9" fill="var(--ink)" opacity=".35"/><path d="M55 92q18-22 36 0" fill="var(--ink)" opacity=".35"/><circle cx="150" cy="58" r="9" fill="var(--ink)" opacity=".35"/><path d="M132 92q18-22 36 0" fill="var(--ink)" opacity=".35"/><circle cx="227" cy="58" r="9" fill="var(--ink)" opacity=".35"/><path d="M209 92q18-22 36 0" fill="var(--ink)" opacity=".35"/></svg>
+        <h3>The film</h3>
+        <p>Interviews with your relatives, old photos and documents, chapters by generation. From 10 to 90 minutes.</p>
+      </article>
+      <article>
+        <svg viewBox="0 0 300 130" aria-hidden="true"><rect x="70" y="6" width="160" height="118" rx="6" fill="var(--gold)"/><rect x="80" y="16" width="140" height="98" fill="var(--lemon)"/><path d="M150 104V70M150 70l-30-22M150 70l30-22M120 48l-16-14M120 48l10-18M180 48l-10-18M180 48l16-14" stroke="var(--ink)" stroke-width="3" fill="none" stroke-linecap="round"/><g fill="var(--pink)" stroke="var(--ink)" stroke-width="2"><circle cx="104" cy="32" r="8"/><circle cx="130" cy="28" r="8"/><circle cx="170" cy="28" r="8"/><circle cx="196" cy="32" r="8"/></g><g fill="var(--sky)" stroke="var(--ink)" stroke-width="2"><circle cx="120" cy="50" r="9"/><circle cx="180" cy="50" r="9"/></g><circle cx="150" cy="96" r="11" fill="var(--lemon2)" stroke="var(--ink)" stroke-width="2"/></svg>
+        <h3>The tree</h3>
+        <p>An illustrated family tree, designed by hand in a warm, modern style. Framed print or a large canvas.</p>
+      </article>
+      <article>
+        <svg viewBox="0 0 300 130" aria-hidden="true"><path d="M60 50h180v70H60z" fill="var(--pink)"/><path d="M60 50l20-28h140l20 28z" fill="var(--blush)" stroke="var(--ink)" stroke-width="2"/><rect x="95" y="14" width="50" height="40" rx="3" fill="var(--card)" stroke="var(--ink)" stroke-width="2" transform="rotate(-8 120 34)"/><rect x="150" y="10" width="50" height="44" rx="3" fill="var(--lemon)" stroke="var(--ink)" stroke-width="2" transform="rotate(7 175 32)"/><path d="M60 50h180v70H60z" fill="none" stroke="var(--ink)" stroke-width="2"/><rect x="125" y="72" width="50" height="14" rx="7" fill="var(--card)" stroke="var(--ink)" stroke-width="2"/></svg>
+        <h3>The archive</h3>
+        <p>Scanned and restored photos, documents, full interview transcripts and a private family page online.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="how" style="background:var(--lemon)">
+  <div class="wrap steps">
+    <div class="side">
+      <h2>How it works</h2>
+      <p class="lead">About 6–8 weeks for a Family Film. You tell stories and share photos. I do the rest, with AI taking the routine work so I can spend my time on your family.</p>
+    </div>
+    <ol class="route" id="route"></ol>
+  </div>
+</section>
+
+<section class="band" id="packages">
+  <div class="wrap">
+    <h2>Choose your package</h2>
+    <p class="lead">Pick a package, add what you love, and see your total right away. 50% to book, 50% on delivery.</p>
+    <div class="pk" id="pk"></div>
+    <div class="calc">
+      <div>
+        <h3 style="margin:8px 0 14px">Add-ons</h3>
+        <div class="adds" id="adds"></div>
+      </div>
+      <aside class="total" aria-live="polite">
+        <div>Your total</div>
+        <div class="sum" id="sum">$0</div>
+        <ul id="lines"></ul>
+        <a class="btn" href="#start">Book a free call</a>
+        <small>Travel outside the Triangle area is billed at cost.</small>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap fs">
+    <div>
+      <h2>On FamilySearch already? <span class="serif">Perfect.</span></h2>
+      <p class="lead" style="margin-top:14px">Many families already have relatives traced back to the 1800s. We start from your tree, not from zero, and I turn names and dates into faces, places and stories.</p>
+    </div>
+    <ol>
+      <li>Export your tree as a GEDCOM file, or show it to me on our call.</li>
+      <li>Save the documents you’ve found: census pages, church records, ship lists.</li>
+      <li>I check every fact against its source and fill the gaps where records exist.</li>
+      <li>Nothing gets made up. If we can’t prove it, the film says it’s family legend.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="start" style="padding-top:0">
+  <div class="wrap two">
+    <div>
+      <h2>Questions</h2>
+      <details open><summary>My grandparents are far away. Can you still film them?</summary><p>Yes. Remote interviews by video call are an add-on, and they look great in the film.</p></details>
+      <details><summary>We don’t have many photos.</summary><p>That’s common, especially for families who moved. Interviews, places, records and objects carry the film just as well.</p></details>
+      <details><summary>What languages do you work in?</summary><p>English, Russian and Italian. Subtitles let every branch of the family watch it.</p></details>
+      <details><summary>Is our story kept private?</summary><p>Yes. Your archive page is password protected, and I only share clips in my portfolio if you say yes.</p></details>
+      <details><summary>Can I give it as a gift?</summary><p>Yes, gift cards come in any amount. A favourite for big birthdays, anniversaries and Christmas.</p></details>
+    </div>
+    <form id="f">
+      <h2 style="font-size:clamp(28px,3vw,38px)">Let’s start your family film</h2>
+      <label>Your name<input type="text" id="fn" required autocomplete="name"></label>
+      <label>Email<input type="email" id="fe" required autocomplete="email"></label>
+      <label>Family name<input type="text" id="ff" placeholder="e.g. Rudnik"></label>
+      <label>Tell me about your family<textarea id="fm" placeholder="Who should be in the film? Any deadline, like a birthday?"></textarea></label>
+      <input type="hidden" id="fp"><input type="text" id="fw" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+      <button class="btn" type="submit">Send</button>
+      <div class="ok" id="ok" hidden></div>
+    </form>
+  </div>
+</section>
+
+<footer class="band"><b>The Legacy Project</b><br>by <a href="/">Fulltime Masha</a> · Raleigh, NC · EN · RU · IT<br><a href="mailto:fulltimemasha@gmail.com">fulltimemasha@gmail.com</a></footer>
+
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* fan chart */
+const G=[
+ {n:'Parents',y:'~1965',one:['Mother','Father']},
+ {n:'Grandparents',y:'~1935'},
+ {n:'Great-grandparents',y:'~1905'},
+ {n:'2× great-grandparents',y:'~1875'},
+ {n:'3× great-grandparents',y:'~1845'},
+ {n:'4× great-grandparents',y:'~1815'}];
+const FILL=['var(--pink)','var(--card)','var(--sky)','var(--blush)','var(--lilac)','var(--lemon2)'];
+const fan=$('#fan'),gen=$('#gen'),cap=$('#cap');
+const draw=()=>{
+ const W=fan.clientWidth,H=fan.clientHeight,k=+gen.value;
+ const m=Math.min(6,k+1),cx=W/2,cy=H-6,R=Math.min(W/2-6,H-12),c0=R*.2,w=(R-c0)/m;
+ let s=`<svg viewBox="0 0 ${W} ${H}">`;
+ for(let i=1;i<=m;i++){
+  const n=2**i,r0=c0+(i-1)*w,r1=r0+w-2;
+  for(let j=0;j<n;j++){
+   const a0=Math.PI+j*Math.PI/n,a1=a0+Math.PI/n,g=.6/(i+1);
+   const p=(r,a)=>`${(cx+r*Math.cos(a)).toFixed(1)} ${(cy+r*Math.sin(a)).toFixed(1)}`;
+   const d=`M${p(r0,a0+g/r0*10)}L${p(r1,a0+g/r1*10)}A${r1} ${r1} 0 0 1 ${p(r1,a1-g/r1*10)}L${p(r0,a1-g/r0*10)}A${r0} ${r0} 0 0 0 ${p(r0,a0+g/r0*10)}Z`;
+   const on=i<=k,side=j<n/2?'father':'mother';
+   s+=`<path class="seg" data-i="${i}" data-s="${side}" d="${d}" fill="${on?FILL[(i+j)%6]:'none'}" stroke="var(--ink)" stroke-width="${on?1.4:.6}" stroke-dasharray="${on?'':'3 4'}" style="opacity:${on?1:.35};transition-delay:${on?(i-1)*90+j*6:0}ms"/>`;
+  }
+ }
+ s+=`<path d="M${cx-c0+3} ${cy}A${c0-3} ${c0-3} 0 0 1 ${cx+c0-3} ${cy}Z" fill="var(--gold)" stroke="var(--ink)" stroke-width="1.4"/>`;
+ s+=`<text x="${cx}" y="${cy-c0*.32}" text-anchor="middle" font-family="Syne" font-weight="700" font-size="${Math.max(14,c0*.32)}" fill="#2e2a26">You</text></svg>`;
+ fan.innerHTML=s;
+ const total=2**(k+1)-2;
+ $('#cnt').textContent=`${total} ancestors · back to ${G[k-1].y.slice(1)}`;
+};
+fan.addEventListener('pointerover',e=>{const t=e.target.closest('.seg');if(!t)return;const i=+t.dataset.i,g=G[i-1];
+ cap.textContent=i>+gen.value?`Generation ${i} is still hidden. Slide to grow the tree.`:`${g.n} · ${t.dataset.s}’s side · born ${g.y} · ${2**i} people in this ring`});
+gen.addEventListener('input',draw);
+const ro=new ResizeObserver(draw);ro.observe(fan);
+/* steps */
+const S=[
+ ['Free call','week 0','We talk about your family, who to film and your dates.','AI writes the call notes and a draft proposal'],
+ ['Booking','week 0–1','A simple contract and a 50% deposit online.','Contract and invoice from templates'],
+ ['Stories & photos','week 1–2','You fill a short form for each relative and drop photos into a shared folder.','AI writes personal interview questions and sorts photos by face, date and place'],
+ ['Roots research','week 1–3','I go through your FamilySearch tree and records and look for what’s missing.','AI reads records, builds a timeline and lists sources'],
+ ['Filming day','week 3–4','Relaxed interviews at home, plus the places and objects that matter.',''],
+ ['Edit & tree','week 4–6','I build the story. Your tree gets designed.','AI transcribes, finds the strongest quotes and restores photos'],
+ ['Preview','week 6','You watch the draft and tell me what to change.','AI collects your notes into one list'],
+ ['Premiere','week 7–8','We watch it together. You get the film, tree and archive.','Archive page and files go out automatically']];
+$('#route').innerHTML=S.map((x,i)=>`<li><span class="dot">${i+1}</span><h3>${x[0]}<span>${x[1]}</span></h3><p>${x[2]}</p>${x[3]?`<span class="ai">✦ ${x[3]}</span>`:''}</li>`).join('');
+/* packages */
+const P=[
+ {id:'s',n:'Story Session',p:1200,f:['1 filming day, up to 2 relatives','10–15 min film','About 30 photos scanned','4-generation digital tree','3–4 weeks']},
+ {id:'f',n:'Family Film',p:3500,top:1,f:['Up to 5 relatives','30–45 min film with chapters','Up to 150 photos, restored','About 10 hours of roots research','Framed illustrated tree','Private family page','6–8 weeks']},
+ {id:'l',n:'Legacy Archive',p:7900,f:['Up to 10 relatives','60–90 min film + trailer','Unlimited photos (within reason)','About 30 hours of research, back to the 1800s where records exist','Large tree canvas','Family website + 2 heirloom books','8–12 weeks']}];
+const A=[
+ ['Heirloom book',1200,1,'60–100 pages of story and photos'],
+ ['Extra book copy',120,10,'each'],
+ ['Family coat of arms',450,1,'designed from your family’s story'],
+ ['Family song',650,1,'written and sung by me'],
+ ['Extra relative',250,10,'per interview'],
+ ['Remote interview',150,10,'by video call'],
+ ['Subtitles',200,3,'per language: EN, RU, IT'],
+ ['Premiere & memory day',900,1,'family screening, filmed'],
+ ['Extra tree print',95,10,'one for each branch'],
+ ['100 more photos',150,10,'scanned and restored']];
+let pick='f';const q=A.map(()=>0);
+$('#pk').innerHTML=P.map(x=>`<label>${x.top?'<span class="tag">Most loved</span>':''}<input type="radio" name="pk" value="${x.id}" ${x.id===pick?'checked':''}><h3>${x.n}</h3><div class="price">$${x.p.toLocaleString('en-US')}</div><ul>${x.f.map(f=>`<li>${f}</li>`).join('')}</ul></label>`).join('');
+$('#adds').innerHTML=A.map((a,i)=>`<div class="add" id="a${i}"><div><b>${a[0]}</b><small>$${a[1].toLocaleString('en-US')} · ${a[3]}</small></div><div class="stp"><button type="button" data-i="${i}" data-d="-1" aria-label="Less ${a[0]}">−</button><output id="q${i}">0</output><button type="button" data-i="${i}" data-d="1" aria-label="More ${a[0]}">+</button></div></div>`).join('');
+const money=n=>'$'+n.toLocaleString('en-US');
+const calc=()=>{const p=P.find(x=>x.id===pick);let t=p.p,l=[[p.n,p.p]];
+ A.forEach((a,i)=>{$('#q'+i).textContent=q[i];$('#a'+i).classList.toggle('on',q[i]>0);if(q[i]){t+=a[1]*q[i];l.push([a[0]+(q[i]>1?' ×'+q[i]:''),a[1]*q[i]])}});
+ $('#sum').textContent=money(t);$('#lines').innerHTML=l.map(x=>`<li><span>${esc(x[0])}</span><span>${money(x[1])}</span></li>`).join('');
+ $('#fp').value=l.map(x=>x[0]).join(', ')+' = '+money(t)};
+$('#pk').addEventListener('change',e=>{pick=e.target.value;calc()});
+$('#adds').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;q[i]=Math.max(0,Math.min(A[i][2],q[i]+ +b.dataset.d));calc()});
+calc();
+/* form */
+$('#f').addEventListener('submit',async e=>{e.preventDefault();const ok=$('#ok'),btn=$('#f button[type=submit]');btn.disabled=true;ok.hidden=true;
+ try{const r=await fetch('/api/legacy',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:$('#fn').value,email:$('#fe').value,family:$('#ff').value,message:$('#fm').value,package:$('#fp').value,website:$('#fw').value})});
+  const j=await r.json().catch(()=>({}));ok.hidden=false;
+  if(r.ok&&j.ok){ok.textContent=`Thank you, ${$('#fn').value.trim()}! I’ll write back within 2 days to set up our free call.`;e.target.querySelectorAll('input,textarea').forEach(i=>{if(i.type!=='hidden')i.value=''})}
+  else ok.textContent=j.error||'Something went wrong. Please email fulltimemasha@gmail.com.'}
+ catch(x){ok.hidden=false;ok.textContent='Something went wrong. Please email fulltimemasha@gmail.com.'}
+ btn.disabled=false});
+/* golden glitter cursor */
+const cv=$('#fx'),ctx=cv.getContext('2d');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&matchMedia('(pointer: fine)').matches){
+ const COL=['#f2b632','#ffd76a','#fff3b8','#ffffff','#f6a8bc','#e9a23b'];let sd=7;const rnd=()=>(sd=sd*16807%2147483647)/2147483647;
+ const parts=[],last={x:null,y:null};
+ const size=()=>{const d=Math.min(devicePixelRatio||1,2);cv.width=innerWidth*d;cv.height=innerHeight*d;ctx.setTransform(d,0,0,d,0,0)};size();addEventListener('resize',size);
+ addEventListener('mousemove',e=>{if(last.x===null){last.x=e.clientX;last.y=e.clientY}
+  const dist=Math.hypot(e.clientX-last.x,e.clientY-last.y),n=Math.min(6,Math.floor(dist/7));
+  for(let i=0;i<n;i++){const t=i/n;parts.push({x:last.x+(e.clientX-last.x)*t+(rnd()-.5)*10,y:last.y+(e.clientY-last.y)*t+(rnd()-.5)*10,vx:(rnd()-.5)*.9,vy:rnd()*.6+.2,r:rnd()*5+2.2,life:0,max:50+rnd()*50,c:COL[Math.floor(rnd()*6)],a:rnd()*6.28,ph:rnd()*6.28,st:rnd()<.55})}
+  if(n){last.x=e.clientX;last.y=e.clientY}if(parts.length>260)parts.splice(0,parts.length-260)});
+ const star=(x,y,r,a)=>{ctx.save();ctx.translate(x,y);ctx.rotate(a);ctx.beginPath();for(let k=0;k<4;k++){ctx.rotate(Math.PI/2);ctx.moveTo(0,0);ctx.quadraticCurveTo(r*.18,-r*.18,0,-r);ctx.quadraticCurveTo(-r*.18,-r*.18,0,0)}ctx.fill();ctx.restore()};
+ const tick=()=>{ctx.clearRect(0,0,innerWidth,innerHeight);
+  for(let i=parts.length-1;i>=0;i--){const p=parts[i];p.life++;if(p.life>p.max){parts.splice(i,1);continue}
+   p.x+=p.vx;p.y+=p.vy;p.vy+=.025;p.a+=.04;const k=1-p.life/p.max,tw=.55+.45*Math.sin(p.life*.35+p.ph);
+   ctx.globalAlpha=Math.max(0,k*tw);ctx.fillStyle=p.c;
+   if(p.st)star(p.x,p.y,p.r*1.7*(.6+.4*k),p.a);else{ctx.beginPath();ctx.arc(p.x,p.y,p.r*.45*k+.6,0,6.28);ctx.fill()}}
+  ctx.globalAlpha=1;requestAnimationFrame(tick)};tick();
+}
+}
+</script>
+
+</body>
+</html>
