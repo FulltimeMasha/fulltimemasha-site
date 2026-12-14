@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kompot — a friends club in Raleigh–Durham</title>
+<meta name="description" content="A members-only club for Russian-speaking women 18+ in the Triangle: brunches, book club, movies and trips. Join the waitlist.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kompot — a friends club in Raleigh–Durham">
+<meta property="og:description" content="A members-only club for Russian-speaking women 18+ in the Triangle: brunches, book club, movies and trips. Join the waitlist.">
+<meta property="og:url" content="https://fulltimemasha.com/kompot/en">
+<meta property="og:image" content="https://fulltimemasha.com/assets/img/ftm-kompot.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--milk:#EEECE9;--pink:#F7D6EA;--lemon:#FBF3C4;--choc:#2B1A1B;--olive:#8A9163;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{overflow-x:hidden;overflow-x:clip}
+.wrap.block,.wrap.hero{padding-left:24px;padding-right:24px}
+body{margin:0;background:var(--milk);color:var(--choc);font-family:Manrope,sans-serif;font-size:17px;line-height:1.6}
+h1,h2,h3{font-family:Montserrat,sans-serif;font-weight:600;letter-spacing:-.05em;line-height:1.08;margin:0}
+h2{font-size:clamp(32px,4.2vw,44px);line-height:1.05}
+.acc-pink{background:var(--pink);padding:0 12px}
+.acc{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;letter-spacing:0;margin-left:.07em}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:3px;text-transform:uppercase;opacity:.65}
+.btn{display:inline-block;text-decoration:none;border-radius:999px;padding:16px 30px;font-weight:700;font-size:16px;border:2px solid var(--choc);cursor:pointer;font-family:Manrope,sans-serif;transition:transform .2s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-main{background:var(--choc);color:#fff}
+.btn-ghost{background:transparent;color:var(--choc)}
+.btn-pink{background:var(--pink);color:var(--choc);border-color:var(--pink)}
+header.site{position:sticky;top:0;background:rgba(238,236,233,.92);backdrop-filter:blur(8px);z-index:50;border-bottom:1px solid rgba(43,26,27,.08)}
+.header-in{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.logo{text-decoration:none;color:var(--choc);line-height:1}
+.logo b{font-family:Montserrat,sans-serif;font-weight:600;letter-spacing:-.05em;font-size:32px;display:block;text-transform:none}
+.logo span{font-size:12px;letter-spacing:2px;text-transform:none;opacity:.6}
+nav.main{display:flex;gap:26px;flex-wrap:wrap;align-items:center}
+nav.main a{color:var(--choc);text-decoration:none;font-weight:600;font-size:15px}
+nav.main a.btn-main{color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:48px;align-items:center;padding:72px 0 80px}
+.hero h1{font-size:clamp(44px,6.4vw,76px);line-height:1}
+h1 .caps{text-transform:uppercase}
+.hero p.lead{font-size:19px;max-width:520px;margin:24px 0}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin:8px 0 18px}
+.small{font-size:14px;opacity:.7}
+.hero-photo{position:relative}
+.collage{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:300px 215px;gap:14px}
+.collage img{width:100%;height:100%;display:block;border-radius:20px;object-fit:cover}
+.collage img:first-child{grid-column:1/3;object-position:center 22%}
+@media (max-width:720px){.collage{grid-template-rows:190px 140px}}
+.hero-cap{position:absolute;left:18px;bottom:52px;background:var(--pink);padding:10px 20px;border-radius:14px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;transform:rotate(-3deg)}
+.hero-loc{margin-top:16px;font-size:14px;font-weight:700;letter-spacing:0;text-transform:none;opacity:.85;text-align:center}
+.marquee{background:var(--pink);overflow:hidden;padding:14px 0;border-top:2px solid var(--choc);border-bottom:2px solid var(--choc)}
+.marquee-track{display:flex;gap:0;white-space:nowrap;font-family:Montserrat,sans-serif;font-weight:600;letter-spacing:-.02em;font-size:20px;width:max-content;animation:mq 28s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+section.block{padding:84px 0}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px}
+.card{border-radius:24px;padding:28px}
+.card.c-pink{background:var(--pink)}
+.card.c-cream{background:#F4F0EB}
+.card.c-yellow{background:var(--lemon)}
+.card.c-white{background:var(--white)}
+.card h3{font-size:22px;letter-spacing:-.03em;margin-bottom:10px}
+#formaty .card h3{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:32px;letter-spacing:0;line-height:1}
+#formaty .badge{display:none}
+.card p{margin:0;opacity:.85}
+.badge{display:inline-block;background:var(--lemon);border-radius:999px;padding:4px 14px;font-size:13px;font-weight:700;margin-bottom:14px}
+.founder{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:center}
+.founder img{width:100%;height:auto;display:block;border-radius:28px;object-fit:cover}
+.founder-cap{margin-top:12px;text-align:center}
+.founder-cap b{display:block;font-family:Montserrat,sans-serif}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
+.chip{background:var(--white);border:1.5px solid var(--choc);border-radius:999px;padding:8px 16px;font-weight:600;font-size:14px}
+blockquote{margin:22px 0;padding:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:26px;line-height:1.35}
+.sub-panel{background:var(--milk);border-radius:28px;padding:36px;max-width:560px;margin:0 auto;text-align:center}
+.price{font-family:Montserrat,sans-serif;font-weight:600;letter-spacing:-.05em;font-size:64px;line-height:1;margin:14px 0}
+.sub-panel ul{margin:10px 0 0;padding:0;list-style:none;display:inline-block;text-align:left}
+.sub-panel li::before{content:'\2726  '}
+.sub-panel li{margin:8px 0}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:40px}
+.step{background:var(--white);border-radius:24px;padding:28px}
+.step .num{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:600;font-size:56px;color:var(--choc);line-height:.8;display:block}
+.step h3{font-size:21px;margin:10px 0 8px}
+.step p{margin:0;opacity:.85}
+.form-card{background:var(--white);border-radius:32px;padding:44px;border:1px solid rgba(43,26,27,.08)}
+.fgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:28px}
+.field{display:flex;flex-direction:column;gap:8px}
+.field.full{grid-column:1/-1}
+.field label{font-weight:700;font-size:15px}
+.field input,.field select,.field textarea{font-size:16px;font-family:Manrope,sans-serif;padding:14px 16px;border:1.5px solid rgba(43,26,27,.25);border-radius:14px;background:#fff;color:var(--choc);width:100%}
+.field textarea{min-height:110px;resize:vertical}
+.field.invalid input,.field.invalid select,.field.invalid textarea{border-color:#e75480;outline:2px solid var(--pink)}
+.hint{display:none;color:#c2185b;font-size:14px;font-weight:600}
+.field.invalid .hint{display:block}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pill{border:1.5px solid var(--choc);background:#fff;color:var(--choc);border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600;cursor:pointer;font-family:Manrope,sans-serif}
+.pill[aria-pressed="true"]{background:var(--pink);border-color:var(--pink)}
+.consent{display:flex;gap:12px;align-items:flex-start;background:var(--milk);border-radius:16px;padding:20px}
+.consent input{width:22px;height:22px;flex:0 0 auto;margin-top:3px;accent-color:var(--choc)}
+.consent label{font-size:15px;line-height:1.55;font-weight:500}
+.hp{position:absolute;left:-9999px;top:-9999px;height:1px;width:1px;overflow:hidden}
+button[type=submit]{width:100%;margin-top:8px}
+button[type=submit]:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.form-msg{font-size:15px;min-height:1.3em;margin:12px 0 0;text-align:center}
+.form-msg.err{color:#c2185b;font-weight:600}
+.success{text-align:center;padding:30px 10px}
+.success h3{font-size:34px;margin-bottom:12px}
+.faq-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:40px;align-items:start}
+.faq{background:var(--white);border-radius:20px;border:1px solid rgba(43,26,27,.08);overflow:hidden}
+.faq button{width:100%;text-align:left;background:none;border:0;padding:22px 24px;font-family:Manrope,sans-serif;font-weight:700;font-size:17px;color:var(--choc);cursor:pointer;display:flex;justify-content:space-between;gap:14px}
+.faq .ans{display:none;padding:0 24px 22px;opacity:.9}
+.faq.open .ans{display:block}
+.quote-band{background:var(--pink);color:var(--choc);font-family:Montserrat,sans-serif;font-weight:600;font-size:clamp(34px,5.6vw,64px);line-height:1.05;letter-spacing:-.05em;text-align:center;padding:96px 24px}
+footer.site{background:var(--choc);color:var(--pink);padding:48px 0 60px}
+footer.site .small{color:var(--pink)}
+.footer-in{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-start}
+footer.site a{color:var(--pink)}
+footer.site nav.main a{color:var(--pink)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.marquee-track{animation:none}}
+@media (max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:720px){
+ nav.main a:not(.btn){display:none}
+ .hero,.founder,.sub-panel{grid-template-columns:minmax(0,1fr)}
+ .hero{padding:44px 0 56px}
+ .cards,.steps,.fgrid,.faq-grid{grid-template-columns:minmax(0,1fr)}
+ .form-card{padding:26px 20px}
+ .sub-panel{padding:30px 22px}
+ section.block{padding:56px 0}
+}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Unbounded:wght@600;700&family=Jost:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/fm-new.css">
+<style id="fm-kompot">
+:root{--milk:#fbf8f1;--pink:#f2c4ce;--lemon:#fbf3c4;--choc:#2e2a26;--white:#fff;--acc-font:"Cormorant Garamond",serif}
+html[lang=en]{--acc-font:"Instrument Serif",serif}
+body{font-family:Jost,system-ui,sans-serif;background:var(--milk)}
+h1,h2,h3,.logo b,.price,.marquee-track,.quote-band,.founder-cap b{font-family:Syne,Unbounded,sans-serif!important;font-weight:700!important;letter-spacing:-.035em!important}
+html[lang=ru] h1{font-size:clamp(34px,5vw,58px)!important;line-height:1.08}
+html[lang=ru] h2{font-size:clamp(26px,3.4vw,38px)!important}
+html[lang=en] h1{font-size:clamp(42px,6vw,72px)!important}
+.acc,blockquote,.hero-cap,.step .num,#formaty .card h3{font-family:var(--acc-font)!important;font-style:italic;font-weight:500!important;letter-spacing:-.01em!important}
+.acc-pink{border-radius:14px;padding:0 14px .06em}
+.btn,.pill,.field input,.field select,.field textarea,.faq button,nav.main a{font-family:Jost,system-ui,sans-serif!important}
+.btn{border-width:0;font-weight:500;padding:15px 28px}
+.btn-main{background:var(--choc);color:var(--lemon)!important}
+.btn-ghost{background:#fff;box-shadow:inset 0 0 0 1.5px rgba(46,42,38,.25)}
+header.site{background:rgba(251,248,241,.9);border-bottom:0}
+.logo b{font-size:30px!important;letter-spacing:-.05em!important}
+.logo span{font-size:10px;letter-spacing:.45em;text-transform:uppercase;opacity:.8}
+nav.main .lang{font-size:14px;font-weight:600;letter-spacing:.08em;opacity:.55}
+nav.main .lang.on{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.hero.fm-hero{padding:clamp(28px,5vw,64px)!important}
+.badge{background:#fff!important;box-shadow:0 6px 16px rgba(60,40,20,.08)}
+.eyebrow{font-weight:600;letter-spacing:.18em;opacity:.7}
+.collage img{border-radius:22px;border:8px solid #fff;box-shadow:0 18px 40px -18px rgba(60,40,20,.4)}
+.collage img:first-child{transform:rotate(-1.2deg)}
+.hero-loc{font-weight:500;opacity:.7}
+.marquee{border:0;background:var(--pink);border-radius:999px;margin:0 max(4vw,16px)}
+.card,.step,.faq,.form-card{border:0!important;box-shadow:0 14px 34px rgba(60,40,20,.08)}
+.card.c-cream{background:#fff}
+.card.c-yellow{background:var(--fm-caus),linear-gradient(160deg,#fdf8de,#fbf3c4)!important;background-size:cover!important}
+.card.c-pink{background:linear-gradient(160deg,#f7dde2,#f2c4ce)}
+.quote-band{background:var(--fm-caus),linear-gradient(165deg,#fdf8de,#fbf3c4 50%,#f7dde2);background-size:cover;border-radius:40px;margin:0 max(4vw,16px);font-size:clamp(28px,4.6vw,56px)!important}
+.founder img{border-radius:24px;border:10px solid #fff;box-shadow:0 22px 50px -20px rgba(60,40,20,.45);transform:rotate(-1.5deg)}
+.chip{border:0;background:#fff;box-shadow:0 6px 16px rgba(60,40,20,.08);font-weight:500}
+#podpiska{background:transparent!important}
+.sub-panel{background:#fff;box-shadow:0 20px 50px rgba(60,40,20,.10);border-radius:36px}
+.price{font-size:60px!important}
+.step .num{font-size:52px}
+.pill{border:0;background:var(--milk);box-shadow:inset 0 0 0 1.5px rgba(46,42,38,.2);font-weight:500}
+.pill[aria-pressed="true"]{background:var(--pink);box-shadow:none}
+.field input,.field select,.field textarea{border-color:rgba(46,42,38,.18)}
+.consent{background:var(--lemon)}
+footer.site{background:var(--pink);color:var(--choc);border-radius:40px 40px 0 0;margin-top:40px}
+footer.site a,footer.site .small,footer.site nav.main a,footer.site .logo{color:var(--choc)!important}
+@media(max-width:720px){nav.main a.lang{display:inline}}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap header-in">
+    <a class="logo" href="/kompot/en"><b>kompot</b><span>friends club</span></a>
+    <nav class="main">
+      <a class="lang" href="/kompot" lang="ru">RU</a><a class="lang on" href="/kompot/en" lang="en">EN</a>
+      <a href="#vstrechi">About</a>
+      <a href="#vstrechi">Meetups</a>
+      <a href="#podpiska">Membership</a>
+      <a href="#how">How to join</a>
+      <a href="#voprosy">FAQ</a>
+      <a class="btn btn-main" href="#anketa" style="padding:12px 24px">Waitlist</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="wrap hero fm-hero">
+  <div class="reveal">
+    <span class="badge" style="background:var(--lemon);font-size:14px;padding:8px 18px;margin-bottom:16px">first intake · limited spots</span><br>
+    <span class="eyebrow">Friends club · Raleigh–Durham</span>
+    <h1 style="margin-top:18px">The club where<br><span class="caps">friends</span><br><span class="acc acc-pink">happen</span></h1>
+    <p class="lead">Kompot is a members-only club for Russian-speaking women 18+ in Raleigh–Durham. Brunches, book club, movies and weekend trips. After a couple of meetups you have people you can text on a Friday night.</p>
+    <div class="hero-btns">
+      <a class="btn btn-main" href="#anketa">Apply</a>
+      <a class="btn btn-ghost" href="#how">How it works ↓</a>
+    </div>
+    <p class="small">Waitlist is open · we reply within 3 days</p>
+  </div>
+  <div class="hero-photo reveal">
+    <div class="collage">
+      <img src="/assets/img/kompot-hero-1.jpg" alt="Club meetup: women painting at a long table">
+      <img src="/assets/img/kompot-hero-2.jpg" alt="Table with candles and treats at a club meetup">
+      <img src="/assets/img/kompot-hero-3.jpg" alt="Women chatting at a club meetup">
+    </div>
+    <p class="hero-loc">{ Raleigh · Durham · Cary · Chapel Hill · Apex }</p>
+  </div>
+</section>
+
+
+<section class="wrap block reveal" id="vstrechi">
+  <span class="eyebrow">01</span>
+  <h2 style="margin-top:12px">What’s inside</h2>
+  <div class="cards">
+    <div class="card c-pink"><h3>Meetups</h3><p>Every week, on a schedule: brunch, book club, a movie or a spontaneous walk. We meet in real life, not in the comments.</p></div>
+    <div class="card c-cream"><h3>Friends chat</h3><p>A private chat where you can ask anything, from a good doctor to a dress for a wedding.</p></div>
+    <div class="card c-yellow"><h3>New hobbies</h3><p>Every class is a chance to try what you’ve been putting off.</p></div>
+    <div class="card c-cream"><h3>Seasonal events</h3><p>Halloween, pajama nights, summer picnics, a December advent.</p></div>
+    
+    <div class="card c-yellow"><h3>Trips and the city</h3><p>Weekend trips and walks around our favorite Triangle spots.</p></div>
+  </div>
+</section>
+
+
+<div class="quote-band reveal">off to have <span class="acc">kompot</span> with the girls</div>
+
+<section class="wrap block reveal" id="osnovatelnica" style="padding-top:0">
+  <div class="founder">
+    <div>
+      <img src="/assets/img/masha-portrait-original.jpg" alt="Masha, founder of Kompot club">
+      <p class="founder-cap"><b>Masha</b><span>Club founder</span></p>
+    </div>
+    <div>
+      <span class="eyebrow">Founder</span>
+      <h2 style="margin:12px 0 18px">Hi, I’m <span class="acc">Masha</span></h2>
+      <p>I moved to the States and started from zero. Work, home, five daughters, and the hardest part turned out to be finding friends nearby. Kompot is the club I was missing myself.</p>
+      <blockquote>“I always wanted to have women around I could call, not just comment to.”</blockquote>
+      <div class="chips">
+        <span class="chip">Mom of 5 girls</span>
+        <span class="chip">Lives in Raleigh–Durham</span>
+        <span class="chip">Started the club she was looking for</span>
+      </div>
+      <a class="btn btn-ghost" href="https://www.instagram.com/fulltimemasha" target="_blank" rel="noopener">Say hi on Instagram</a>
+    </div>
+  </div>
+</section>
+
+<section class="block reveal" id="podpiska" style="background:#fff">
+  <div class="wrap">
+  <div class="sub-panel">
+      <span class="eyebrow">Membership</span>
+      <h2 style="margin-top:12px">One plan, <span class="acc">everything inside</span></h2>
+      <p class="price">$120 <span style="font-size:17px;letter-spacing:0;font-family:Manrope,sans-serif;font-weight:400">a month</span></p>
+      <ul>
+        <li>Private friends chat</li>
+        <li>All meetups and events of the month</li>
+        <li>Brunches, book club and cozy evenings</li>
+        <li>Bring friends to open meetups</li>
+      </ul>
+      <p style="margin-top:20px"><strong>A full schedule every month.</strong> Every month there’s a new program for members: we travel together, go to exhibitions and theaters, host dinners, work out, watch movies, have fun and learn new things.</p>
+      <p><strong>Everyone pays for her own food, tickets and trips. The membership gives you the club, the meetups and the people.</strong></p>
+      <p class="small">You pay after your application is approved. Cancel anytime, no questions asked.</p>
+      <a class="btn btn-main" href="#anketa" style="margin-top:10px">Apply</a>
+  </div>
+  </div>
+</section>
+
+<section class="wrap block reveal" id="how" style="padding-top:0">
+  <h2>How to join the <span class="acc">club</span></h2>
+  <div class="steps">
+    <div class="step"><span class="num">1</span><h3>Apply</h3><p>Fill in a short form. It takes 5 minutes.</p></div>
+    <div class="step"><span class="num">2</span><h3>Hear back</h3><p>Masha reads every application herself and replies within 3 days.</p></div>
+    <div class="step"><span class="num">3</span><h3>Get your invite</h3><p>Once approved, we send a payment link and an invite to the chat.</p></div>
+    <div class="step"><span class="num">4</span><h3>Come to a meetup</h3><p>That’s it, you’re in. Come to your first meetup and say hi.</p></div>
+  </div>
+</section>
+
+<section class="wrap block reveal" id="anketa" style="padding-top:0">
+  <div class="form-card">
+    <div id="form-wrap">
+      <h2>Application</h2>
+      <p>Tell us about yourself. It takes 5 minutes.</p>
+      <form id="kompot-form" novalidate>
+        <div class="fgrid">
+          <div class="field"><label for="f-name">Name *</label><input id="f-name" name="name" type="text" placeholder="Name" autocomplete="name"><span class="hint">Please fill this in</span></div>
+          <div class="field"><label for="f-age">Age *</label><select id="f-age" name="age"><option value="">Choose</option><option>18–24</option><option>25–30</option><option>31–40</option><option>41+</option></select><span class="hint">Please fill this in</span></div>
+          <div class="field"><label for="f-city">Where do you live *</label><input id="f-city" name="city" type="text" placeholder="City, e.g. Raleigh"><span class="hint">Please fill this in</span></div>
+          <div class="field"><label for="f-time">How long in the US *</label><select id="f-time" name="time_in_us"><option value="">Choose</option><option>Less than a year</option><option>1–3 years</option><option>3–5 years</option><option>More than 5 years</option></select><span class="hint">Please fill this in</span></div>
+          <div class="field"><label for="f-insta">Instagram *</label><input id="f-insta" name="instagram" type="text" placeholder="@handle, please keep it public while we review"><span class="hint">Please fill this in</span></div>
+          <div class="field"><label for="f-contact">How can we reach you *</label><input id="f-contact" name="contact" type="text" placeholder="Phone, WhatsApp or Telegram"><span class="hint">Please fill this in</span></div>
+          <div class="field full"><label for="f-occ">What do you do *</label><input id="f-occ" name="occupation" type="text" placeholder="Work, business, school, kids: it all counts"><span class="hint">Please fill this in</span></div>
+          <div class="field full"><label for="f-about">Tell us about yourself *</label><textarea id="f-about" name="about" placeholder="3–5 sentences, like you’d tell a new friend"></textarea><span class="hint">Please fill this in</span></div>
+          <div class="field full"><label>What do you like most</label><div class="pills" data-group="closer">
+            <button type="button" class="pill" aria-pressed="false">Brunches</button>
+            <button type="button" class="pill" aria-pressed="false">Book club</button>
+            <button type="button" class="pill" aria-pressed="false">Walks</button>
+            <button type="button" class="pill" aria-pressed="false">Evenings</button>
+            <button type="button" class="pill" aria-pressed="false">Trips</button>
+            <button type="button" class="pill" aria-pressed="false">Movies</button>
+          </div></div>
+          <div class="field full"><label for="f-proud">What are you proud of</label><textarea id="f-proud" name="proud" placeholder="Bragging is welcome"></textarea></div>
+          <div class="field"><label for="f-freq">How often do you plan to come *</label><select id="f-freq" name="frequency"><option value="">Choose</option><option>Every month</option><option>Once every 2–3 months</option><option>Not sure yet</option></select><span class="hint">Please fill this in</span></div>
+          <div class="field"><label for="f-source">How did you hear about us *</label><select id="f-source" name="source"><option value="">Choose</option><option>Instagram</option><option>From a friend</option><option>Search</option><option>Other</option></select><span class="hint">Please fill this in</span></div>
+          <div class="field full"><label for="f-bring">Want to bring something to the club?</label><textarea id="f-bring" name="bring_text" placeholder="Host a meetup, teach something, invite us to your place"></textarea></div>
+          <div class="field full"><label>Bring to the club</label><div class="pills" data-group="bring_pills">
+            <button type="button" class="pill" aria-pressed="false">Host a meetup</button>
+            <button type="button" class="pill" aria-pressed="false">Teach something</button>
+            <button type="button" class="pill" aria-pressed="false">Invite us to your place</button>
+            <button type="button" class="pill" aria-pressed="false">Bring treats</button>
+            <button type="button" class="pill" aria-pressed="false">Help organize</button>
+          </div></div>
+          <div class="field full">
+            <div class="consent">
+              <input id="f-consent" name="consent" type="checkbox">
+              <label for="f-consent">I’m 18 or older and I agree to the club rules: membership is $120 a month and can be canceled anytime; what happens in the club stays in the club; meetup photos are posted only if everyone in them agrees.</label>
+            </div>
+            <span class="hint" id="consent-hint">Please fill this in</span>
+          </div>
+        </div>
+        <div class="hp" aria-hidden="true"><label>Website<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+        <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign">
+        <button type="submit" class="btn btn-main" id="submit-btn" disabled>Send application</button>
+        <p class="small" style="text-align:center;margin-top:12px">By sending the application you agree to the <a href="/kompot/privacy" style="color:inherit;text-decoration:underline">processing of your personal data</a>.</p>
+        <p class="form-msg" id="form-msg" role="status"></p>
+      </form>
+    </div>
+    <div id="success" class="success" hidden>
+      <h3>Application sent!</h3>
+      <p id="success-text">Thank you! Masha will get back to you within 3 days.</p>
+      <button type="button" class="btn btn-ghost" id="again-btn">Send another application</button>
+    </div>
+  </div>
+</section>
+
+<section class="wrap block reveal" id="voprosy" style="padding-top:0">
+  <h2>Questions and <span class="acc">answers</span></h2>
+  <div class="faq-grid">
+    <div class="faq open"><button type="button" aria-expanded="true">Why “Kompot”? <span>+</span></button><div class="ans">Kompot is a homemade fruit drink: apples, cherries, plums, all different, and together they taste great. We’re all different too. That’s the point.</div></div>
+    <div class="faq"><button type="button" aria-expanded="false">Who can join? <span>+</span></button><div class="ans">Russian-speaking women 18+ who live in Raleigh, Durham, Cary, Chapel Hill and nearby. Your job and how long you’ve been in the States don’t matter. What matters is wanting to make friends and show up.</div></div>
+    <div class="faq"><button type="button" aria-expanded="false">I just moved here. Is it for me? <span>+</span></button><div class="ans">Yes, that’s exactly what the club is for. After a couple of meetups you’ll have people you can text on a Friday night.</div></div>
+    <div class="faq"><button type="button" aria-expanded="false">How often do we meet? <span>+</span></button><div class="ans">Every week, on different days and in different formats. The schedule lives in the private club chat.</div></div>
+    <div class="faq"><button type="button" aria-expanded="false">Can I bring a friend? <span>+</span></button><div class="ans">To open meetups, yes. Club meetups are for members only, but your friend can send her own application.</div></div>
+    <div class="faq"><button type="button" aria-expanded="false">What if I don’t like it? <span>+</span></button><div class="ans">You can cancel your membership anytime, no questions asked.</div></div>
+    <div class="faq"><button type="button" aria-expanded="false">How does payment work? <span>+</span></button><div class="ans">Once your application is approved, we send a card payment link. You’re charged once a month.</div></div>
+    <div class="faq"><button type="button" aria-expanded="false">What’s included in $120, and what’s extra? <span>+</span></button><div class="ans">The membership covers all meetups, the private chat and club events. Everyone pays for her own food, drinks, tickets and trips.</div></div>
+    <div class="faq"><button type="button" aria-expanded="false">Is there alcohol at meetups? <span>+</span></button><div class="ans">Only 21+, per US law. Everyone else gets kompot 🙂</div></div>
+    <div class="faq"><button type="button" aria-expanded="false">How long until I hear back? <span>+</span></button><div class="ans">We read every application ourselves and reply within 3 days.</div></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap footer-in">
+    <div>
+      <a class="logo" href="/kompot/en" style="color:var(--pink)"><b>kompot</b><span>friends club · Raleigh–Durham</span></a>
+      <p class="small" style="margin-top:14px">Club Instagram: <a href="https://www.instagram.com/kompot.raleigh" target="_blank" rel="noopener">@kompot.raleigh</a></p>
+    </div>
+    <nav class="main" style="display:flex;gap:22px;flex-wrap:wrap">
+      <a href="#vstrechi">Meetups</a>
+      <a href="#podpiska">Membership</a>
+      <a href="#voprosy">FAQ</a>
+      <a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top ↑</a>
+    </nav>
+  </div>
+  <div class="wrap"><p class="small" style="margin-top:28px">© 2026 Kompot · Made with love in Raleigh–Durham</p></div>
+</footer>
+
+<script src="/assets/fm-new.js" defer></script>
+<script>
+(function(){
+  // FAQ accordion
+  document.querySelectorAll('.faq button').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.closest('.faq'), open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open?'true':'false');
+    });
+  });
+  // Reveal on scroll
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduce && 'IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.08});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  } else { document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');}); }
+  setTimeout(function(){ document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');}); },1600);
+  // Pills
+  document.querySelectorAll('.pills').forEach(function(group){
+    group.querySelectorAll('.pill').forEach(function(p){
+      p.addEventListener('click',function(){ p.setAttribute('aria-pressed', p.getAttribute('aria-pressed')==='true'?'false':'true'); });
+    });
+  });
+  function pills(name){ var g=document.querySelector('[data-group="'+name+'"]'); if(!g) return []; return Array.prototype.slice.call(g.querySelectorAll('.pill[aria-pressed="true"]')).map(function(p){return p.textContent.trim();}); }
+  // UTM
+  var qs=new URLSearchParams(location.search), form=document.getElementById('kompot-form');
+  ['utm_source','utm_medium','utm_campaign'].forEach(function(k){ var inp=form.querySelector('[name="'+k+'"]'); if(inp) inp.value=qs.get(k)||''; });
+  // Consent gates submit
+  var consent=document.getElementById('f-consent'), submitBtn=document.getElementById('submit-btn');
+  consent.addEventListener('change',function(){ submitBtn.disabled=!consent.checked; if(consent.checked) document.getElementById('consent-hint').style.display='none'; });
+  // Validation
+  var requiredIds=['f-name','f-age','f-city','f-time','f-insta','f-contact','f-occ','f-about','f-freq','f-source'];
+  function validate(){
+    var ok=true;
+    requiredIds.forEach(function(id){ var el=document.getElementById(id), field=el.closest('.field'), bad=!el.value.trim(); field.classList.toggle('invalid',bad); if(bad) ok=false; });
+    if(!consent.checked){ document.getElementById('consent-hint').style.display='block'; ok=false; }
+    return ok;
+  }
+  requiredIds.forEach(function(id){ var el=document.getElementById(id); el.addEventListener('input',function(){ el.closest('.field').classList.remove('invalid'); }); el.addEventListener('change',function(){ el.closest('.field').classList.remove('invalid'); }); });
+  var msg=document.getElementById('form-msg');
+  form.addEventListener('submit',function(ev){
+    ev.preventDefault(); msg.textContent=''; msg.className='form-msg';
+    if(!validate()){ msg.textContent='Please fill in all required fields.'; msg.classList.add('err'); return; }
+    var fd=new FormData(form), data={};
+    fd.forEach(function(v,k){ data[k]=v; });
+    data.consent=consent.checked; data.utm_campaign=data.utm_campaign||'kompot-en'; data.closer=pills('closer'); data.bring_pills=pills('bring_pills');
+    submitBtn.disabled=true; submitBtn.textContent='Sending…';
+    fetch('/api/kompot',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
+      .then(function(r){ return r.json().then(function(j){ return {ok:r.ok, j:j}; }); })
+      .then(function(res){
+        if(res.ok && res.j.ok){
+          document.getElementById('success-text').textContent='Thank you, '+data.name+'! Masha will get back to you within 3 days.';
+          document.getElementById('form-wrap').hidden=true;
+          document.getElementById('success').hidden=false;
+          document.getElementById('anketa').scrollIntoView({behavior:'smooth'});
+        } else { throw new Error((res.j && res.j.error) || 'Ошибка'); }
+      })
+      .catch(function(e){ msg.textContent=e.message && e.message!=='Ошибка' ? e.message : 'Couldn’t send it. Please try again.'; msg.classList.add('err'); })
+      .finally(function(){ submitBtn.disabled=!consent.checked; submitBtn.textContent='Send application'; });
+  });
+  document.getElementById('again-btn').addEventListener('click',function(){
+    form.reset();
+    document.querySelectorAll('.pill[aria-pressed="true"]').forEach(function(p){p.setAttribute('aria-pressed','false');});
+    submitBtn.disabled=true;
+    document.getElementById('success').hidden=true;
+    document.getElementById('form-wrap').hidden=false;
+  });
+})();
+</script>
+</body>
+</html>

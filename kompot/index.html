@@ -11,7 +11,7 @@
 <meta property="og:url" content="https://fulltimemasha.com/kompot">
 <meta property="og:image" content="https://fulltimemasha.com/assets/img/ftm-kompot.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/assets/img/favicon.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Manrope:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
@@ -134,6 +134,53 @@ footer.site nav.main a{color:var(--pink)}
  section.block{padding:56px 0}
 }
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Unbounded:wght@600;700&family=Jost:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/fm-new.css">
+<style id="fm-kompot">
+:root{--milk:#fbf8f1;--pink:#f2c4ce;--lemon:#fbf3c4;--choc:#2e2a26;--white:#fff;--acc-font:"Cormorant Garamond",serif}
+html[lang=en]{--acc-font:"Instrument Serif",serif}
+body{font-family:Jost,system-ui,sans-serif;background:var(--milk)}
+h1,h2,h3,.logo b,.price,.marquee-track,.quote-band,.founder-cap b{font-family:Syne,Unbounded,sans-serif!important;font-weight:700!important;letter-spacing:-.035em!important}
+html[lang=ru] h1{font-size:clamp(34px,5vw,58px)!important;line-height:1.08}
+html[lang=ru] h2{font-size:clamp(26px,3.4vw,38px)!important}
+html[lang=en] h1{font-size:clamp(42px,6vw,72px)!important}
+.acc,blockquote,.hero-cap,.step .num,#formaty .card h3{font-family:var(--acc-font)!important;font-style:italic;font-weight:500!important;letter-spacing:-.01em!important}
+.acc-pink{border-radius:14px;padding:0 14px .06em}
+.btn,.pill,.field input,.field select,.field textarea,.faq button,nav.main a{font-family:Jost,system-ui,sans-serif!important}
+.btn{border-width:0;font-weight:500;padding:15px 28px}
+.btn-main{background:var(--choc);color:var(--lemon)!important}
+.btn-ghost{background:#fff;box-shadow:inset 0 0 0 1.5px rgba(46,42,38,.25)}
+header.site{background:rgba(251,248,241,.9);border-bottom:0}
+.logo b{font-size:30px!important;letter-spacing:-.05em!important}
+.logo span{font-size:10px;letter-spacing:.45em;text-transform:uppercase;opacity:.8}
+nav.main .lang{font-size:14px;font-weight:600;letter-spacing:.08em;opacity:.55}
+nav.main .lang.on{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.hero.fm-hero{padding:clamp(28px,5vw,64px)!important}
+.badge{background:#fff!important;box-shadow:0 6px 16px rgba(60,40,20,.08)}
+.eyebrow{font-weight:600;letter-spacing:.18em;opacity:.7}
+.collage img{border-radius:22px;border:8px solid #fff;box-shadow:0 18px 40px -18px rgba(60,40,20,.4)}
+.collage img:first-child{transform:rotate(-1.2deg)}
+.hero-loc{font-weight:500;opacity:.7}
+.marquee{border:0;background:var(--pink);border-radius:999px;margin:0 max(4vw,16px)}
+.card,.step,.faq,.form-card{border:0!important;box-shadow:0 14px 34px rgba(60,40,20,.08)}
+.card.c-cream{background:#fff}
+.card.c-yellow{background:var(--fm-caus),linear-gradient(160deg,#fdf8de,#fbf3c4)!important;background-size:cover!important}
+.card.c-pink{background:linear-gradient(160deg,#f7dde2,#f2c4ce)}
+.quote-band{background:var(--fm-caus),linear-gradient(165deg,#fdf8de,#fbf3c4 50%,#f7dde2);background-size:cover;border-radius:40px;margin:0 max(4vw,16px);font-size:clamp(28px,4.6vw,56px)!important}
+.founder img{border-radius:24px;border:10px solid #fff;box-shadow:0 22px 50px -20px rgba(60,40,20,.45);transform:rotate(-1.5deg)}
+.chip{border:0;background:#fff;box-shadow:0 6px 16px rgba(60,40,20,.08);font-weight:500}
+#podpiska{background:transparent!important}
+.sub-panel{background:#fff;box-shadow:0 20px 50px rgba(60,40,20,.10);border-radius:36px}
+.price{font-size:60px!important}
+.step .num{font-size:52px}
+.pill{border:0;background:var(--milk);box-shadow:inset 0 0 0 1.5px rgba(46,42,38,.2);font-weight:500}
+.pill[aria-pressed="true"]{background:var(--pink);box-shadow:none}
+.field input,.field select,.field textarea{border-color:rgba(46,42,38,.18)}
+.consent{background:var(--lemon)}
+footer.site{background:var(--pink);color:var(--choc);border-radius:40px 40px 0 0;margin-top:40px}
+footer.site a,footer.site .small,footer.site nav.main a,footer.site .logo{color:var(--choc)!important}
+@media(max-width:720px){nav.main a.lang{display:inline}}
+</style>
 </head>
 <body>
 
@@ -141,6 +188,7 @@ footer.site nav.main a{color:var(--pink)}
   <div class="wrap header-in">
     <a class="logo" href="/kompot"><b>компо́т</b><span>клуб подруг</span></a>
     <nav class="main">
+      <a class="lang on" href="/kompot" lang="ru">RU</a><a class="lang" href="/kompot/en" lang="en">EN</a>
       <a href="#vstrechi">О клубе</a>
       <a href="#vstrechi">Встречи</a>
       <a href="#podpiska">Подписка</a>
@@ -152,7 +200,7 @@ footer.site nav.main a{color:var(--pink)}
 </header>
 
 <main>
-<section class="wrap hero">
+<section class="wrap hero fm-hero">
   <div class="reveal">
     <span class="badge" style="background:var(--lemon);font-size:14px;padding:8px 18px;margin-bottom:16px">первый набор · мест ограничено</span><br>
     <span class="eyebrow">Клуб подруг · Raleigh–Durham</span>
@@ -200,10 +248,10 @@ footer.site nav.main a{color:var(--pink)}
     <div>
       <span class="eyebrow">Основательница</span>
       <h2 style="margin:12px 0 18px">Привет, я <span class="acc">Маша</span></h2>
-      <p>Я переехала в Штаты и начала всё с нуля. Запустила 11 бизнесов, но найти подруг рядом оказалось сложнее всего. Компот — клуб, которого мне самой не хватало.</p>
+      <p>Я переехала в Штаты и начала всё с нуля. Работа, дом, пять дочек — и самым сложным оказалось найти подруг рядом. Компот — клуб, которого мне самой не хватало.</p>
       <blockquote>«Мне всегда хотелось, чтобы рядом были девушки, которым можно позвонить, а не просто написать в комментариях».</blockquote>
       <div class="chips">
-        <span class="chip">11 бизнесов</span>
+        <span class="chip">Мама 5 дочек</span>
         <span class="chip">Живу в Raleigh–Durham</span>
         <span class="chip">Открыла клуб, который искала сама</span>
       </div>
@@ -333,6 +381,7 @@ footer.site nav.main a{color:var(--pink)}
   <div class="wrap"><p class="small" style="margin-top:28px">© 2026 Компот · Сделано с любовью в Raleigh–Durham</p></div>
 </footer>
 
+<script src="/assets/fm-new.js" defer></script>
 <script>
 (function(){
   // FAQ accordion
