@@ -10,13 +10,13 @@
 <meta property="og:image" content="https://www.fulltimemasha.com/assets/img/legacy-masha.jpg">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Jost:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Jost:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#fbf8f1;--ink:#2e2a26;--mut:#6b6159;--pink:#f2c4ce;--blush:#f7dde2;--lemon:#fbf3c4;--gold:#e6ad2e}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
 a{color:inherit}
-h1,h2,h3{font-family:'Inter Tight',sans-serif;font-weight:800;letter-spacing:-.015em;line-height:1.05;margin:0}
+h1,h2,h3{font-family:Syne,sans-serif;font-weight:800;letter-spacing:-.035em;line-height:1.05;margin:0}
 .serif{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter-spacing:0}
 .stage{min-height:100svh;display:grid;place-items:center;padding:24px max(5vw,16px);background:radial-gradient(circle at 50% 30%,#fff7e6,transparent 60%),linear-gradient(170deg,var(--lemon),var(--blush) 70%,var(--pink));position:relative;overflow:hidden}
 .hint{position:absolute;top:calc(env(safe-area-inset-top,0px) + 22px);left:0;right:0;text-align:center;font-weight:600;letter-spacing:.2em;text-transform:uppercase;font-size:12px;opacity:.65}
@@ -25,7 +25,7 @@ h1,h2,h3{font-family:'Inter Tight',sans-serif;font-weight:800;letter-spacing:-.0
 .back{position:absolute;inset:0;background:#e9a9b7;border-radius:14px;box-shadow:0 30px 60px -20px rgba(90,40,50,.45)}
 .letter{position:absolute;left:6%;right:6%;top:8%;height:88%;background:#fff;border-radius:10px;padding:24px 22px;text-align:center;transition:transform 1s cubic-bezier(.2,.8,.2,1) .55s;z-index:2;display:flex;flex-direction:column;justify-content:center;gap:8px}
 .letter small{font-size:12px;letter-spacing:.2em;text-transform:uppercase;opacity:.6}
-.letter b{font:800 clamp(22px,5vw,30px)/1.05 'Inter Tight',sans-serif;letter-spacing:-.015em}
+.letter b{font:800 clamp(22px,5vw,30px)/1.05 Syne,sans-serif;letter-spacing:-.035em}
 .letter i{font:italic clamp(22px,5vw,30px)/1.1 "Instrument Serif",serif}
 .front{position:absolute;inset:0;z-index:3;border-radius:14px;overflow:hidden;pointer-events:none}
 .front svg{width:100%;height:100%;display:block}
@@ -45,11 +45,11 @@ h1,h2,h3{font-family:'Inter Tight',sans-serif;font-weight:800;letter-spacing:-.0
 .after .lead{font-size:19px;color:var(--mut);max-width:34em;margin:16px 0 0}
 .gets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:34px 0}
 .gets div{background:#fff;border-radius:24px;padding:20px;box-shadow:0 14px 34px rgba(60,40,20,.08)}
-.gets b{display:block;font:800 19px 'Inter Tight',sans-serif;letter-spacing:-.02em;margin-bottom:6px}
+.gets b{display:block;font:800 19px Syne,sans-serif;letter-spacing:-.02em;margin-bottom:6px}
 .gets span{color:var(--mut);font-size:15px}
 .steps{list-style:none;padding:0;margin:0;display:grid;gap:12px}
 .steps li{display:flex;gap:16px;align-items:flex-start;background:var(--lemon);border-radius:22px;padding:16px 18px}
-.steps em{flex:0 0 auto;width:38px;height:38px;border-radius:50%;background:var(--pink);display:grid;place-items:center;font:800 16px 'Inter Tight',sans-serif;font-style:normal}
+.steps em{flex:0 0 auto;width:38px;height:38px;border-radius:50%;background:var(--pink);display:grid;place-items:center;font:800 16px Syne;font-style:normal}
 .steps p{margin:4px 0 0}
 .btn{display:inline-flex;align-items:center;min-height:52px;padding:0 28px;border-radius:999px;background:var(--ink);color:var(--lemon);font:600 17px Jost,sans-serif;text-decoration:none;margin-top:30px}
 .qs{margin-top:44px;font-family:"Instrument Serif",serif;font-style:italic;font-size:clamp(22px,3vw,30px);line-height:1.25}
