@@ -179,7 +179,7 @@ em{font-weight:500}
 <div class="band"><div class="in">
 <header>
 <a class="logo" href="#top" id="top"><b>fulltime</b><span>MASHA</span></a>
-<nav><a href="#projects">Проекты</a><a href="#about">Обо мне</a><a href="#crew">Экипаж</a><a href="#series">Сериал</a><a href="#club">Клуб</a><a href="#brands">Работать со мной</a></nav>
+<nav><a href="#projects">Проекты</a><a href="#about">Обо мне</a><a href="#crew">Экипаж</a><a href="#series">Сериал</a><a href="#legacy">Легаси</a><a href="#brands">Работать со мной</a></nav>
 <div style="display:flex;align-items:center;gap:12px"><span class="lab"><a href="/">EN</a> · <a href="/ru">RU</a> · <a href="/it">IT</a></span><a class="btn" href="#brands" style="background:var(--pink);min-height:42px;padding:0 18px">Работать со мной</a></div>
 </header>
 
@@ -269,15 +269,15 @@ em{font-weight:500}
 </div>
 </section>
 
-<section id="club">
+<section id="legacy">
 <div class="club">
-<div class="art"><div class="frame" style="background:#fff"><div style="width:100%;height:100%;border-radius:18px;background:linear-gradient(112deg,#fbf3c4 0 18%,#f2c4ce 18% 36%,#cdb8e6 36% 50%,#fbe8a0 50% 68%,#f2c4ce 68%)"></div></div><span class="glass" style="position:absolute;top:18px;left:18px;color:var(--ink)">@kompot.raleigh</span></div>
+<div class="art" style="display:grid;place-items:center;padding:clamp(20px,4vw,48px)"><div class="frame" style="position:relative;inset:auto;width:100%;aspect-ratio:1280/536;transform:rotate(-1.5deg)"><video src="/assets/video/legacy-trailer.mp4" poster="/assets/img/legacy-trailer-poster.jpg" controls playsinline preload="none" style="display:block;width:100%;height:100%;object-fit:cover;border-radius:18px;background:#161412"></video></div><span class="glass" style="position:absolute;top:18px;left:18px;color:var(--ink)">▶ Смотреть трейлер</span></div>
 <div class="txt">
-<div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px"><span class="lab" style="color:var(--lemon)">Kompot Club</span><span class="soon" style="background:var(--pink);color:var(--ink)">ЛИСТ ОЖИДАНИЯ ОТКРЫТ</span></div>
-<h2 class="h2 shine">Твои новые любимые люди в Triangle.</h2>
-<p>Закрытый клуб для женщин. Частые встречи, ежемесячная подписка и никаких пустых разговоров.</p>
-<form id="wl"><label for="wl-name" style="position:absolute;left:-9999px">Имя</label><input id="wl-name" name="name" type="text" required placeholder="Твоё имя" autocomplete="name"><label for="wl-contact" style="position:absolute;left:-9999px">Email или телефон</label><input id="wl-contact" name="contact" type="text" required placeholder="Email или телефон" autocomplete="email"><button class="btn" id="wl-btn" style="background:var(--lemon);color:var(--ink)">Записаться</button></form>
-<span class="ok" id="ok" hidden>Ты в списке. До встречи!</span><span class="ok" id="wl-err" hidden style="color:#f2c4ce"></span>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px"><span class="lab" style="color:var(--lemon)">The Legacy Project</span><span class="soon" style="background:var(--pink);color:var(--ink)">ЗАПИСЬ ОТКРЫТА</span></div>
+<h2 class="h2 shine">Каждая жизнь — это история. Давай расскажем твою.</h2>
+<p>С чего ты начинал, какими дорогами шёл, какие решения тебя сделали и каким человеком ты стал. Я превращаю твой путь в фильм и книгу, чтобы он остался с теми, кого ты любишь.</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><a href="/legacy#ideas" style="background:rgba(255,255,255,.12);box-shadow:inset 0 0 0 1px rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:8px 14px;font-size:14px;text-decoration:none">Твоя история жизни</a><a href="/legacy#ideas" style="background:rgba(255,255,255,.12);box-shadow:inset 0 0 0 1px rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:8px 14px;font-size:14px;text-decoration:none">Корни вашей семьи</a><a href="/legacy#ideas" style="background:rgba(255,255,255,.12);box-shadow:inset 0 0 0 1px rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:8px 14px;font-size:14px;text-decoration:none">Вы двое</a><a href="/legacy#moments" style="background:rgba(255,255,255,.12);box-shadow:inset 0 0 0 1px rgba(255,255,255,.25);color:#fff;border-radius:999px;padding:8px 14px;font-size:14px;text-decoration:none">Большие моменты</a></div>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn" href="/legacy" style="background:var(--lemon);color:var(--ink)">Начать свою историю →</a><a class="btn" href="/legacy/gift" style="background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)">Подарить</a></div>
 </div>
 </div>
 </section>
@@ -308,14 +308,13 @@ const P=[
 ['Жизнь на лодке','Наш блог: старая лодка, пять девочек и мечта о катамаране','linear-gradient(170deg,#c6e6ef,#7cc0da)','EN · RU · IT',1,'#series','/assets/img/ftm-blog.jpg'],
 ['ByRudnik','Свадебное, событийное и бизнес-видео','url(/assets/img/shadow-rose.jpg) center/cover','',0,'https://byrudnik.com','/assets/img/ftm-byrudnik.jpg'],
 ['Ezik','Городское медиа для Triangle','radial-gradient(circle at 30% 22%,#fff,transparent 45%),radial-gradient(circle at 75% 85%,#f2c4ce,transparent 50%),linear-gradient(160deg,#fdf8de,#fbf3c4 55%,#f6e3a0)','',0,'https://ezikmedia.com','/assets/img/ezik-card.jpg'],
-['Kompot Club','Закрытый клуб для женщин в Triangle','linear-gradient(112deg,#fbf3c4 0 20%,#f2c4ce 20% 45%,#cdb8e6 45% 60%,#fbf3c4 60%)','СКОРО',0,'/kompot','/assets/img/kompot-card.jpg'],
+['The Legacy Project','История твоего пути, рассказанная как фильм','linear-gradient(160deg,#f7dde2,#f2c4ce 60%,#fbf3c4)','НОВОЕ',0,'/legacy','/assets/img/legacy-card.jpg'],
 ['Domik.Studio','AI-фильмы и анимация, сейчас снимаем dark fantasy сериал','radial-gradient(circle at 70% 30%,#5b4a6e,transparent 55%),#2e2a26','',0,'https://www.instagram.com/domik.film','/assets/img/ftm-domik.jpg'],
 ['Wall33','Наша семейная малярная компания','url(/assets/img/shadow-sun.jpg) center/cover','',0,'https://wall33.com','/assets/img/ftm-wall33.jpg'],
 ['Fulltime Masha','Моя музыка','linear-gradient(#f7dde2,#f2c4ce)','',0,'https://music.apple.com/us/album/fulltime-ep/6806238246','/assets/img/ftm-music.jpg'],
 ['UGC и бренды','Живые видео для брендов, которые подходят нашей жизни','radial-gradient(circle at 30% 30%,#f3f0b0,transparent 55%),radial-gradient(circle at 70% 75%,#b8cf74,transparent 50%),#e8ecaa','',0,'/ru/ugc','/assets/img/ugc-card.jpg']];
 document.getElementById('grid').innerHTML=P.map(p=>`<a class="proj" href="${p[5]}"${p[5].startsWith('http')?' target="_blank" rel="noopener"':''}><div class="tile" style="background:${p[2]}">${p[4]?'<svg class="c" aria-hidden="true" style="opacity:.7"><rect width="100%" height="100%" filter="url(#caus)"/></svg>':''}${p[3]?`<span class="${p[3]==='СКОРО'?'soon':'glass'} tag">${esc(p[3])}</span>`:''}<div class="frame"><img class="pimg" src="${p[6]}" alt="${esc(p[0])}" loading="lazy" style="object-position:${p[6].includes('ftm-ezik')?'left top':'center'}"></div></div><b>${esc(p[0])}</b><span class="d">${esc(p[1])}</span></a>`).join('');
 
-document.getElementById('wl').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,b=document.getElementById('wl-btn'),er=document.getElementById('wl-err');er.hidden=true;b.disabled=true;try{const r=await fetch('/api/waitlist',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:f.name.value,contact:f.contact.value,source:'kompot-ru'})});const j=await r.json().catch(()=>({}));if(r.ok&&j.ok){f.hidden=true;document.getElementById('ok').hidden=false}else{er.textContent=j.error||'Что-то пошло не так. Попробуй ещё раз.';er.hidden=false}}catch(x){er.textContent='Что-то пошло не так. Попробуй ещё раз.';er.hidden=false}b.disabled=false});
 
 /* the voyage */
 const S=[
