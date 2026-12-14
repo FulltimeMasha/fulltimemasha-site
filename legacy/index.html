@@ -92,7 +92,6 @@ input[type=range]{flex:1 1 180px;accent-color:#c9861c;height:44px}
 .route li:nth-child(even) .dot{background:var(--lemon2)}
 .route h3 span{font:500 14px Jost;color:var(--mut);margin-left:8px;white-space:nowrap}
 .route p{margin:6px 0 0}
-.ai{display:inline-block;margin-top:8px;font-size:14px;background:var(--sky);border-radius:999px;padding:3px 12px}
 /* packages */
 .pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:30px}
 .pk label{display:block;cursor:pointer;border-radius:28px;padding:22px;background:var(--card);box-shadow:inset 0 0 0 1.5px var(--line);position:relative}
@@ -213,7 +212,7 @@ footer b{font:800 22px Syne}
       <article>
         <svg viewBox="0 0 300 130" aria-hidden="true"><path d="M150 26C120 14 84 14 52 22v88c32-8 68-8 98 4z" fill="var(--card)" stroke="var(--ink)" stroke-width="2.5"/><path d="M150 26c30-12 66-12 98-4v88c-32-8-68-8-98 4z" fill="var(--lemon)" stroke="var(--ink)" stroke-width="2.5"/><rect x="66" y="36" width="64" height="44" rx="4" fill="var(--pink)"/><path d="M168 42h62M168 54h62M168 66h50M168 78h58M168 90h40" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round" opacity=".5"/><path d="M68 92h60M68 100h44" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round" opacity=".5"/></svg>
         <h3>The book</h3>
-        <p>Your story in print: chapters, quotes from the interviews and your photos. A copy for each of your kids.</p>
+        <p>Your story in print: chapters, quotes from the interviews and your photos. One heirloom copy, made to be kept for generations.</p>
       </article>
       <article>
         <svg viewBox="0 0 300 130" aria-hidden="true"><rect x="70" y="6" width="160" height="118" rx="6" fill="var(--gold)"/><rect x="80" y="16" width="140" height="98" fill="var(--lemon)"/><path d="M150 104V70M150 70l-30-22M150 70l30-22M120 48l-16-14M120 48l10-18M180 48l-10-18M180 48l16-14" stroke="var(--ink)" stroke-width="3" fill="none" stroke-linecap="round"/><g fill="var(--pink)" stroke="var(--ink)" stroke-width="2"><circle cx="104" cy="32" r="8"/><circle cx="130" cy="28" r="8"/><circle cx="170" cy="28" r="8"/><circle cx="196" cy="32" r="8"/></g><g fill="var(--sky)" stroke="var(--ink)" stroke-width="2"><circle cx="120" cy="50" r="9"/><circle cx="180" cy="50" r="9"/></g><circle cx="150" cy="96" r="11" fill="var(--lemon2)" stroke="var(--ink)" stroke-width="2"/></svg>
@@ -228,7 +227,7 @@ footer b{font:800 22px Syne}
   <div class="wrap steps">
     <div class="side">
       <h2>How it works</h2>
-      <p class="lead">About 6–8 weeks for a Family Film. You tell stories and share photos. I do the rest, with AI taking the routine work so I can spend my time on your family.</p>
+      <p class="lead">About 6–8 weeks for a Family Film. You tell stories and share photos. I do the rest, and you get to enjoy it.</p>
     </div>
     <ol class="route" id="route"></ol>
   </div>
@@ -276,7 +275,7 @@ footer b{font:800 22px Syne}
       <h2>Questions</h2>
       <details open><summary>My grandparents are far away. Can you still film them?</summary><p>Yes. Remote interviews by video call are an add-on, and they look great in the film.</p></details>
       <details><summary>We don’t have many photos.</summary><p>That’s common, especially for families who moved. Interviews, places, records and objects carry the film just as well.</p></details>
-      <details><summary>What languages do you work in?</summary><p>English, Russian and Italian. Subtitles let every branch of the family watch it.</p></details>
+      <details><summary>What languages do you work in?</summary><p>Any language. I make the film in the language your family speaks, and subtitles let every branch of the family watch it.</p></details>
       <details><summary>Is our story kept private?</summary><p>Yes. Your archive page is password protected, and I only share clips in my portfolio if you say yes.</p></details>
       <details><summary>Can I give it as a gift?</summary><p>Yes, gift cards come in any amount. A favourite for big birthdays, anniversaries and Christmas.</p></details>
     </div>
@@ -365,28 +364,27 @@ gen.addEventListener('input',draw);
 const ro=new ResizeObserver(draw);ro.observe(fan);
 /* steps */
 const S=[
- ['Free call','week 0','We talk about your family, who to film and your dates.','AI writes the call notes and a draft proposal'],
- ['Booking','week 0–1','A simple contract and a 50% deposit online.','Contract and invoice from templates'],
- ['Stories & photos','week 1–2','You fill a short form for each relative and drop photos into a shared folder.','AI writes personal interview questions and sorts photos by face, date and place'],
- ['Roots research','week 1–3','I go through your FamilySearch tree and records and look for what’s missing.','AI reads records, builds a timeline and lists sources'],
- ['Filming day','week 3–4','Relaxed interviews at home, plus the places and objects that matter.',''],
- ['Edit & tree','week 4–6','I build the story. Your tree gets designed.','AI transcribes, finds the strongest quotes and restores photos'],
- ['Preview','week 6','You watch the draft and tell me what to change.','AI collects your notes into one list'],
- ['Premiere','week 7–8','We watch it together. You get the film, tree and archive.','Archive page and files go out automatically']];
-$('#route').innerHTML=S.map((x,i)=>`<li><span class="dot">${i+1}</span><h3>${x[0]}<span>${x[1]}</span></h3><p>${x[2]}</p>${x[3]?`<span class="ai">✦ ${x[3]}</span>`:''}</li>`).join('');
+ ['Free call','week 0','We talk about your family, who to film and your dates.'],
+ ['Booking','week 0–1','A simple contract and a 50% deposit online.'],
+ ['Stories & photos','week 1–2','You fill a short form for each relative and drop photos into a shared folder.'],
+ ['Roots research','week 1–3','I go through your FamilySearch tree and records and look for what’s missing.'],
+ ['Filming day','week 3–4','Relaxed interviews at home, plus the places and objects that matter.'],
+ ['Edit & tree','week 4–6','I build the story. Your tree gets designed.'],
+ ['Preview','week 6','You watch the draft and tell me what to change.'],
+ ['Premiere','week 7–8','We watch it together. You get the film, tree and archive.']];
+$('#route').innerHTML=S.map((x,i)=>`<li><span class="dot">${i+1}</span><h3>${x[0]}<span>${x[1]}</span></h3><p>${x[2]}</p></li>`).join('');
 /* packages */
 const P=[
  {id:'s',n:'Story Session',p:1200,f:['1 filming day, up to 2 relatives','10–15 min film','About 30 photos scanned','4-generation digital tree','3–4 weeks']},
  {id:'f',n:'Family Film',p:3500,top:1,f:['Up to 5 relatives','30–45 min film with chapters','Up to 150 photos, restored','About 10 hours of roots research','Framed illustrated tree','Private family page','6–8 weeks']},
- {id:'l',n:'Legacy Archive',p:7900,f:['Up to 10 relatives','60–90 min film + trailer','Unlimited photos (within reason)','About 30 hours of research, back to the 1800s where records exist','Large tree canvas','Family website + 2 heirloom books','8–12 weeks']}];
+ {id:'l',n:'Legacy Archive',p:7900,f:['Up to 10 relatives','60–90 min film + trailer','Unlimited photos (within reason)','About 30 hours of research, back to the 1800s where records exist','Large tree canvas','Family website + heirloom book','8–12 weeks']}];
 const A=[
  ['Heirloom book',1200,1,'60–100 pages of story and photos'],
- ['Extra book copy',120,10,'each'],
  ['Family coat of arms',450,1,'designed from your family’s story'],
  ['Family song',650,1,'written and sung by me'],
  ['Extra relative',250,10,'per interview'],
  ['Remote interview',150,10,'by video call'],
- ['Subtitles',200,3,'per language: EN, RU, IT'],
+ ['Subtitles',200,3,'per extra language'],
  ['Premiere & memory day',900,1,'family screening, filmed'],
  ['Extra tree print',95,10,'one for each branch'],
  ['100 more photos',150,10,'scanned and restored']];
