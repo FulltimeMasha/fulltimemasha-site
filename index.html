@@ -174,7 +174,7 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items
 <div class="band"><div class="in">
 <header>
 <a class="logo" href="#top" id="top"><b>fulltime</b><span>MASHA</span></a>
-<nav><a href="#projects">Projects</a><a href="#about">About</a><a href="#crew">Crew</a><a href="#series">The series</a><a href="#club">Club</a><a href="#brands">Work with me</a></nav>
+<nav><a href="#projects">Projects</a><a href="#about">About</a><a href="#crew">Crew</a><a href="#series">The series</a><a href="#legacy">Legacy</a><a href="#brands">Work with me</a></nav>
 <div style="display:flex;align-items:center;gap:12px"><span class="lab"><a href="/">EN</a> · <a href="/ru">RU</a> · <a href="/it">IT</a></span><a class="btn" href="#brands" style="background:var(--pink);min-height:42px;padding:0 18px">Work with me</a></div>
 </header>
 
@@ -264,15 +264,14 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items
 </div>
 </section>
 
-<section id="club">
+<section id="legacy">
 <div class="club">
-<div class="art"><div class="frame" style="background:#fff"><div style="width:100%;height:100%;border-radius:18px;background:linear-gradient(112deg,#fbf3c4 0 18%,#f2c4ce 18% 36%,#cdb8e6 36% 50%,#fbe8a0 50% 68%,#f2c4ce 68%)"></div></div><span class="glass" style="position:absolute;top:18px;left:18px;color:var(--ink)">@kompot.raleigh</span></div>
+<div class="art" style="display:grid;place-items:center;padding:clamp(20px,4vw,48px)"><div class="frame" style="position:relative;inset:auto;width:100%;aspect-ratio:1280/536;transform:rotate(-1.5deg)"><video src="/assets/video/legacy-trailer.mp4" poster="/assets/img/legacy-trailer-poster.jpg" controls playsinline preload="none" style="display:block;width:100%;height:100%;object-fit:cover;border-radius:18px;background:#161412"></video></div><span class="glass" style="position:absolute;top:18px;left:18px;color:var(--ink)">▶ Watch the trailer</span></div>
 <div class="txt">
-<div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px"><span class="lab" style="color:var(--lemon)">Kompot Club</span><span class="soon" style="background:var(--pink);color:var(--ink)">WAITLIST OPEN</span></div>
-<h2 class="h2 shine">Your new favorite people in the Triangle.</h2>
-<p>A closed club for women. Frequent meetups, a monthly membership, zero small talk.</p>
-<form id="wl"><label for="wl-name" style="position:absolute;left:-9999px">Name</label><input id="wl-name" name="name" type="text" required placeholder="Your name" autocomplete="name"><label for="wl-contact" style="position:absolute;left:-9999px">Email or phone</label><input id="wl-contact" name="contact" type="text" required placeholder="Email or phone" autocomplete="email"><button class="btn" id="wl-btn" style="background:var(--lemon);color:var(--ink)">Join the waitlist</button></form>
-<span class="ok" id="ok" hidden>You're on the list. See you soon.</span><span class="ok" id="wl-err" hidden style="color:#f2c4ce"></span>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px"><span class="lab" style="color:var(--lemon)">The Legacy Project</span><span class="soon" style="background:var(--pink);color:var(--ink)">NOW BOOKING</span></div>
+<h2 class="h2 shine">Your story deserves to be told.</h2>
+<p>A video memoir and a book about the two of you: where you come from, who you were before you were Mom and Dad, and what you still dream about. Made for your children and their children.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn" href="/legacy" style="background:var(--lemon);color:var(--ink)">Start your story →</a><a class="btn" href="/legacy/gift" style="background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)">Give it as a gift</a></div>
 </div>
 </div>
 </section>
@@ -303,14 +302,13 @@ const P=[
 ['Family boat life','Our blog: an old sailboat, five girls and a catamaran dream','linear-gradient(170deg,#c6e6ef,#7cc0da)','EN · RU · IT',1,'#series','/assets/img/ftm-blog.jpg'],
 ['ByRudnik','Wedding, event and business video','url(/assets/img/shadow-rose.jpg) center/cover','',0,'https://byrudnik.com','/assets/img/ftm-byrudnik.jpg'],
 ['Ezik','City media for the Triangle','radial-gradient(circle at 30% 22%,#fff,transparent 45%),radial-gradient(circle at 75% 85%,#f2c4ce,transparent 50%),linear-gradient(160deg,#fdf8de,#fbf3c4 55%,#f6e3a0)','',0,'https://ezikmedia.com','/assets/img/ezik-card.jpg'],
-['Kompot Club','A closed club for women in the Triangle','linear-gradient(112deg,#fbf3c4 0 20%,#f2c4ce 20% 45%,#cdb8e6 45% 60%,#fbf3c4 60%)','SOON',0,'/kompot/en','/assets/img/kompot-card.jpg'],
+['The Legacy Project','A film and a book about your family, for your grandchildren','linear-gradient(160deg,#f7dde2,#f2c4ce 60%,#fbf3c4)','NEW',0,'/legacy','/assets/img/legacy-card.jpg'],
 ['Domik.Studio','AI films and animation, now filming a dark fantasy series','radial-gradient(circle at 70% 30%,#5b4a6e,transparent 55%),#2e2a26','',0,'https://www.instagram.com/domik.film','/assets/img/ftm-domik.jpg'],
 ['Wall33','Our family painting company','url(/assets/img/shadow-sun.jpg) center/cover','',0,'https://wall33.com','/assets/img/ftm-wall33.jpg'],
 ['Fulltime Masha','My music','linear-gradient(#f7dde2,#f2c4ce)','',0,'https://music.apple.com/us/album/fulltime-ep/6806238246','/assets/img/ftm-music.jpg'],
 ['UGC & brands','Real-life videos for brands that fit our life','radial-gradient(circle at 30% 30%,#f3f0b0,transparent 55%),radial-gradient(circle at 70% 75%,#b8cf74,transparent 50%),#e8ecaa','',0,'/ugc','/assets/img/ugc-card.jpg']];
 document.getElementById('grid').innerHTML=P.map(p=>`<a class="proj" href="${p[5]}"${p[5].startsWith('http')?' target="_blank" rel="noopener"':''}><div class="tile" style="background:${p[2]}">${p[4]?'<svg class="c" aria-hidden="true" style="opacity:.7"><rect width="100%" height="100%" filter="url(#caus)"/></svg>':''}${p[3]?`<span class="${p[3]==='SOON'?'soon':'glass'} tag">${esc(p[3])}</span>`:''}<div class="frame"><img class="pimg" src="${p[6]}" alt="${esc(p[0])}" loading="lazy" style="object-position:${p[6].includes('ftm-ezik')?'left top':'center'}"></div></div><b>${esc(p[0])}</b><span class="d">${esc(p[1])}</span></a>`).join('');
 
-document.getElementById('wl').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,b=document.getElementById('wl-btn'),er=document.getElementById('wl-err');er.hidden=true;b.disabled=true;try{const r=await fetch('/api/waitlist',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:f.name.value,contact:f.contact.value,source:'kompot'})});const j=await r.json().catch(()=>({}));if(r.ok&&j.ok){f.hidden=true;document.getElementById('ok').hidden=false}else{er.textContent=j.error||'Something went wrong. Please try again.';er.hidden=false}}catch(x){er.textContent='Something went wrong. Please try again.';er.hidden=false}b.disabled=false});
 
 /* the voyage */
 const S=[
