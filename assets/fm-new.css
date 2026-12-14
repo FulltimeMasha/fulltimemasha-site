@@ -10,7 +10,7 @@ body{color:var(--fm-ink)}
 .fmh{max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;padding:20px max(4vw,16px);font-family:Jost,system-ui,sans-serif;color:var(--fm-ink)}
 .fmh a{color:inherit;text-decoration:none}
 .fml{display:flex;flex-direction:column;line-height:1}
-.fml b{font-family:Syne,Unbounded,sans-serif;font-weight:700;font-size:28px;letter-spacing:-.04em}
+.fml b{font-family:'Inter Tight',sans-serif;font-weight:700;font-size:28px;letter-spacing:-.015em}
 .fml span{font-size:9px;font-weight:500;letter-spacing:.62em;margin-top:5px}
 .fmh nav{display:flex;flex-wrap:wrap;gap:22px;font-size:16px}
 .fmr{display:flex;align-items:center;gap:12px}
@@ -23,13 +23,13 @@ body{color:var(--fm-ink)}
 .fmf{margin-top:clamp(56px,8vw,100px);background:var(--fm-pink);border-radius:40px 40px 0 0;padding:52px max(4vw,16px) calc(52px + env(safe-area-inset-bottom,0px));font-family:Jost,system-ui,sans-serif;color:var(--fm-ink)}
 .fmf{text-transform:none!important;letter-spacing:normal!important;opacity:1!important;text-align:left!important;font-size:16px!important;line-height:1.55}
 .fmf .in{max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px}
-.fmf .big{font-family:Syne,Unbounded,sans-serif;font-weight:700;font-size:clamp(40px,7.5vw,88px);letter-spacing:-.045em;line-height:.95;color:#fff}
+.fmf .big{font-family:'Inter Tight',sans-serif;font-weight:700;font-size:clamp(40px,7.5vw,88px);letter-spacing:-.015em;line-height:.95;color:#fff}
 .fmf .big em{font-family:"Instrument Serif","Cormorant Garamond",serif;font-style:italic;font-weight:400;color:var(--fm-ink)}
 .fmf .ct{display:flex;flex-direction:column;gap:6px;text-align:right}
 .fmf a{color:inherit;text-decoration:none}
 
 /* ---------- pages built with inline styles: /steps, /ugc (all languages) ---------- */
-.fm-inline [style*="Instrument Serif"]:not([style*="italic"]){font-family:Syne,Unbounded,sans-serif!important;font-weight:700!important;letter-spacing:-.035em!important}
+.fm-inline [style*="Instrument Serif"]:not([style*="italic"]){font-family:'Inter Tight',sans-serif!important;font-weight:700!important;letter-spacing:-.015em!important}
 .fm-inline [style*="Instrument Serif"] [style*="italic"],.fm-inline [style*="Instrument Serif"] em,.fm-inline [style*="Instrument Serif"][style*="italic"]{font-family:"Instrument Serif","Cormorant Garamond",serif!important;font-weight:400!important;letter-spacing:-.01em!important}
 .fm-inline h1[style*="Instrument Serif"]{font-size:clamp(38px,5vw,64px)!important;line-height:1.04!important}
 .fm-inline h2[style*="Instrument Serif"]{font-size:clamp(30px,4.2vw,50px)!important;line-height:1.05!important}
@@ -37,7 +37,7 @@ body{color:var(--fm-ink)}
 .fm-inline [style*="Ms Madi"]{font-family:"Instrument Serif","Cormorant Garamond",serif!important;font-style:italic!important;letter-spacing:-.01em}
 .fm-inline [style*="Inter"]{font-family:Jost,system-ui,sans-serif!important}
 .fm-inline [style*="Inter Tight"]{font-weight:500!important}
-.fm-inline [style*="Inter Tight"][style*="font-weight: 900"]{font-family:Syne,Unbounded,sans-serif!important;font-weight:700!important;letter-spacing:-.035em!important;line-height:1.05}
+.fm-inline [style*="Inter Tight"][style*="font-weight: 900"]{font-family:'Inter Tight',sans-serif!important;font-weight:700!important;letter-spacing:-.015em!important;line-height:1.05}
 .fm-inline [style*="Inter Tight"][style*="font-weight: 900"][style*="font-size: 26px"]{font-size:24px!important}
 .fm-inline [style*="Ms Madi"][style*="font-size: 46px"]{font-size:34px!important;line-height:1}
 .fm-inline .cap{font-family:Jost,sans-serif!important;font-weight:600!important;letter-spacing:.1em!important}
@@ -60,12 +60,12 @@ body{color:var(--fm-ink)}
 .fm-step{--paper:var(--fm-bg);--ink:var(--fm-ink);--blush:var(--fm-pink);--pop:var(--fm-pink);--butter:var(--fm-lemon);--butter-deep:#f6e3a0}
 .fm-step .blob,.fm-step .wrap>footer{display:none}
 .fm-step .wrap{max-width:900px}
-.fm-step h1{font-family:Syne,Unbounded,sans-serif!important;font-weight:700!important;letter-spacing:-.035em;line-height:1.05!important;font-size:clamp(34px,5vw,58px)!important}
+.fm-step h1{font-family:'Inter Tight',sans-serif!important;font-weight:700!important;letter-spacing:-.015em;line-height:1.05!important;font-size:clamp(34px,5vw,58px)!important}
 .fm-step .hl{font-family:"Instrument Serif","Cormorant Garamond",serif;font-weight:400;font-style:italic;background:var(--fm-lemon);border-radius:12px}
 .fm-step .kicker{color:var(--fm-muted);letter-spacing:.1em}
 .fm-step .box{border:none!important;border-radius:28px!important;box-shadow:0 14px 34px rgba(60,40,20,.08);padding:30px 30px!important}
 .fm-step .box.butter{background:var(--fm-caus),linear-gradient(165deg,#fdf8de,#fbf3c4 55%,#f7dde2)!important;background-size:cover!important}
-.fm-step .box h2{font-family:Syne,Unbounded,sans-serif!important;font-weight:700!important;letter-spacing:-.03em;font-size:clamp(20px,2.8vw,26px)!important}
+.fm-step .box h2{font-family:'Inter Tight',sans-serif!important;font-weight:700!important;letter-spacing:-.015em;font-size:clamp(20px,2.8vw,26px)!important}
 .fm-step .num{border:none!important;background:var(--fm-pink)!important}
 .fm-step .btn{border:none!important;background:var(--fm-ink)!important;color:var(--fm-lemon)!important;font-weight:500!important;letter-spacing:0!important}
 .fm-step .btn:hover{transform:translateY(-2px)}
@@ -94,6 +94,6 @@ body{color:var(--fm-ink)}
 .vcd:hover img{transform:scale(1.04)}
 .vcd .pl{position:absolute;left:12px;bottom:12px;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;box-shadow:0 6px 16px rgba(0,0,0,.18)}
 .vcd .pl::before{content:"";margin-left:4px;border-left:13px solid var(--fm-ink);border-top:8px solid transparent;border-bottom:8px solid transparent}
-.vcd b{font-family:Syne,Unbounded,sans-serif;font-weight:700;font-size:17px;letter-spacing:-.02em;line-height:1.15}
+.vcd b{font-family:'Inter Tight',sans-serif;font-weight:700;font-size:17px;letter-spacing:-.02em;line-height:1.15}
 .vcd span{font-size:14px;color:var(--fm-muted);margin-top:-6px}
 @media(prefers-reduced-motion:reduce){#fx{display:none}}
