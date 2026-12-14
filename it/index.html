@@ -130,7 +130,7 @@ section{padding-top:clamp(64px,9vw,110px)}
 .stops{position:relative;display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 10px}
 .stops button{scroll-snap-align:start;flex:0 0 auto;border:1px solid rgba(255,255,255,.8);background:rgba(255,255,255,.45);border-radius:999px;padding:10px 16px;font-size:14px;font-weight:500;cursor:pointer;white-space:nowrap}
 .stops button[aria-pressed=true]{background:var(--ink);color:var(--lemon);border-color:var(--ink)}
-.panel{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:12px}
+.panel{position:relative;display:grid;grid-template-columns:minmax(0,1fr);max-width:760px;gap:16px;margin-top:12px}
 .card{background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.9);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:28px;padding:24px 26px}
 .card h3{font-size:28px;margin:6px 0 8px}
 .card p{margin:0;color:#3f3a35}
@@ -260,7 +260,6 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items
 <div class="stops" id="stopbtns" role="group" aria-label="Episodes"></div>
 <div class="panel">
 <div class="card" id="epcard" aria-live="polite"></div>
-<div class="card"><span class="lab">Cosa gonfia le nostre vele</span><h3>I miei progetti e i miei clienti</h3><p>Ognuno è una raffica di vento per la barca. Vuoi essere uno di loro?</p><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:14px"><a class="btn dark" href="#brands">Assumimi</a><a class="btn" href="mailto:fulltimemasha@gmail.com" style="background:var(--lemon)">Prenota un progetto →</a></div></div>
 </div>
 </div>
 </section>
@@ -315,7 +314,7 @@ document.getElementById('wl').addEventListener('submit',async e=>{e.preventDefau
 
 /* the voyage */
 const S=[
-{t:'La vecchia barca',s:'Stagione 1 · ora',f:.03,x:'Abbiamo appena comprato una vecchia barca a vela. Ora prendo clienti e progetti per mantenere la famiglia e iniziare il restauro.',here:1},
+{t:'La vecchia barca',s:'Stagione 1 · ora',f:.03,x:'Questa è la prima stagione. Abbiamo appena comprato la barca e ora cerchiamo progetti e clienti per avere stabilità e iniziare a sistemarla. Ogni nostro cliente diventa parte di questa storia.',here:1},
 {t:'Il restauro',s:'Stagione 2 · prossima',f:.27,x:'Carteggiare, riparare, filmare. Una nuova vita per una vecchia barca, un weekend alla volta.'},
 {t:'Imparare a navigare',s:'Dopo',f:.5,x:'Cinque ragazze, un border collie e due adulti che scoprono a cosa serve ogni cima.'},
 {t:'Vendere e crescere',s:'Più avanti',f:.74,x:'Vendere la vecchia barca, tenere le lezioni, avvicinarci a quella grande.'},
@@ -330,7 +329,7 @@ const cat=document.getElementById('cat');cat.classList.add('stop');cat.dataset.i
 const bt=document.getElementById('stopbtns');
 bt.innerHTML=S.map((s,i)=>`<button type="button" data-i="${i}" aria-pressed="false">${i+1}. ${esc(s.t)}${i===HERE?' · siamo qui':''}</button>`).join('');
 const card=document.getElementById('epcard');
-const pick=i=>{const s=S[i];card.innerHTML=`<span class="lab">${esc(s.s)}</span>${s.here?' <span class="here">SIAMO QUI</span>':''}<h3>${esc(s.t)}</h3><p>${esc(s.x)}</p>${s.here?'<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px"><a class="btn dark" href="#brands">Assumimi</a><a class="btn" href="#brands" style="background:#fff">Collaborazioni →</a></div>':''}`;bt.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i))};
+const pick=i=>{const s=S[i];card.innerHTML=`<span class="lab">${esc(s.s)}</span>${s.here?' <span class="here">SIAMO QUI</span>':''}<h3>${esc(s.t)}</h3><p>${esc(s.x)}</p>${s.here?'<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px"><a class="btn dark" href="#brands">Assumimi</a></div>':''}`;bt.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i))};
 document.getElementById('mapsvg').addEventListener('click',e=>{const g=e.target.closest('.stop');if(g)pick(+g.dataset.i)});
 bt.addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.i)});
 pick(HERE);

@@ -130,7 +130,7 @@ section{padding-top:clamp(64px,9vw,110px)}
 .stops{position:relative;display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 10px}
 .stops button{scroll-snap-align:start;flex:0 0 auto;border:1px solid rgba(255,255,255,.8);background:rgba(255,255,255,.45);border-radius:999px;padding:10px 16px;font-size:14px;font-weight:500;cursor:pointer;white-space:nowrap}
 .stops button[aria-pressed=true]{background:var(--ink);color:var(--lemon);border-color:var(--ink)}
-.panel{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:12px}
+.panel{position:relative;display:grid;grid-template-columns:minmax(0,1fr);max-width:760px;gap:16px;margin-top:12px}
 .card{background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.9);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-radius:28px;padding:24px 26px}
 .card h3{font-size:28px;margin:6px 0 8px}
 .card p{margin:0;color:#3f3a35}
@@ -265,7 +265,6 @@ em{font-weight:500}
 <div class="stops" id="stopbtns" role="group" aria-label="Episodes"></div>
 <div class="panel">
 <div class="card" id="epcard" aria-live="polite"></div>
-<div class="card"><span class="lab">Что наполняет наши паруса</span><h3>Мои проекты и мои клиенты</h3><p>Каждый из них — порыв ветра для лодки. Хотите стать одним из них?</p><div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:14px"><a class="btn dark" href="#brands">Нанять меня</a><a class="btn" href="mailto:fulltimemasha@gmail.com" style="background:var(--lemon)">Заказать проект →</a></div></div>
 </div>
 </div>
 </section>
@@ -320,7 +319,7 @@ document.getElementById('wl').addEventListener('submit',async e=>{e.preventDefau
 
 /* the voyage */
 const S=[
-{t:'Старая лодка',s:'1 сезон · сейчас',f:.03,x:'Мы только что купили старую парусную лодку. Сейчас я беру клиентов и проекты, чтобы обеспечивать жизнь и начать ремонт.',here:1},
+{t:'Старая лодка',s:'1 сезон · сейчас',f:.03,x:'Это первый сезон. Мы только купили лодку и сейчас ищем проекты и клиентов, чтобы у нас была стабильность и мы смогли начать её ремонт. Каждый наш клиент становится частью этой истории.',here:1},
 {t:'Ремонт',s:'2 сезон · дальше',f:.27,x:'Шкурим, чиним, снимаем. Даём старой лодке новую жизнь, выходные за выходными.'},
 {t:'Учимся ходить под парусом',s:'Дальше',f:.5,x:'Пять девочек, бордер-колли и двое взрослых выясняют, какая верёвка за что отвечает.'},
 {t:'Продать и взять больше',s:'Потом',f:.74,x:'Продать старую лодку, забрать опыт и стать ближе к большой.'},
@@ -335,7 +334,7 @@ const cat=document.getElementById('cat');cat.classList.add('stop');cat.dataset.i
 const bt=document.getElementById('stopbtns');
 bt.innerHTML=S.map((s,i)=>`<button type="button" data-i="${i}" aria-pressed="false">${i+1}. ${esc(s.t)}${i===HERE?' · мы здесь':''}</button>`).join('');
 const card=document.getElementById('epcard');
-const pick=i=>{const s=S[i];card.innerHTML=`<span class="lab">${esc(s.s)}</span>${s.here?' <span class="here">МЫ ЗДЕСЬ</span>':''}<h3>${esc(s.t)}</h3><p>${esc(s.x)}</p>${s.here?'<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px"><a class="btn dark" href="#brands">Нанять меня</a><a class="btn" href="#brands" style="background:#fff">Реклама →</a></div>':''}`;bt.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i))};
+const pick=i=>{const s=S[i];card.innerHTML=`<span class="lab">${esc(s.s)}</span>${s.here?' <span class="here">МЫ ЗДЕСЬ</span>':''}<h3>${esc(s.t)}</h3><p>${esc(s.x)}</p>${s.here?'<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px"><a class="btn dark" href="#brands">Нанять меня</a></div>':''}`;bt.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i))};
 document.getElementById('mapsvg').addEventListener('click',e=>{const g=e.target.closest('.stop');if(g)pick(+g.dataset.i)});
 bt.addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.i)});
 pick(HERE);
