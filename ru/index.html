@@ -76,7 +76,17 @@ section{padding-top:clamp(64px,9vw,110px)}
 .h2{font-size:clamp(32px,4.4vw,52px)}
 .ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
 .abt p{margin:16px 0 0;font-size:18px;color:var(--muted);max-width:460px}
-.ab .venn{width:min(100%,520px);margin:0 auto}
+.ab .aiw{position:relative;width:min(100%,560px);margin:0 auto}
+.ai{position:absolute;right:-2%;top:-2%;width:clamp(150px,30%,200px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fff8d6,transparent 55%),linear-gradient(150deg,#e6dcf5,#cdb8e6 55%,#f2c4ce);box-shadow:0 18px 40px rgba(90,60,140,.25),inset 0 1px 0 #fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;padding:18px;animation:fly 5s ease-in-out infinite;z-index:2}
+.ai b{font-family:Syne,sans-serif;font-size:20px;letter-spacing:-.03em}
+.ai p{margin:0;font-size:12.5px;line-height:1.3}
+.ai a{margin-top:2px;background:var(--ink);color:var(--lemon);border-radius:999px;padding:6px 12px;font-size:12px;font-weight:500;white-space:nowrap}
+.ai .sp{position:absolute;color:#e6ad2e;font-size:16px;animation:tw 1.8s ease-in-out infinite}
+@keyframes fly{0%,100%{transform:translate(0,0) rotate(-3deg)}50%{transform:translate(-8px,-14px) rotate(3deg)}}
+@keyframes tw{50%{opacity:.2;transform:scale(.6)}}
+@media(max-width:600px){.ai{position:relative;right:auto;top:auto;width:220px;margin:18px auto 0}}
+@media(prefers-reduced-motion:reduce){.ai,.ai .sp{animation:none}}
+.venn{width:min(100%,520px);margin:0 auto}
 .venn{position:relative;width:min(100%,760px);aspect-ratio:1/0.92;margin:36px auto 0}
 .venn svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .vl{position:absolute;transform:translate(-50%,-50%);width:28%;text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:clamp(13px,1.6vw,16px);line-height:1.35}
@@ -208,7 +218,7 @@ em{font-weight:500}
 <div class="abt"><span class="lab">Обо мне</span><h2 class="h2" style="margin-top:10px">Я в трёх <em>кругах</em></h2>
 <p>Всё, что я делаю, живёт там, где пересекаются эти три круга. Я рассказываю истории, живу большой семьёй на маленькой лодке и снова и снова начинаю новое раньше, чем чувствую себя готовой.</p>
 <p>Это пересечение и есть мой контент: настоящая жизнь, снятая честно и превращённая в истории, которые досматривают до конца.</p></div>
-<div class="venn">
+<div class="aiw"><div class="venn">
 <svg viewBox="0 0 760 700" aria-hidden="true">
 <circle cx="380" cy="250" r="225" fill="#fbf3c4" fill-opacity=".55" stroke="#2e2a26" stroke-opacity=".35"/>
 <circle cx="245" cy="465" r="225" fill="#f2c4ce" fill-opacity=".45" stroke="#2e2a26" stroke-opacity=".35"/>
@@ -218,7 +228,7 @@ em{font-weight:500}
 <div class="vl" style="left:24%;top:72%"><i>02</i><span><b>Семья.</b> Пять дочек, бордер-колли и одна старая лодка.</span></div>
 <div class="vl" style="left:76%;top:72%"><i>03</i><span><b>Проекты.</b> Начинаю раньше, чем готова.</span></div>
 <div class="vc">live a little<br>braver</div>
-</div>
+</div><div class="ai" aria-label="AI"><span class="sp" style="top:10%;left:18%">✦</span><span class="sp" style="bottom:14%;right:14%;animation-delay:.7s">✦</span><b>AI.</b><p>С ним я улучшаю свою жизнь и делаю то, что раньше не могла.</p><a href="/ru/steps">Мои шаги с AI →</a></div></div>
 </div>
 </section>
 
