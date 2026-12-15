@@ -428,7 +428,7 @@ const drawO=()=>{const W=ours.clientWidth,H=ours.clientHeight,m=26,x=i=>m+(W-2*m
  o+=`<text x="${W-m}" y="${cy+54}" text-anchor="end" font-size="13" font-family="Jost" fill="var(--mut)">grandkids, great-grandkids…</text></svg>`;
  ours.innerHTML=o};
 const pickC=i=>{cur=i;$('#chips').querySelectorAll('button').forEach((b,k)=>b.setAttribute('aria-selected',k===i));
- $('#q').innerHTML=`<small>Chapter ${i+1} · ${CH[i][0]}</small><b>“${CH[i][1]}”</b><span>One of the questions I ask. Your answers go into your video memoir, in your own voices, and into a chapter of your book.</span>`;drawO()};
+ $('#q').innerHTML=`<small>Chapter ${i+1} · ${CH[i][0]}</small><b>“${CH[i][1]}”</b><span>One of the questions I ask. Your answers go into your video memoir, in your own voices, and into your book if you add one.</span>`;drawO()};
 $('#chips').innerHTML=CH.map((c,i)=>`<button type="button" role="tab" data-i="${i}">${i===3?'♥':i+1} ${c[0]}</button>`).join('');
 $('#chips').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pickC(+b.dataset.i)});
 ours.addEventListener('click',e=>{const g=e.target.closest('.mk');if(g)pickC(+g.dataset.i)});
@@ -471,8 +471,8 @@ const ro=new ResizeObserver(draw);ro.observe(fan);
 const P=[
  {id:'r',n:'Raw interview',p:700,z:500,f:['Up to a 3-hour interview, one person','Your life story, from childhood to today','Unedited footage on an heirloom flash drive in a gift box','Upgrade to an edited memoir anytime','1 week']},
  {id:'o',n:'One life',p:1900,z:1700,f:['A 3-hour interview, one person','60–90 min video memoir with chapters, titles and music','Up to 65 photos, documents and maps','You review the edit and tell me what to change','A 5-minute short version to share','6 heirloom flash drives in gift boxes','Private viewing page + raw footage','1–2 weeks']},
- {id:'t',n:'The two of you',p:2900,z:2700,top:1,f:['Two interviews + a conversation together','90–120 min video memoir','Up to 100 photos, documents and maps','Your roots in one picture','Heirloom book','A 5–8 minute short version to share','8 heirloom flash drives in gift boxes','Private viewing page + raw footage','2–3 weeks']},
- {id:'f',n:'Your family',p:4500,z:4500,f:['The two of you + up to 3 family members','2-hour video memoir + trailer','Up to 150 photos, documents and maps','Your roots in one picture','Heirloom book','A short version to share','12 heirloom flash drives in gift boxes','Family website + raw footage','3 weeks']}];
+ {id:'t',n:'The two of you',p:2900,z:2700,top:1,f:['Two interviews + a conversation together','90–120 min video memoir','Up to 100 photos, documents and maps','Your roots in one picture','A 5–8 minute short version to share','8 heirloom flash drives in gift boxes','Private viewing page + raw footage','2–3 weeks']},
+ {id:'f',n:'Your family',p:4500,z:4500,f:['The two of you + up to 3 family members','2-hour video memoir + trailer','Up to 150 photos, documents and maps','Your roots in one picture','A short version to share','12 heirloom flash drives in gift boxes','Family website + raw footage','3 weeks']}];
 const A=[
  ['Legacy memoir book',1200,1,'6 × 9 linen hardcover, up to 25 photos'],
  ['Family tree artwork',350,1,'illustrated from the names you share, framed'],
