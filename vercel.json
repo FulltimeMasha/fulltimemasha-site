@@ -7,7 +7,7 @@
       "source": "/miami"
     },
     {
-      "destination": "/branddeal",
+      "destination": "/ugc",
       "permanent": true,
       "source": "/portfolio"
     },
