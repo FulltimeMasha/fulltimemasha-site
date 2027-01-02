@@ -13,7 +13,7 @@ export default async function handler(req, res) {
   const source = typeof body.source === 'string' ? body.source.slice(0, 40) : '';
   if (typeof body.website === 'string' && body.website) return res.status(200).json({ ok: true });
   const isLoc = source.startsWith('loc');
-  const club = isLoc ? 'Жизнь на камеру' : 'Kompot Club';
+  const club = isLoc ? 'Creator Club' : 'Kompot Club';
   const url = process.env.SUPABASE_URL, key = process.env.SUPABASE_SERVICE_ROLE_KEY;
   if (!url || !key) return res.status(500).json({ ok: false, error: 'Server is not configured yet.' });
   const r = await fetch(`${url}/rest/v1/ftm_kompot_waitlist`, {

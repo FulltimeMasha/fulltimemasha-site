@@ -30,6 +30,31 @@
       "source": "/passi",
       "destination": "/it/steps",
       "permanent": true
+    },
+    {
+      "source": "/creator-club",
+      "destination": "/life-on-camera",
+      "permanent": false
+    },
+    {
+      "source": "/ru/creator-club",
+      "destination": "/ru/life-on-camera",
+      "permanent": false
+    },
+    {
+      "source": "/it/creator-club",
+      "destination": "/it/life-on-camera",
+      "permanent": false
+    },
+    {
+      "source": "/es/creator-club",
+      "destination": "/es/life-on-camera",
+      "permanent": false
+    },
+    {
+      "source": "/pt/creator-club",
+      "destination": "/pt/life-on-camera",
+      "permanent": false
     }
   ]
 }
